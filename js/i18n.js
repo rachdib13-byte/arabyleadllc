@@ -1,655 +1,673 @@
 (() => {
   "use strict";
 
-  const STORAGE_KEY = "arabylead_lang";
-  const SUPPORTED_LANGS = ["en", "ar"];
-
-  const TRANSLATIONS = {
+  const translations = {
     en: {
-      common: {
-        brandAria: "ARABYLEAD LLC home",
-        primaryNavAria: "Primary",
-        footerNavAria: "Footer navigation",
-        socialAria: "Social links",
-        instagramAria: "Instagram",
-        openMenu: "Open menu",
-        closeMenu: "Close menu",
-        backToTop: "Back to top",
-        langGroupAria: "Language selection",
-        switchToEn: "EN — English",
-        switchToAr: "AR — العربية",
-        navHome: "Home",
-        navServices: "Services",
-        navOutcomes: "Outcomes",
-        navAbout: "About",
-        navContact: "Contact",
-        navCta: "Work With Us",
-        footerPrivacy: "Privacy Policy",
-        footerTerms: "Terms of Service",
-        footerRefund: "Refund Policy",
-        copyright: "© {year} ARABYLEAD LLC. All rights reserved.",
-        countryUs: "United States"
-      },
-      home: {
-        metaTitle: "ARABYLEAD | Turn Your Audience Into Revenue",
-        metaDescription: "ARABYLEAD helps creators, coaches, and experts monetize their audience and grow their digital product businesses through strategic offers, sales systems, and growth solutions.",
-        ogLocale: "en_US",
-        heroEyebrow: "TURN YOUR AUDIENCE INTO CUSTOMERS",
-        heroTitle: "Helping Creators Turn Their Audience Into Revenue",
-        heroCopy: "We help creators, coaches, and experts monetize their audience by turning their knowledge into digital products people want to buy — and building the systems that help those products sell.",
-        heroCtaPrimary: "Start a Conversation",
-        heroCtaSecondary: "Our Services",
-        heroMetricsAria: "Core creator outcomes",
-        heroMetric1Title: "Profitable Offers",
-        heroMetric1Sub: "Packaged around what your audience wants to buy",
-        heroMetric2Title: "Customer Conversion",
-        heroMetric2Sub: "Turning attention and trust into paying customers",
-        heroMetric3Title: "Consistent Sales",
-        heroMetric3Sub: "Systems built to grow your digital product business",
-        heroVisualAria: "Creator monetization and digital product growth illustration",
-        servicesEyebrow: "Services",
-        servicesTitle: "Solutions that turn attention into digital product sales",
-        servicesSubtitle: "From packaging your expertise into an irresistible offer to creating a smooth buying experience, every solution is designed to help you monetize your audience.",
-        service1Title: "Irresistible Offers",
-        service1Desc: "Package your knowledge into high-value digital offers with sharp positioning, strategic pricing, compelling bonuses, and perceived value that makes your audience want to buy.",
-        service2Title: "Sales Funnels",
-        service2Desc: "Turn interested followers and visitors into paying customers through strategic customer journeys designed to convert attention into consistent sales.",
-        service3Title: "Payment Solutions",
-        service3Desc: "Make buying your digital products simple, smooth, and secure with reliable checkout and payment experiences that remove friction between interest and purchase.",
-        service4Title: "Conversion Optimization",
-        service4Desc: "Improve your buying experience and sales performance so more interested visitors take action, complete their purchase, and become paying customers.",
-        service5Title: "Marketing",
-        service5Desc: "Reach the right audience, attract qualified buyers, and create ongoing opportunities to sell and grow your digital products.",
-        whoEyebrow: "WHO WE WORK WITH",
-        whoTitle: "Built for Creators & Digital Product Businesses",
-        whoSubtitle: "We partner with content creators, coaches, consultants, educators, and experts who want to monetize their knowledge, expertise, and audience through digital products.",
-        who1Title: "Online Courses",
-        who1Desc: "Turn your expertise into structured learning products that deliver real value to your audience and generate consistent sales.",
-        who2Title: "Coaching Programs",
-        who2Desc: "Package high-value coaching into compelling offers with a clear, confident path from interest to enrollment.",
-        who3Title: "Digital Templates",
-        who3Desc: "Monetize practical templates, toolkits, and resources that give your audience immediate value and a reason to buy.",
-        who4Title: "Memberships",
-        who4Desc: "Create recurring revenue opportunities around digital communities, content libraries, and ongoing member value.",
-        who5Title: "E-books & Guides",
-        who5Desc: "Transform your insights into accessible digital guides and playbooks that turn followers into paying customers.",
-        who6Title: "Digital Services",
-        who6Desc: "Package your specialized expertise into clear, scalable digital offers built to attract and convert ideal clients.",
-        outcomesEyebrow: "Outcomes",
-        outcomesTitle: "From Audience to Revenue",
-        outcomesSubtitle: "Your audience already represents an opportunity. We help you turn that attention into a digital product business with the right offer, a clear buying experience, and a system designed to generate sales.",
-        outcome1Title: "Existing Attention",
-        outcome1Desc: "You've already built trust with your followers. We help you unlock the commercial value inside the audience you have today.",
-        outcome2Title: "A Profitable Offer",
-        outcome2Desc: "Your knowledge is packaged into a clear, valuable digital product offer designed around what your audience genuinely wants to buy.",
-        outcome3Title: "Customers Who Buy",
-        outcome3Desc: "Interested followers move naturally from content to checkout through a smooth, persuasive buying experience.",
-        outcome4Title: "Consistent Growth",
-        outcome4Desc: "A reliable sales system that helps you sell your digital products consistently and grow your business over time.",
-        aboutEyebrow: "About ARABYLEAD",
-        aboutTitle: "We Believe Every Audience Has Potential.",
-        aboutP1: "Creators spend years building trust, sharing knowledge, and growing their communities. We believe that audience can become more than views, followers, and engagement.",
-        aboutP2: "ARABYLEAD helps creators turn their knowledge, influence, and audience into digital product businesses — creating new revenue opportunities from what they already know and the community they have built.",
-        aboutStat1Title: "Creator Monetization",
-        aboutStat1Sub: "Turning audience trust and attention into paying customers",
-        aboutStat2Title: "Digital Products Only",
-        aboutStat2Sub: "Exclusively focused on courses, coaching, guides, and digital offers",
-        aboutStat3Title: "Built for Consistent Sales",
-        aboutStat3Sub: "Offers and buying experiences designed for long-term growth",
-        whyEyebrow: "Why ARABYLEAD",
-        whyTitle: "Focused on the outcomes that grow your digital product business",
-        why1Title: "Monetization-Focused Thinking",
-        why1Desc: "Every decision centers on helping you turn audience trust and expertise into real digital product revenue opportunities.",
-        why2Title: "Digital Product Specialization",
-        why2Desc: "We work exclusively with creators, coaches, and experts selling digital products — never physical inventory.",
-        why3Title: "Attention Into Sales",
-        why3Desc: "We bridge the gap between views, followers, and engagement and a clear path to becoming a paying customer.",
-        why4Title: "Strategic Offers",
-        why4Desc: "Positioning, pricing, and packaging designed to make your digital products compelling and easy to say yes to.",
-        why5Title: "Conversion-Focused Experiences",
-        why5Desc: "Clear customer journeys and friction-free checkout experiences built to help more visitors become buyers.",
-        why6Title: "Systems Designed for Growth",
-        why6Desc: "Foundations built so you can sell your digital products consistently and scale your creator business with confidence.",
-        faqEyebrow: "FAQ",
-        faqTitle: "Common questions",
-        faq1Q: "Who is ARABYLEAD best suited for?",
-        faq1A: "We partner with content creators, coaches, educators, and experts who have built an audience or specialized knowledge and want to monetize it by selling digital products.",
-        faq2Q: "What if I don't have a digital product offer yet?",
-        faq2A: "We help you turn what you already know into a clear, valuable digital product offer — including positioning, pricing, packaging, and bonuses — so your audience has a strong reason to buy.",
-        faq3Q: "Can you help if I already sell digital products?",
-        faq3A: "Yes. If you already have a digital product but want more consistent sales, we help strengthen your offer, customer journey, buying experience, and marketing to unlock more conversion opportunities.",
-        faq4Q: "How do we get started?",
-        faq4A: "Send us a message through the contact form below with a bit about your audience, expertise, and goals. We'll start a conversation to explore how you can turn your audience into digital product revenue.",
-        contactEyebrow: "Contact",
-        contactTitle: "Ready to Turn Your Audience Into Revenue?",
-        contactCopy: "Let's explore how you can turn your audience, knowledge, and expertise into a digital product that creates new revenue opportunities.",
-        formNameLabel: "Name",
-        formNamePlaceholder: "Your full name",
-        formEmailLabel: "Email",
-        formEmailPlaceholder: "you@example.com",
-        formBusinessLabel: "Business",
-        formBusinessPlaceholder: "Your brand, channel, or niche",
-        formMessageLabel: "Message",
-        formMessagePlaceholder: "Tell us about your audience, digital product idea, or goals...",
-        formSubmit: "Let's Talk",
-        errRequiredName: "Please enter your name.",
-        errRequiredEmail: "Please enter your email address.",
-        errInvalidEmail: "Please enter a valid email address.",
-        errRequiredBusiness: "Please tell us your brand, channel, or business.",
-        errRequiredMessage: "Please share a short message about your goals.",
-        formErrorSummary: "Please review the highlighted fields before sending your message.",
-        formSuccess: "Your email app is opening with your message to contact@arabylead.com. If it did not open, please email us directly at contact@arabylead.com.",
-        formMailSubject: "Digital Product Inquiry from {name} ({business})"
-      },
-      privacy: {
-        metaTitle: "Privacy Policy | ARABYLEAD LLC",
-        metaDescription: "Read the ARABYLEAD LLC Privacy Policy, including how we collect, use, protect, and share information related to digital services, contact forms, analytics, cookies, and payments.",
-        ogLocale: "en_US",
-        eyebrow: "Legal",
-        title: "Privacy Policy",
-        lead: "Last updated: July 31, 2026. This Privacy Policy explains how ARABYLEAD LLC collects, uses, protects, and shares information when you visit our website, contact us, purchase digital products, or use our services.",
-        contentAria: "Privacy Policy content",
-        summaryAria: "Privacy Policy summary",
-        s1Title: "Overview",
-        s1P1: "ARABYLEAD LLC (\"ARABYLEAD,\" \"we,\" \"us,\" or \"our\") respects your privacy. This policy applies to information collected through our website, contact forms, consultations, service delivery, digital product transactions, and related communications.",
-        s1P2: "By using our website or services, you agree to the practices described in this Privacy Policy.",
-        s2Title: "Information Collected",
-        s2P1: "We may collect contact details, including name, email address, business name, and message content. We may also collect business information needed to evaluate or deliver funnel, payment, automation, and marketing services.",
-        s2P2: "We may collect transaction details related to purchases, invoices, service orders, or digital product access, along with website usage information such as pages viewed, referring URLs, browser type, device type, approximate location, and interaction data.",
-        s3Title: "Cookies",
-        s3P1: "Our website may use cookies and similar technologies to support basic website functionality, remember preferences, understand usage patterns, and improve performance. You can control cookies through your browser settings, but disabling cookies may affect some website features.",
-        s4Title: "Analytics",
-        s4P1: "We may use analytics tools to understand traffic, page performance, conversions, and visitor behavior. Analytics data is used to improve our website, marketing, and service experience.",
-        s5Title: "Contact Forms",
-        s5P1: "When you submit a contact form, request a consultation, or email us, we use the information you provide to respond, evaluate your needs, prepare proposals, provide services, and maintain business records.",
-        s6Title: "Payment Information",
-        s6P1: "Payments may be processed by third-party payment providers such as Stripe, PayPal, or other checkout platforms. We do not intentionally store full credit card numbers on our website. Payment providers process payment data according to their own privacy and security policies.",
-        s7Title: "Third-Party Services",
-        s7P1: "We may use third-party tools for payment processing, email delivery, analytics, scheduling, customer relationship management, hosting, automation, and service delivery. These providers may process information only as needed to provide their services to us or to you.",
-        s8Title: "Data Protection",
-        s8P1: "We use reasonable administrative, technical, and organizational safeguards to protect personal information. No method of electronic transmission or storage is completely secure, so we cannot guarantee absolute security.",
-        s8P2: "We retain information for as long as reasonably necessary to provide services, comply with legal obligations, resolve disputes, enforce agreements, and maintain legitimate business records.",
-        s9Title: "User Rights",
-        s9P1: "Depending on your location, you may have rights to request access, correction, deletion, restriction, portability, or objection to certain processing of your personal information. You may also request that we stop sending marketing communications.",
-        s9P2: "To exercise privacy rights, contact us using the information below. We may need to verify your identity before responding to certain requests.",
-        s10Title: "Contact Information",
-        sum1Title: "Privacy",
-        sum1Sub: "Information use and protection",
-        sum2Title: "Data",
-        sum2Sub: "Contact forms, analytics, and payments",
-        sum3Title: "Rights",
-        sum3Sub: "Access, correction, deletion, and opt-out requests"
-      },
-      terms: {
-        metaTitle: "Terms of Service | ARABYLEAD LLC",
-        metaDescription: "Read the ARABYLEAD LLC Terms of Service for digital services, digital products, payments, intellectual property, user responsibilities, liability, and governing law.",
-        ogLocale: "en_US",
-        eyebrow: "Legal",
-        title: "Terms of Service",
-        lead: "Last updated: July 31, 2026. These Terms of Service govern your use of ARABYLEAD LLC websites, digital products, consulting services, funnel development, payment integrations, automation work, and related digital marketing services.",
-        contentAria: "Terms of Service content",
-        summaryAria: "Terms summary",
-        s1Title: "Acceptance of Terms",
-        s1P1: "By accessing our website, purchasing a digital product, requesting a consultation, or engaging ARABYLEAD LLC for services, you agree to these Terms of Service and any written agreement, proposal, statement of work, invoice, or order form that applies to your purchase.",
-        s1P2: "If you do not agree with these terms, you should not use our website, purchase our products, or engage our services.",
-        s2Title: "Services Offered",
-        s2P1: "ARABYLEAD LLC helps digital creators sell and scale digital products through sales funnel development, payment gateway integration, conversion optimization, marketing automation, email marketing, and digital growth consulting.",
-        s2P2: "Project scope, deliverables, timelines, revision limits, and responsibilities may be defined in a separate written agreement or proposal. If a separate written agreement conflicts with these Terms, the specific written agreement controls for that project.",
-        s3Title: "Payments",
-        s3P1: "You agree to pay all fees listed in the applicable checkout, invoice, proposal, or service agreement. Unless otherwise stated, payments are due according to the payment schedule provided at purchase or project approval.",
-        s3P2: "Late payments may delay project work, delivery, access, support, or launch timelines. You are responsible for providing accurate billing information and for any taxes, bank fees, or payment processing fees that apply to your transaction.",
-        s4Title: "Intellectual Property",
-        s4P1: "Unless otherwise agreed in writing, ARABYLEAD LLC retains ownership of pre-existing materials, frameworks, templates, methods, internal processes, know-how, and reusable components used to provide services.",
-        s4P2: "After full payment is received, you receive the rights stated in the applicable agreement or, if no separate agreement exists, a limited right to use final delivered materials for your own business purposes. You may not resell, redistribute, sublicense, or claim ownership of ARABYLEAD LLC proprietary materials unless expressly permitted in writing.",
-        s5Title: "User Responsibilities",
-        s5P1: "You are responsible for providing accurate information, timely feedback, required account access, brand assets, legal approvals, product information, and any content needed for project delivery.",
-        s5P2: "You agree not to use our services or deliverables for unlawful, misleading, abusive, infringing, or deceptive activities. You are responsible for ensuring your offers, marketing claims, customer communications, and business practices comply with applicable laws and platform rules.",
-        s6Title: "Limitation of Liability",
-        s6P1: "To the fullest extent permitted by law, ARABYLEAD LLC will not be liable for indirect, incidental, special, consequential, exemplary, or punitive damages, including lost profits, lost revenue, lost data, business interruption, or reputational harm.",
-        s6P2: "Our total liability for any claim related to the website, products, or services will not exceed the amount you paid to ARABYLEAD LLC for the specific product or service giving rise to the claim.",
-        s7Title: "Account Termination and Service Refusal",
-        s7P1: "We may suspend or terminate access to services, digital products, communications, or project work if you violate these Terms, fail to make required payments, misuse our materials, provide false information, or engage in conduct that creates legal, operational, or reputational risk.",
-        s7P2: "We may refuse service where we reasonably determine that a requested project is unlawful, misleading, unethical, outside our capabilities, or inconsistent with our business standards.",
-        s8Title: "Governing Law",
-        s8P1: "These Terms are governed by the laws of the State of New Mexico, United States, without regard to conflict of law principles. Any disputes will be handled in the appropriate courts located in New Mexico unless another venue is required by applicable law.",
-        s9Title: "Contact Information",
-        sum1Title: "Scope",
-        sum1Sub: "Services, products, and website use",
-        sum2Title: "Payment",
-        sum2Sub: "Invoices, checkouts, and project schedules",
-        sum3Title: "Rights",
-        sum3Sub: "Ownership, licensing, and responsibilities"
-      },
-      refund: {
-        metaTitle: "Refund Policy | ARABYLEAD LLC",
-        metaDescription: "Read the ARABYLEAD LLC Refund Policy for digital products, digital services, project work, technical delivery issues, and chargeback communication.",
-        ogLocale: "en_US",
-        eyebrow: "Legal",
-        title: "Refund Policy",
-        lead: "Last updated: July 31, 2026. This Refund Policy explains how ARABYLEAD LLC handles refund requests for digital products, digital services, consulting, funnel development, payment integrations, and automation work.",
-        contentAria: "Refund Policy content",
-        summaryAria: "Refund summary",
-        s1Title: "General Policy",
-        s1P1: "Because ARABYLEAD LLC provides digital products, digital services, strategy, consulting, technical implementation, and custom project work, refund eligibility depends on the type of purchase, delivery status, project stage, and any written agreement that applies.",
-        s1P2: "We review refund requests professionally and in good faith, but payment for completed work, delivered digital products, and used services is generally non-refundable unless required by law or expressly stated in writing.",
-        s2Title: "Digital Products",
-        s2P1: "Digital products are generally non-refundable once delivered, accessed, downloaded, emailed, or otherwise made available to the customer. This includes templates, guides, documents, training materials, digital files, and similar downloadable or online-access products.",
-        s2P2: "If you experience a technical issue that prevents access to a digital product, contact us so we can help restore access, resend files, troubleshoot the issue, or provide an appropriate remedy.",
-        s3Title: "Digital Services",
-        s3P1: "Service refunds are evaluated on a case-by-case basis. We consider the project scope, work completed, time spent, resources allocated, deliverables produced, communications, expenses, and the terms of any signed agreement, invoice, proposal, or statement of work.",
-        s3P2: "Fees for completed services, strategy sessions, consulting calls, audits, implementation work, and delivered project milestones are generally non-refundable.",
-        s4Title: "Work Not Yet Started",
-        s4P1: "If work has not started and no project resources have been allocated, refunds may be available. Any approved refund may exclude payment processing fees, administrative costs, third-party fees, or non-refundable expenses already incurred.",
-        s5Title: "Technical Delivery Issues",
-        s5P1: "If a technical issue prevents delivery of a purchased digital product or service deliverable, we will work with you to resolve the issue. When we cannot reasonably deliver the purchased item or provide a suitable alternative, we may issue a refund when appropriate.",
-        s6Title: "Chargebacks",
-        s6P1: "Please contact us before requesting a chargeback. Most billing, delivery, access, or project concerns can be resolved faster through direct communication. Unresolved chargebacks may delay service delivery, suspend access, or require us to provide documentation to the payment processor.",
-        s7Title: "How to Request a Refund",
-        s7P1: "To request a refund review, contact us with your name, email address, order or invoice details, purchase date, and a clear explanation of the issue. We may request additional information to evaluate the request.",
-        s7P2: "Approved refunds are typically returned to the original payment method, subject to payment processor timelines and policies.",
-        s8Title: "Contact Information",
-        sum1Title: "Digital Products",
-        sum1Sub: "Generally non-refundable once delivered",
-        sum2Title: "Services",
-        sum2Sub: "Reviewed case by case",
-        sum3Title: "Support First",
-        sum3Sub: "Contact us before chargebacks"
-      }
+      // Meta
+      "meta.home.title": "ARABYLEAD | Build. Launch. Grow. — Digital Academies & Growth Partnerships",
+      "meta.home.desc": "ARABYLEAD builds digital academies and partners with creators to turn their expertise into successful online education businesses through Technology Solutions and Growth Partnerships.",
+      "meta.privacy.title": "Privacy Policy | ARABYLEAD LLC",
+      "meta.privacy.desc": "Read the ARABYLEAD LLC Privacy Policy explaining how we collect, use, protect, and share information across our website, Technology Solutions, and Growth Partnerships.",
+      "meta.terms.title": "Terms of Service | ARABYLEAD LLC",
+      "meta.terms.desc": "Read the ARABYLEAD LLC Terms of Service covering digital academy Technology Solutions, Growth Partnerships, intellectual property, payments, and client responsibilities.",
+      "meta.refund.title": "Refund Policy | ARABYLEAD LLC",
+      "meta.refund.desc": "Read the ARABYLEAD LLC Refund Policy for digital academy implementation, maintenance care plans, partnership agreements, and technical delivery support.",
+
+      // Common Navigation & Chrome
+      "skip.content": "Skip to main content",
+      "brand.home.aria": "ARABYLEAD home",
+      "nav.primary.aria": "Primary",
+      "nav.home": "Home",
+      "nav.solutions": "Solutions",
+      "nav.technology": "Technology",
+      "nav.partnerships": "Partnerships",
+      "nav.about": "About",
+      "nav.contact": "Contact",
+      "nav.cta": "Work With Us",
+      "nav.menu.open": "Open menu",
+      "nav.menu.close": "Close menu",
+      "lang.switcher.aria": "Language selector",
+      "lang.en.aria": "Switch to English",
+      "lang.ar.aria": "Switch to Arabic",
+      "backToTop": "Back to top",
+
+      // Hero
+      "hero.eyebrow": "Technology Solutions + Growth Partnerships",
+      "hero.tagline.part1": "Build. Launch.",
+      "hero.tagline.part2": "Grow.",
+      "hero.subtitle": "Helping digital creators turn expertise into online education businesses.",
+      "hero.copy": "We build digital academies and partner with creators to turn their expertise into successful online education businesses.",
+      "hero.cta.primary": "Discuss Your Academy",
+      "hero.cta.secondary": "Explore Our Solutions",
+
+      "hero.card1.tag": "Service 01",
+      "hero.card1.title": "Technology Solutions",
+      "hero.card1.desc": "Complete branded academies & ongoing care",
+      "hero.card2.tag": "Service 02",
+      "hero.card2.title": "Growth Partnerships",
+      "hero.card2.desc": "Offers, funnels, marketing & optimization",
+      "hero.card3.tag": "Markets",
+      "hero.card3.title": "Arabic & English",
+      "hero.card3.desc": "RTL & LTR creator education platforms",
+
+      // Two-Service Selector (#solutions)
+      "solutions.eyebrow": "Two Core Services",
+      "solutions.title": "Choose the right path for your academy",
+      "solutions.lead": "Whether you only need dependable academy technology or want an active commercial partner to grow sales, each service is built around your goals.",
+
+      "path.tech.num": "01",
+      "path.tech.badge": "Infrastructure & Care",
+      "path.tech.title": "Technology Solutions",
+      "path.tech.desc": "Complete digital academy development, customization, payment integration, course and ebook management, hosting, maintenance, and technical support.",
+      "path.tech.fit.label": "Best for",
+      "path.tech.fit.value": "Creators, coaches, and educators who have content or a clear product plan and manage their own marketing.",
+      "path.tech.model.label": "How it works",
+      "path.tech.model.value": "Scope-based one-time implementation fee plus an optional recurring maintenance and technical support care plan.",
+      "path.tech.b1": "Complete branded digital academy & responsive pages",
+      "path.tech.b2": "Courses, ebooks, bundles, and membership structures",
+      "path.tech.b3": "Verified payment integration & checkout setup",
+      "path.tech.b4": "Hosting coordination, updates, and technical support",
+      "path.tech.cta1": "Request Technology Scope",
+      "path.tech.cta2": "Explore Details",
+
+      "path.growth.num": "02",
+      "path.growth.badge": "Strategic Partnership",
+      "path.growth.title": "Growth Partnerships",
+      "path.growth.desc": "A strategic partnership combining academy development, offer creation, sales funnels, marketing campaigns, advertising strategy, email marketing, and conversion optimization.",
+      "path.growth.fit.label": "Best for",
+      "path.growth.fit.value": "Established creators and subject-matter experts who want ARABYLEAD to actively help commercialize and scale sales.",
+      "path.growth.model.label": "How it works",
+      "path.growth.model.value": "ARABYLEAD earns an agreed commission defined transparently in writing (optionally combined with a setup fee).",
+      "path.growth.b1": "Academy technology & ongoing technical operations",
+      "path.growth.b2": "Offer creation, positioning, and pricing logic",
+      "path.growth.b3": "Sales funnels, marketing campaigns & email marketing",
+      "path.growth.b4": "Advertising strategy & conversion optimization",
+      "path.growth.cta1": "Apply for a Partnership",
+      "path.growth.cta2": "How Partnerships Work",
+
+      "solutions.principle.lead": "Our strategic principle:",
+      "solutions.principle.body": "We offer a clear technology service to clients who only need infrastructure, and a growth partnership to creators who want active commercialization and growth support.",
+
+      // Service 01: Technology Solutions (#technology-solutions)
+      "tech.eyebrow": "01 / Technology Solutions",
+      "tech.title": "Complete digital academy infrastructure",
+      "tech.lead": "A reliable, professionally structured platform so you can deliver courses, ebooks, and digital products while staying focused on your audience.",
+
+      "tech.s1.title": "Academy Design & Setup",
+      "tech.s1.desc": "Branded website, core pages, clear navigation, and responsive layouts built around your identity.",
+      "tech.s2.title": "Course & Ebook Management",
+      "tech.s2.desc": "Organized structures for online courses, ebooks, bundles, and memberships tailored to your scope.",
+      "tech.s3.title": "Student Experience & Admin",
+      "tech.s3.desc": "Smooth registration, login, student dashboard, content management, student tools, and reporting.",
+      "tech.s4.title": "Payment Integration",
+      "tech.s4.desc": "Integration with an eligible payment provider verified for your country, currency, and business model, plus checkout, bundles, and discount codes.",
+      "tech.s5.title": "Email & Automation",
+      "tech.s5.desc": "Transactional emails for purchases and access, connected with your agreed marketing tools.",
+      "tech.s6.title": "Hosting, Maintenance & Support",
+      "tech.s6.desc": "Hosting coordination, routine updates and backups where applicable, monitoring, and technical support.",
+
+      "tech.note1.title": "Scope-based delivery & clear boundaries",
+      "tech.note1.desc": "Implementation covers discovery, setup, branding, agreed features, testing, and launch. Ongoing care covers defined maintenance and support, with new custom features or third-party costs quoted separately.",
+      "tech.note2.title": "Full ownership & seller control",
+      "tech.note2.desc": "Your academy connects to your own eligible payment account where you are the seller, and you retain full ownership of your courses, ebooks, brand assets, and content.",
+      "tech.cta.text": "Ready to build or upgrade your digital academy platform?",
+      "tech.cta.btn": "Discuss Technology Solutions",
+
+      // Service 02: Growth Partnerships (#growth-partnerships)
+      "growth.eyebrow": "02 / Growth Partnerships",
+      "growth.title": "Shared execution to grow your education business",
+      "growth.lead": "For creators who want more than software setup — a collaborative partnership connecting academy technology with offer strategy, funnels, and marketing execution.",
+
+      "growth.split.araby.title": "What ARABYLEAD Contributes",
+      "growth.split.araby.1": "Academy platform setup and ongoing technical operations",
+      "growth.split.araby.2": "Offer creation, positioning, value proposition, and pricing logic",
+      "growth.split.araby.3": "Sales funnels, landing pages, and checkout flow optimization",
+      "growth.split.araby.4": "Marketing campaigns, advertising strategy, and email marketing",
+      "growth.split.araby.5": "Conversion tracking, analytics review, and ongoing optimization",
+
+      "growth.split.creator.title": "What the Creator Contributes",
+      "growth.split.creator.1": "Subject-matter expertise and high-value educational content",
+      "growth.split.creator.2": "Personal brand authority and engaged audience access",
+      "growth.split.creator.3": "Timely feedback and approvals on offers and campaigns",
+      "growth.split.creator.4": "Active participation in content promotion and launches",
+      "growth.split.creator.5": "Subject-matter accuracy and quality learner delivery",
+
+      "growth.g1.title": "Product Strategy",
+      "growth.g1.desc": "Identify and package courses, ebooks, coaching, bundles, or memberships into a clear education business.",
+      "growth.g2.title": "Offer Creation",
+      "growth.g2.desc": "Define positioning, value proposition, pricing logic, bonuses, and structured launch offers.",
+      "growth.g3.title": "Sales Funnels",
+      "growth.g3.desc": "Build academy pages, high-clarity landing pages, checkout flows, and conversion tracking.",
+      "growth.g4.title": "Marketing Campaigns & Ads",
+      "growth.g4.desc": "Plan marketing campaigns and advertising strategy aligned with your audience and product positioning.",
+      "growth.g5.title": "Email Marketing",
+      "growth.g5.desc": "Launch sequences, nurture emails, and customer lifecycle flows that drive repeat learning and sales.",
+      "growth.g6.title": "Conversion Optimization",
+      "growth.g6.desc": "Review conversion paths, sales data, refunds, and learner feedback with regular partnership reviews.",
+
+      "growth.note1.title": "Transparent commission agreement",
+      "growth.note1.desc": "Every Growth Partnership is negotiated individually with written definitions of covered products, eligible net collected revenue, deductions, payout schedules, and ownership rights.",
+      "growth.note2.title": "Direct ad accounts & realistic expectations",
+      "growth.note2.desc": "Creators fund advertising platforms directly from their own ad accounts, and compliant payment flows are verified before launch. We focus on disciplined execution — never guaranteed-sales claims.",
+      "growth.cta.text": "Looking for a committed partner to commercialize and grow your expertise?",
+      "growth.cta.btn": "Discuss a Growth Partnership",
+
+      // Who We Work With (#audiences)
+      "audiences.eyebrow": "Who We Work With",
+      "audiences.title": "Built for creators turning expertise into revenue",
+      "audiences.lead": "We choose every engagement for fit, product readiness, and clear alignment across Arabic-speaking and English-speaking markets.",
+
+      "aud.1.title": "Established Creators & Influencers",
+      "aud.1.desc": "You have an audience and need a branded place to sell courses, memberships, ebooks, or coaching professionally.",
+      "aud.1.fit": "Best fit: Technology Solutions or Growth Partnership",
+      "aud.2.title": "Coaches & Subject-Matter Experts",
+      "aud.2.desc": "You want to package your expertise into a structured offer, online learning experience, and scalable sales system.",
+      "aud.2.fit": "Best fit: Growth Partnership",
+      "aud.3.title": "Educators With Existing Products",
+      "aud.3.desc": "You already sell digital education products and want better checkout, student experience, automation, and reporting.",
+      "aud.3.fit": "Best fit: Technology Solutions",
+
+      // About ARABYLEAD (#about)
+      "about.eyebrow": "About ARABYLEAD",
+      "about.title": "Connecting academy technology with real business growth",
+      "about.p1": "ARABYLEAD is a digital education infrastructure and growth partner for coaches, educators, experts, and content creators. We make it easier to turn knowledge into a structured online education business — with the platform, systems, and growth support needed to sell and serve customers professionally.",
+      "about.p2": "Our value comes from connecting the technical layer (academy, payments, student systems) with the commercial layer (offers, funnels, and marketing) so everything works together as one business.",
+
+      "about.is.title": "What ARABYLEAD Is",
+      "about.is.body": "A specialist partner for digital academies, creator monetization infrastructure, and education-business growth.",
+      "about.isnot.title": "What ARABYLEAD Is Not",
+      "about.isnot.body": "A generic website agency, a promise of guaranteed sales, or simply a payment gateway reseller.",
+
+      "about.purpose.title": "Purpose",
+      "about.purpose.desc": "Make professional digital education businesses more accessible to creators.",
+      "about.mission.title": "Mission",
+      "about.mission.desc": "Provide the technology, commercial systems, and growth support creators need to package, sell, and deliver knowledge online.",
+      "about.vision.title": "Vision",
+      "about.vision.desc": "Become a trusted infrastructure and growth partner for creator-led education businesses across multiple markets.",
+
+      "about.v1.title": "Professional",
+      "about.v1.desc": "Organized, reliable, and built on written clarity.",
+      "about.v2.title": "Practical",
+      "about.v2.desc": "Focused on real implementation over buzzwords.",
+      "about.v3.title": "Growth-Minded",
+      "about.v3.desc": "Commercially aware without exaggerated claims.",
+      "about.v4.title": "Collaborative",
+      "about.v4.desc": "Working alongside creators, never above them.",
+
+      // FAQ (#faq)
+      "faq.eyebrow": "FAQ",
+      "faq.title": "Common questions",
+      "faq.lead": "Clear answers on how our two services, ownership, payments, and bilingual support work.",
+
+      "faq.q1": "Should I choose Technology Solutions or a Growth Partnership?",
+      "faq.a1": "Choose Technology Solutions if you already manage your own offers, audience, and marketing and need a dependable branded academy built and maintained for you. Choose a Growth Partnership if you want ARABYLEAD to work alongside you on offer creation, sales funnels, email marketing, campaigns, advertising strategy, and conversion optimization under an agreed commission model.",
+      "faq.q2": "How are pricing and commissions structured?",
+      "faq.a2": "Technology Solutions are scoped individually with a one-time implementation fee and an optional monthly maintenance and support plan. Growth Partnerships are negotiated per partner with an agreed commission structure documented clearly in writing, including eligible revenue definitions and responsibilities.",
+      "faq.q3": "Who owns my courses, ebooks, and brand?",
+      "faq.a3": "You retain full ownership of your original courses, ebooks, brand assets, and educational content. ARABYLEAD retains ownership of its pre-existing reusable code, platform components, internal processes, and tools. Specific licensing and transition terms are always stated clearly in your agreement.",
+      "faq.q4": "How are payment accounts and advertising budgets handled?",
+      "faq.a4": "Payment setups are verified per client, country, and business model before launch — prioritizing your own eligible payment account for Technology Solutions when you are the seller. For Growth Partnerships, creators pay advertising platforms directly from their own ad accounts while campaign management and revenue-share terms are defined in writing.",
+      "faq.q5": "Do you support both Arabic and English academies?",
+      "faq.a5": "Yes. We build and support both Arabic (RTL) and English (LTR) digital academies, serving Arabic-speaking creators in the GCC and North Africa as well as English-speaking markets where delivery, payment, and support requirements align.",
+
+      // Contact (#contact)
+      "contact.eyebrow": "Contact",
+      "contact.title": "Discuss Your Academy",
+      "contact.lead": "Share your audience, products, and goals. We will review fit and recommend whether Technology Solutions or a Growth Partnership is the best starting point.",
+      "contact.address.line1": "500 4th St NW",
+      "contact.address.line2": "Suite 102 #1639",
+      "contact.address.line3": "Albuquerque, NM 87102",
+      "contact.address.line4": "United States",
+
+      "form.service.legend": "Which service are you exploring?",
+      "form.service.tech": "Technology Solutions",
+      "form.service.growth": "Growth Partnership",
+      "form.service.unsure": "Help Me Decide",
+      "form.name.label": "Full Name",
+      "form.name.error": "Please enter your full name.",
+      "form.email.label": "Email Address",
+      "form.email.hint": "We will reply to this email address.",
+      "form.email.error": "Enter a valid email address (for example, name@domain.com).",
+      "form.brand.label": "Creator Brand, Channel, or Website",
+      "form.brand.hint": "Optional — helps us understand your audience and current setup.",
+      "form.goals.label": "Audience, Products & Goals",
+      "form.goals.hint": "Tell us what you teach or plan to sell (courses, ebooks, memberships, coaching) and what you want to achieve.",
+      "form.goals.error": "Please share a brief note about your audience, products, and goals.",
+      "form.submit": "Send Inquiry",
+      "form.note": "Opens your email client pre-filled to contact@arabylead.com.",
+      "form.status.ready": "Your email draft to contact@arabylead.com is ready. If your email app did not open automatically, email us directly at",
+      "form.copy.btn": "Copy email address",
+      "form.copy.done": "Copied contact@arabylead.com",
+
+      // Footer
+      "footer.explore.aria": "Footer navigation",
+      "footer.social.aria": "Social links",
+      "footer.privacy": "Privacy Policy",
+      "footer.terms": "Terms of Service",
+      "footer.refund": "Refund Policy",
+      "footer.copyright.suffix": "ARABYLEAD LLC. All rights reserved.",
+
+      // Legal Common
+      "legal.eyebrow": "Legal",
+      "legal.back": "Back to ARABYLEAD Home",
+      "legal.updated": "Last updated: December 31, 2026.",
+      "legal.contact.heading": "Contact Information",
+
+      // Privacy Policy
+      "privacy.title": "Privacy Policy",
+      "privacy.lead": "This Privacy Policy explains how ARABYLEAD LLC collects, uses, protects, and shares information when you visit our website, contact us, or engage our Technology Solutions or Growth Partnerships services.",
+      "privacy.s1.h": "Overview",
+      "privacy.s1.p1": "ARABYLEAD LLC (\"ARABYLEAD,\" \"we,\" \"us,\" or \"our\") respects your privacy. This policy applies to information collected through our website, inquiries, consultations, digital academy implementation, maintenance care plans, and growth partnership engagements.",
+      "privacy.s1.p2": "By using our website or communicating with us about our services, you agree to the practices described in this Privacy Policy.",
+      "privacy.s2.h": "Information Collected",
+      "privacy.s2.p1": "We may collect contact and business details you provide directly, including your name, email address, creator brand or website, audience overview, product plans, and inquiry messages.",
+      "privacy.s2.p2": "When delivering services, we may also process operational records, invoices, project communications, and basic website analytics such as pages viewed, browser type, device type, and language preference.",
+      "privacy.s3.h": "Cookies & Preferences",
+      "privacy.s3.p1": "Our website may use essential storage or cookies to remember preferences such as your selected display language (English or Arabic) and understand general site performance. You can control cookies and storage through your browser settings.",
+      "privacy.s4.h": "Inquiries & Communications",
+      "privacy.s4.p1": "When you submit an inquiry or email us at contact@arabylead.com, we use the information you share to evaluate fit between Technology Solutions and Growth Partnerships, prepare proposals, deliver agreed services, and maintain legitimate business records.",
+      "privacy.s5.h": "Payment Providers & Third-Party Tools",
+      "privacy.s5.p1": "Payments for services or digital academy transactions are handled through verified third-party payment providers appropriate for the client, country, and business model. We do not store full payment card numbers on this website. Third-party providers for hosting, email delivery, analytics, and payment processing handle data under their own privacy and security policies.",
+      "privacy.s6.h": "Data Protection & Retention",
+      "privacy.s6.p1": "We apply reasonable administrative, technical, and organizational safeguards to protect business and personal information. While no method of electronic storage or transmission is completely secure, we limit access and retain records only as long as reasonably required for service delivery, compliance, and dispute resolution.",
+      "privacy.s7.h": "Your Rights",
+      "privacy.s7.p1": "Depending on your jurisdiction, you may request access, correction, deletion, or restriction of your personal information, or opt out of marketing communications by contacting us at contact@arabylead.com. We may verify your identity before completing certain requests.",
+      "privacy.aside.aria": "Privacy Policy summary",
+      "privacy.aside.1.t": "Scope",
+      "privacy.aside.1.d": "Website visits, inquiries, Technology Solutions, and Growth Partnerships.",
+      "privacy.aside.2.t": "Payments",
+      "privacy.aside.2.d": "Handled by verified third-party providers; card numbers are not stored here.",
+      "privacy.aside.3.t": "Control",
+      "privacy.aside.3.d": "Request access, updates, deletion, or opt-out via contact@arabylead.com.",
+
+      // Terms of Service
+      "terms.title": "Terms of Service",
+      "terms.lead": "These Terms of Service govern your use of the ARABYLEAD LLC website and outline the general framework for our Technology Solutions and Growth Partnerships engagements.",
+      "terms.s1.h": "Acceptance of Terms",
+      "terms.s1.p1": "By accessing our website, submitting an inquiry, or engaging ARABYLEAD LLC for services, you agree to these Terms of Service alongside any written service agreement, proposal, statement of work, or partnership contract signed for your engagement.",
+      "terms.s1.p2": "Where a separate written contract conflicts with these general website terms, the specific signed agreement controls for that engagement.",
+      "terms.s2.h": "Services Offered",
+      "terms.s2.p1": "ARABYLEAD LLC operates two core service lines for creators, coaches, and educators: (1) Technology Solutions — digital academy setup, customization, payment integration, course and ebook management, hosting coordination, maintenance, and technical support; and (2) Growth Partnerships — collaborative academy operations, offer creation, sales funnels, marketing campaigns, advertising strategy, email marketing, and conversion optimization under agreed partnership terms.",
+      "terms.s2.p2": "Exact deliverables, timelines, exclusions, service levels, and payment flows are defined in writing for each client before project work begins.",
+      "terms.s3.h": "Fees, Commissions & Third-Party Costs",
+      "terms.s3.p1": "Technology Solutions fees (such as implementation and optional maintenance care plans) and Growth Partnership revenue-share terms (including eligible revenue definitions, deductions, and payout schedules) are agreed in writing per client.",
+      "terms.s3.p2": "Unless expressly included in a signed agreement, advertising spend, payment-processing fees, taxes, legal advice, video production, and third-party software subscriptions remain the responsibility of the client.",
+      "terms.s4.h": "Ownership & Intellectual Property",
+      "terms.s4.p1": "Creators retain ownership of their original courses, ebooks, educational materials, personal brand assets, and supplied content, subject to the applicable written agreement.",
+      "terms.s4.p2": "ARABYLEAD LLC retains ownership of its pre-existing reusable code, platform components, templates, internal processes, and tools. Any custom work licenses and post-termination transition access are stated explicitly in the client contract.",
+      "terms.s5.h": "Client Responsibilities & No Guaranteed Outcomes",
+      "terms.s5.p1": "Clients are responsible for accurate information, timely approvals, content readiness, lawful offers, and compliance with applicable laws and platform rules.",
+      "terms.s5.p2": "ARABYLEAD LLC does not guarantee specific revenue or sales outcomes. Commercial performance depends on product quality, audience engagement, pricing, market demand, and ongoing execution.",
+      "terms.s6.h": "Limitation of Liability",
+      "terms.s6.p1": "To the fullest extent permitted by law, ARABYLEAD LLC is not liable for indirect, incidental, special, consequential, or punitive damages, including lost revenue, lost profits, or business interruption. Total aggregate liability related to this website or services will not exceed the fees paid to ARABYLEAD LLC for the specific service giving rise to the claim.",
+      "terms.s7.h": "Governing Law",
+      "terms.s7.p1": "These Terms are governed by the laws of the State of New Mexico, United States, without regard to conflict of law principles, unless a signed client contract specifies otherwise.",
+      "terms.aside.aria": "Terms of Service summary",
+      "terms.aside.1.t": "Two Service Lines",
+      "terms.aside.1.d": "Technology Solutions and Growth Partnerships defined in written agreements.",
+      "terms.aside.2.t": "Clear Ownership",
+      "terms.aside.2.d": "Creators own their courses and brand; ARABYLEAD retains reusable platform tools.",
+      "terms.aside.3.t": "Realistic Expectations",
+      "terms.aside.3.d": "Transparent scopes and responsibilities with no guaranteed-sales claims.",
+
+      // Refund Policy
+      "refund.title": "Refund Policy",
+      "refund.lead": "This Refund Policy explains how ARABYLEAD LLC handles cancellations, billing questions, and refund requests across Technology Solutions implementation, maintenance care plans, and Growth Partnerships.",
+      "refund.s1.h": "General Policy",
+      "refund.s1.p1": "ARABYLEAD LLC delivers custom digital academy infrastructure, technical support, and strategic partnership services. Refund eligibility depends on the specific engagement type, work stage, deliverables completed, and the signed written agreement governing your project.",
+      "refund.s1.p2": "We review all requests in good faith. Fees for completed implementation milestones, delivered technical work, and active service periods already rendered are generally non-refundable unless required by law or expressly stated in writing.",
+      "refund.s2.h": "Technology Solutions Implementation",
+      "refund.s2.p1": "For academy implementation projects, payments tied to discovery, configuration, customization, or delivered milestones are evaluated according to the signed statement of work. If an engagement is cancelled before work begins and no resources have been allocated, a refund may be issued minus any non-refundable third-party or processing costs.",
+      "refund.s3.h": "Maintenance & Technical Care Plans",
+      "refund.s3.p1": "Recurring maintenance and technical support plans can be cancelled in advance of the next billing cycle as specified in your care agreement. Partial-period refunds are generally not issued once support availability and maintenance coverage for that billing cycle have begun.",
+      "refund.s4.h": "Growth Partnerships",
+      "refund.s4.p1": "Revenue-share calculations, customer refunds, chargebacks, delayed refund adjustments, and termination procedures for Growth Partnerships are governed by the written partnership agreement signed prior to launch.",
+      "refund.s5.h": "Technical Delivery Issues",
+      "refund.s5.p1": "If a documented technical issue within our agreed scope prevents proper delivery of a contracted deliverable, we will work promptly to resolve it in accordance with your project agreement.",
+      "refund.s6.h": "Direct Resolution Before Chargebacks",
+      "refund.s6.p1": "Please contact us directly at contact@arabylead.com before initiating a payment dispute or chargeback. Most billing, scope, or delivery questions can be resolved quickly through direct written communication.",
+      "refund.aside.aria": "Refund Policy summary",
+      "refund.aside.1.t": "Written Scope First",
+      "refund.aside.1.d": "Signed proposals and agreements govern project milestones and cancellations.",
+      "refund.aside.2.t": "Care Plans",
+      "refund.aside.2.d": "Cancel prior to the next billing cycle per your maintenance terms.",
+      "refund.aside.3.t": "Direct Support",
+      "refund.aside.3.d": "Reach out to contact@arabylead.com first for fast billing resolution."
     },
+
     ar: {
-      common: {
-        brandAria: "الصفحة الرئيسية لـ ARABYLEAD LLC",
-        primaryNavAria: "التنقل الرئيسي",
-        footerNavAria: "روابط التذييل",
-        socialAria: "حسابات التواصل الاجتماعي",
-        instagramAria: "إنستغرام",
-        openMenu: "فتح القائمة",
-        closeMenu: "إغلاق القائمة",
-        backToTop: "العودة إلى الأعلى",
-        langGroupAria: "اختيار اللغة",
-        switchToEn: "EN — الإنجليزية",
-        switchToAr: "AR — العربية",
-        navHome: "الرئيسية",
-        navServices: "الخدمات",
-        navOutcomes: "النتائج",
-        navAbout: "من نحن",
-        navContact: "تواصل معنا",
-        navCta: "اعمل معنا",
-        footerPrivacy: "سياسة الخصوصية",
-        footerTerms: "شروط الخدمة",
-        footerRefund: "سياسة الاسترجاع",
-        copyright: "© {year} ARABYLEAD LLC. جميع الحقوق محفوظة.",
-        countryUs: "الولايات المتحدة الأمريكية"
-      },
-      home: {
-        metaTitle: "ARABYLEAD | حوّل جمهورك إلى مصدر دخل",
-        metaDescription: "تساعد ARABYLEAD صناع المحتوى والمدربين والخبراء على تحقيق الدخل من جمهورهم وبيع المنتجات الرقمية عبر عروض استراتيجية وأنظمة مبيعات وحلول نمو فعّالة.",
-        ogLocale: "ar_AR",
-        heroEyebrow: "حوّل جمهورك إلى عملاء",
-        heroTitle: "نساعد صناع المحتوى على تحويل جمهورهم إلى مصدر دخل",
-        heroCopy: "نساعد صناع المحتوى والمدربين والخبراء على تحقيق الدخل من جمهورهم عبر تحويل خبراتهم ومعرفتهم إلى منتجات رقمية قابلة للبيع يطلبها الجمهور، وبناء الأنظمة التي تدفعها نحو البيع باستمرار.",
-        heroCtaPrimary: "ابدأ محادثة معنا",
-        heroCtaSecondary: "استكشف خدماتنا",
-        heroMetricsAria: "أبرز نتائج صناع المحتوى",
-        heroMetric1Title: "عروض قابلة للبيع",
-        heroMetric1Sub: "مصاغة بناءً على ما يرغب جمهورك في شرائه",
-        heroMetric2Title: "تحويل المتابعين لعملاء",
-        heroMetric2Sub: "تحويل الانتباه والثقة إلى مبيعات حقيقية",
-        heroMetric3Title: "مبيعات مستدامة",
-        heroMetric3Sub: "أنظمة مصممة لتنمية أعمالك في المنتجات الرقمية",
-        heroVisualAria: "رسم توضيحي لتحقيق الدخل من الجمهور ونمو المنتجات الرقمية",
-        servicesEyebrow: "خدماتنا",
-        servicesTitle: "حلول تحوّل اهتمام جمهورك إلى مبيعات لمنتجاتك الرقمية",
-        servicesSubtitle: "بدءاً من صياغة خبرتك في عرض رقمي جذاب وصولاً إلى تجربة شراء سلسة، صُمّم كل حل لمساعدتك على تحقيق الدخل من جمهورك وزيادة فرص المبيعات.",
-        service1Title: "عروض لا تُقاوم",
-        service1Desc: "حوّل خبرتك ومعرفتك إلى عروض رقمية عالية القيمة من خلال تموضع واضح، وتسعير مدروس، ومكافآت ذكية ترفع القيمة المُدركة وتجعل جمهورك راغباً في الشراء.",
-        service2Title: "مسارات المبيعات",
-        service2Desc: "حوّل المتابعين والزوار المهتمين إلى عملاء فعليين عبر رحلة شراء استراتيجية مصممة لتحويل الانتباه إلى مبيعات مستمرة.",
-        service3Title: "حلول الدفع",
-        service3Desc: "اجعل شراء منتجاتك الرقمية بسيطاً وسلساً وآمناً عبر تجارب دفع موثوقة تزيل أي عوائق بين اهتمام العميل وإتمام الشراء.",
-        service4Title: "تحسين معدل التحويل",
-        service4Desc: "طوّر تجربة الشراء وأداء المبيعات ليتمكن عدد أكبر من الزوار المهتمين من اتخاذ القرار وإتمام الشراء والتحول إلى عملاء.",
-        service5Title: "التسويق",
-        service5Desc: "صل إلى الجمهور المناسب، واجذب المشترين المؤهلين، واصنع فرصاً متجددة لبيع منتجاتك الرقمية وتنمية حضورك.",
-        whoEyebrow: "من نخدم",
-        whoTitle: "مصمّم لصناع المحتوى وأعمال المنتجات الرقمية",
-        whoSubtitle: "نعمل مع صناع المحتوى والمدربين والمستشارين والمعلمين والخبراء ورواد الأعمال الرقميين الراغبين في تحويل معرفتهم وجمهورهم إلى مصدر دخل من المنتجات الرقمية.",
-        who1Title: "الدورات التدريبية",
-        who1Desc: "حوّل خبرتك إلى دورات تعليمية متكاملة عبر الإنترنت تقدّم قيمة حقيقية لجمهورك وتولّد فرص مبيعات مستمرة.",
-        who2Title: "برامج التدريب",
-        who2Desc: "قدّم برامجك التدريبية والاستشارية في صورة عروض واضحة تمنح عملاءك مساراً واثقاً من الاهتمام إلى الاشتراك.",
-        who3Title: "القوالب الرقمية",
-        who3Desc: "استثمر في القوالب والأدوات الجاهزة والموارد العملية التي تمنح جمهورك فائدة فورية ودافعاً واضحاً للشراء.",
-        who4Title: "العضويات الرقمية",
-        who4Desc: "ابنِ فرص دخل متكررة حول مجتمعات رقمية ومكتبات محتوى حصرية تقدّم قيمة متواصلة للأعضاء.",
-        who5Title: "الكتب والأدلة الإلكترونية",
-        who5Desc: "حوّل أفكارك وخبراتك إلى أدلة عملية وكتب إلكترونية سهلة الاقتناء تساعدك على تحويل المتابعين إلى عملاء.",
-        who6Title: "الخدمات الرقمية",
-        who6Desc: "صِغ خبرتك المتخصصة في عروض رقمية واضحة وقابلة للتوسع تجذب العملاء المناسبين وتحفّزهم على الشراء.",
-        outcomesEyebrow: "النتائج",
-        outcomesTitle: "من الجمهور إلى العوائد",
-        outcomesSubtitle: "جمهورك الحالي يمثّل فرصة حقيقية بحد ذاته. نساعدك على تحويل هذا الانتباه إلى مشروع منتجات رقمية متكامل، عبر العرض المناسب وتجربة الشراء الواضحة والنظام المصمم لتوليد المبيعات.",
-        outcome1Title: "اهتمام وثقة قائمة",
-        outcome1Desc: "لقد بنيت ثقة حقيقية مع متابعيك بالفعل، ونحن نساعدك على تفعيل القيمة التجارية الكامنة في الجمهور الذي تمتلكه اليوم.",
-        outcome2Title: "عرض رقمي مربح",
-        outcome2Desc: "تُصاغ خبرتك ومعرفتك في عرض منتج رقمي واضح وجذاب، مصمم حول ما يبحث عنه جمهورك ويرغب في شرائه فعلاً.",
-        outcome3Title: "عملاء يشترون بثقة",
-        outcome3Desc: "ينتقل المتابعون المهتمون بانسيابية من متابعة محتواك إلى إتمام الطلب عبر تجربة شراء واضحة ومقنعة.",
-        outcome4Title: "نمو مستدام في المبيعات",
-        outcome4Desc: "نظام مبيعات موثوق يساعدك على بيع منتجاتك الرقمية باستمرار وتنمية مصدر دخلك الرقمي على المدى الطويل.",
-        aboutEyebrow: "عن ARABYLEAD",
-        aboutTitle: "نؤمن بأن كل جمهور يحمل إمكانات حقيقية.",
-        aboutP1: "يقضي صناع المحتوى سنوات في بناء الثقة ومشاركة المعرفة وتنمية مجتمعاتهم. ونحن نؤمن بأن هذا الجمهور قادر على أن يصبح أكثر من مجرد مشاهدات ومتابعين وتفاعل.",
-        aboutP2: "تساعد ARABYLEAD صناع المحتوى على تحويل معرفتهم وتأثيرهم وجمهورهم إلى مشاريع منتجات رقمية، لخلق فرص دخل جديدة انطلاقاً مما يعرفونه بالفعل والمجتمع الذي بنوه.",
-        aboutStat1Title: "تحقيق الدخل من الجمهور",
-        aboutStat1Sub: "تحويل ثقة الجمهور وتفاعله إلى عملاء ومبيعات حقيقية",
-        aboutStat2Title: "منتجات رقمية فقط",
-        aboutStat2Sub: "تركيز حصري على الدورات والتدريب والأدلة والعروض الرقمية",
-        aboutStat3Title: "مصمّم لمبيعات مستمرة",
-        aboutStat3Sub: "عروض وتجارب شراء تهدف لبناء نمو طويل الأمد",
-        whyEyebrow: "لماذا ARABYLEAD",
-        whyTitle: "تركيز كامل على النتائج التي تنمّي أعمالك في المنتجات الرقمية",
-        why1Title: "تفكير يركز على تحقيق الدخل",
-        why1Desc: "كل خطوة تتمحور حول مساعدتك على تحويل ثقة جمهورك وخبرتك إلى فرص دخل حقيقية من المنتجات الرقمية.",
-        why2Title: "تخصص في المنتجات الرقمية",
-        why2Desc: "نعمل حصرياً مع صناع المحتوى والمدربين والخبراء في المنتجات الرقمية، ولا نستهدف تجارة المنتجات المادية.",
-        why3Title: "تحويل الانتباه إلى مبيعات",
-        why3Desc: "نربط بين المشاهدات والمتابعة والتفاعل وبين مسار واضح يهيّئ المتابع ليصبح عميلاً.",
-        why4Title: "عروض استراتيجية",
-        why4Desc: "تموضع وتسعير وتقديم مدروس يجعل منتجاتك الرقمية مقنعة وواضحة وسهلة الاختيار.",
-        why5Title: "تجارب تركز على التحويل",
-        why5Desc: "رحلات عملاء واضحة وتجارب دفع خالية من التعقيد تساعد عدداً أكبر من الزوار على إتمام الشراء.",
-        why6Title: "أنظمة مصممة للنمو",
-        why6Desc: "أسس متينة تمكّنك من بيع منتجاتك الرقمية باستمرار وتطوير نشاطك الرقمي بثقة.",
-        faqEyebrow: "الأسئلة الشائعة",
-        faqTitle: "أسئلة متكررة",
-        faq1Q: "لمن تناسب خدمات ARABYLEAD؟",
-        faq1A: "نعمل مع صناع المحتوى والمدربين والمعلمين والخبراء الذين بنوا جمهوراً أو يمتلكون معرفة متخصصة ويرغبون في تحقيق الدخل منها عبر بيع المنتجات الرقمية.",
-        faq2Q: "ماذا لو لم يكن لدي عرض منتج رقمي جاهز بعد؟",
-        faq2A: "نساعدك على تحويل خبرتك ومعرفتك الحالية إلى عرض منتج رقمي واضح وعالي القيمة — يشمل التموضع والتسعير والمزايا الإضافية — ليمنح جمهورك سبباً قوياً للشراء.",
-        faq3Q: "هل يمكنكم المساعدة إذا كنت أبيع منتجات رقمية بالفعل؟",
-        faq3A: "نعم. إذا كان لديك منتج رقمي حالي وتطمح إلى مبيعات أكثر استقراراً، نساعدك على تطوير العرض ورحلة العميل وتجربة الشراء والتسويق لزيادة فرص التحويل والمبيعات.",
-        faq4Q: "كيف نبدأ العمل معاً؟",
-        faq4A: "أرسل لنا رسالة عبر نموذج التواصل أدناه مع نبذة عن جمهورك وخبرتك وأهدافك، وسنبدأ معك محادثة لاستكشاف أفضل طريقة لتحويل جمهورك إلى دخل من المنتجات الرقمية.",
-        contactEyebrow: "تواصل معنا",
-        contactTitle: "هل أنت مستعد لتحويل جمهورك إلى مصدر دخل؟",
-        contactCopy: "دعنا نستكشف كيف يمكنك تحويل جمهورك ومعرفتك وخبرتك إلى منتج رقمي يفتح لك فرص مبيعات ودخل جديدة.",
-        formNameLabel: "الاسم",
-        formNamePlaceholder: "الاسم الكامل",
-        formEmailLabel: "البريد الإلكتروني",
-        formEmailPlaceholder: "name@example.com",
-        formBusinessLabel: "المشروع أو القناة",
-        formBusinessPlaceholder: "اسم علامتك التجارية أو حسابك أو مجالك",
-        formMessageLabel: "الرسالة",
-        formMessagePlaceholder: "أخبرنا باختصار عن جمهورك أو فكرة منتجك الرقمي أو أهدافك...",
-        formSubmit: "ابدأ المحادثة",
-        errRequiredName: "يرجى إدخال اسمك.",
-        errRequiredEmail: "يرجى إدخال بريدك الإلكتروني.",
-        errInvalidEmail: "يرجى إدخال بريد إلكتروني صحيح.",
-        errRequiredBusiness: "يرجى إدخال اسم مشروعك أو علامتك التجارية.",
-        errRequiredMessage: "يرجى كتابة رسالة مختصرة حول أهدافك.",
-        formErrorSummary: "يرجى مراجعة الحقول الموضّحة قبل إرسال الرسالة.",
-        formSuccess: "يتم الآن فتح تطبيق البريد الإلكتروني لإرسال رسالتك إلى contact@arabylead.com. إذا لم يفتح تلقائياً، يمكنك مراسلتنا مباشرة على contact@arabylead.com.",
-        formMailSubject: "استفسار حول المنتجات الرقمية من {name} ({business})"
-      },
-      privacy: {
-        metaTitle: "سياسة الخصوصية | ARABYLEAD LLC",
-        metaDescription: "اطلع على سياسة الخصوصية الخاصة بشركة ARABYLEAD LLC، بما في ذلك كيفية جمع المعلومات واستخدامها وحمايتها فيما يتعلق بالخدمات الرقمية ونماذج التواصل والتحليلات والمدفوعات.",
-        ogLocale: "ar_AR",
-        eyebrow: "قانوني",
-        title: "سياسة الخصوصية",
-        lead: "آخر تحديث: 31 يوليو 2026. توضح سياسة الخصوصية هذه كيفية قيام شركة ARABYLEAD LLC بجمع المعلومات واستخدامها وحمايتها ومشاركتها عند زيارتك لموقعنا الإلكتروني أو تواصلك معنا أو شرائك منتجات رقمية أو استخدام خدماتنا.",
-        contentAria: "محتوى سياسة الخصوصية",
-        summaryAria: "ملخص سياسة الخصوصية",
-        s1Title: "نظرة عامة",
-        s1P1: "تحترم شركة ARABYLEAD LLC (\"ARABYLEAD\" أو \"نحن\") خصوصيتك. تنطبق هذه السياسة على المعلومات التي يتم جمعها عبر موقعنا الإلكتروني، ونماذج التواصل، والاستشارات، وتقديم الخدمات، ومعاملات المنتجات الرقمية، والمراسلات ذات الصلة.",
-        s1P2: "باستخدامك لموقعنا الإلكتروني أو خدماتنا، فإنك توافق على الممارسات الموضحة في سياسة الخصوصية هذه.",
-        s2Title: "المعلومات التي نجمعها",
-        s2P1: "قد نجمع بيانات التواصل، بما في ذلك الاسم، وعنوان البريد الإلكتروني، واسم النشاط التجاري، ومحتوى الرسالة. كما قد نجمع معلومات العمل اللازمة لتقييم أو تقديم خدمات المبيعات الرقمية والتسويق.",
-        s2P2: "قد نجمع تفاصيل المعاملات المتعلقة بالمشتريات أو الفواتير أو طلبات الخدمة أو الوصول إلى المنتجات الرقمية، إلى جانب معلومات استخدام الموقع مثل الصفحات التي تمت زيارتها، وعناوين الإحالة، ونوع المتصفح، ونوع الجهاز، والموقع التقريبي، وبيانات التفاعل.",
-        s3Title: "ملفات تعريف الارتباط",
-        s3P1: "قد يستخدم موقعنا ملفات تعريف الارتباط وتقنيات مشابهة لدعم الوظائف الأساسية للموقع، وتذكر التفضيلات، وفهم أنماط الاستخدام، وتحسين الأداء. يمكنك التحكم في ملفات تعريف الارتباط من خلال إعدادات المتصفح، مع ملاحظة أن تعطيلها قد يؤثر على بعض ميزات الموقع.",
-        s4Title: "التحليلات",
-        s4P1: "قد نستخدم أدوات تحليل لفهم حركة الزوار، وأداء الصفحات، ومعدلات التحويل، وسلوك المستخدمين. تُستخدم بيانات التحليلات لتحسين موقعنا وتجربة الخدمات والتسويق.",
-        s5Title: "نماذج التواصل",
-        s5P1: "عند إرسالك نموذج تواصل أو طلب استشارة أو مراسلتنا عبر البريد الإلكتروني، نستخدم المعلومات التي تقدمها للرد عليك، وتقييم احتياجاتك، وإعداد المقترحات، وتقديم الخدمات، وحفظ سجلات العمل.",
-        s6Title: "معلومات الدفع",
-        s6P1: "قد تتم معالجة المدفوعات عبر مزودي دفع خارجيين مثل Stripe أو PayPal أو منصات دفع أخرى. لا نقوم عن قصد بتخزين أرقام بطاقات الائتمان الكاملة على موقعنا، ويعالج مزودو الدفع البيانات وفقاً لسياسات الخصوصية والأمان الخاصة بهم.",
-        s7Title: "خدمات الطرف الثالث",
-        s7P1: "قد نستخدم أدوات خارجية لمعالجة المدفوعات، وإرسال البريد الإلكتروني، والتحليلات، والجدولة، وإدارة علاقات العملاء، والاستضافة، وتقديم الخدمات. ولا يعالج هؤلاء المزودون المعلومات إلا بالقدر اللازم لتقديم خدماتهم لنا أو لك.",
-        s8Title: "حماية البيانات",
-        s8P1: "نعتمد تدابير إدارية وتقنية وتنظيمية معقولة لحماية المعلومات الشخصية. ومع ذلك، لا توجد وسيلة نقل أو تخزين إلكتروني آمنة تماماً، لذا لا يمكننا ضمان الأمان المطلق.",
-        s8P2: "نحتفظ بالمعلومات للمدة اللازمة بشكل معقول لتقديم الخدمات، والامتثال للالتزامات القانونية، وحل النزاعات، وإنفاذ الاتفاقيات، والاحتفاظ بالسجلات التجارية المشروعة.",
-        s9Title: "حقوق المستخدم",
-        s9P1: "وفقاً لموقعك الجغرافي، قد يحق لك طلب الوصول إلى معلوماتك الشخصية أو تصحيحها أو حذفها أو تقييد معالجتها أو نقلها أو الاعتراض على بعض أوجه معالجتها، كما يمكنك طلب إيقاف الرسائل التسويقية.",
-        s9P2: "لممارسة حقوق الخصوصية، تواصل معنا عبر البيانات أدناه. قد نحتاج إلى التحقق من هويتك قبل الاستجابة لبعض الطلبات.",
-        s10Title: "معلومات التواصل",
-        sum1Title: "الخصوصية",
-        sum1Sub: "استخدام المعلومات وحمايتها",
-        sum2Title: "البيانات",
-        sum2Sub: "نماذج التواصل والتحليلات والمدفوعات",
-        sum3Title: "الحقوق",
-        sum3Sub: "طلبات الوصول والتصحيح والحذف وإلغاء الاشتراك"
-      },
-      terms: {
-        metaTitle: "شروط الخدمة | ARABYLEAD LLC",
-        metaDescription: "اقرأ شروط الخدمة الخاصة بشركة ARABYLEAD LLC للخدمات الرقمية والمنتجات الرقمية والمدفوعات والملكية الفكرية ومسؤوليات المستخدم والحدود القانونية.",
-        ogLocale: "ar_AR",
-        eyebrow: "قانوني",
-        title: "شروط الخدمة",
-        lead: "آخر تحديث: 31 يوليو 2026. تحكم شروط الخدمة هذه استخدامك لمواقع شركة ARABYLEAD LLC ومنتجاتها الرقمية وخدماتها الاستشارية وحلول المبيعات الرقمية والتسويق ذات الصلة.",
-        contentAria: "محتوى شروط الخدمة",
-        summaryAria: "ملخص الشروط",
-        s1Title: "قبول الشروط",
-        s1P1: "من خلال الوصول إلى موقعنا الإلكتروني، أو شراء منتج رقمي، أو طلب استشارة، أو التعاقد مع ARABYLEAD LLC للحصول على خدمات، فإنك توافق على شروط الخدمة هذه وأي اتفاقية مكتوبة أو عرض سعر أو بيان عمل أو فاتورة تنطبق على عملية الشراء.",
-        s1P2: "إذا كنت لا توافق على هذه الشروط، فيجب عليك عدم استخدام موقعنا أو شراء منتجاتنا أو طلب خدماتنا.",
-        s2Title: "الخدمات المقدمة",
-        s2P1: "تساعد ARABYLEAD LLC صناع المحتوى على بيع وتنمية منتجاتهم الرقمية من خلال تطوير العروض ومسارات المبيعات وحلول الدفع وتحسين التحويل والتسويق الرقمي.",
-        s2P2: "قد يتم تحديد نطاق المشروع والمخرجات والجداول الزمنية وحدود التعديلات والمسؤوليات في اتفاقية أو عرض مكتوب منفصل. وفي حال تعارض أي اتفاقية مكتوبة منفصلة مع هذه الشروط، تسود الاتفاقية المحددة لذلك المشروع.",
-        s3Title: "المدفوعات",
-        s3P1: "توافق على سداد جميع الرسوم الموضحة في صفحة الدفع أو الفاتورة أو العرض أو اتفاقية الخدمة المعتمدة. وما لم يُنص على خلاف ذلك، تستحق المدفوعات وفق الجدول الزمني المحدد عند الشراء أو اعتماد المشروع.",
-        s3P2: "قد يؤدي التأخر في السداد إلى تأخير العمل أو التسليم أو الوصول أو الدعم أو مواعيد الإطلاق. وتتحمل مسؤولية تقديم بيانات فوترة دقيقة وسداد أي ضرائب أو رسوم بنكية أو رسوم معالجة دفع تنطبق على معاملتك.",
-        s4Title: "الملكية الفكرية",
-        s4P1: "ما لم يُتفق على خلاف ذلك كتابياً، تحتفظ ARABYLEAD LLC بملكية المواد والأطر والقوالب والأساليب والمعرفة والعمليات والمكونات القابلة لإعادة الاستخدام المعدة مسبقاً لتقديم الخدمات.",
-        s4P2: "بعد سداد كامل المستحقات، تحصل على الحقوق المحددة في الاتفاقية السارية، أو في حال عدم وجود اتفاقية منفصلة، على حق محدود لاستخدام المخرجات النهائية المُسلّمة لأغراض عملك الخاص. ولا يجوز لك إعادة بيع أو توزيع أو ترخيص أو ادعاء ملكية المواد الخاصة بشركة ARABYLEAD LLC إلا بإذن كتابي صريح.",
-        s5Title: "مسؤوليات المستخدم",
-        s5P1: "أنت مسؤول عن تقديم معلومات دقيقة، وملاحظات في الوقت المناسب، وصلاحيات الحسابات المطلوبة، وأصول العلامة التجارية، والموافقات القانونية، ومعلومات المنتج، وأي محتوى لازم لتنفيذ المشروع.",
-        s5P2: "توافق على عدم استخدام خدماتنا أو مخرجاتنا في أي أنشطة غير قانونية أو مضللة أو مسيئة أو منتهكة للحقوق. كما تتحمل مسؤولية ضمان امتثال عروضك وادعاءاتك التسويقية ومراسلاتك مع العملاء للقوانين المعمول بها وقواعد المنصات.",
-        s6Title: "تحديد المسؤولية",
-        s6P1: "إلى أقصى حد يسمح به القانون، لن تكون ARABYLEAD LLC مسؤولة عن أي أضرار غير مباشرة أو عرضية أو خاصة أو تبعية أو عقابية، بما في ذلك خسارة الأرباح أو الإيرادات أو البيانات أو تعطل الأعمال أو الضرر بالسمعة.",
-        s6P2: "لن تتجاوز مسؤوليتنا الإجمالية عن أي مطالبة تتعلق بالموقع أو المنتجات أو الخدمات المبلغ الذي دفعته فعلياً إلى ARABYLEAD LLC مقابل المنتج أو الخدمة المحددة موضوع المطالبة.",
-        s7Title: "إنهاء الخدمة أو رفضها",
-        s7P1: "يجوز لنا تعليق أو إنهاء الوصول إلى الخدمات أو المنتجات الرقمية أو المراسلات أو أعمال المشروع إذا انتهكت هذه الشروط، أو تخلفت عن سداد المستحقات، أو أسأت استخدام موادنا، أو قدمت معلومات غير صحيحة، أو قمت بسلوك يرتب مخاطر قانونية أو تشغيلية أو تتعلق بالسمعة.",
-        s7P2: "يجوز لنا رفض تقديم الخدمة متى تبين لنا بشكل معقول أن المشروع المطلوب غير قانوني أو مضلل أو غير أخلاقي أو خارج نطاق قدراتنا أو يتعارض مع معايير عملنا.",
-        s8Title: "القانون الحاكم",
-        s8P1: "تخضع هذه الشروط لقوانين ولاية نيو مكسيكو في الولايات المتحدة الأمريكية، دون النظر إلى مبادئ تنازع القوانين. وتُحال أي نزاعات إلى المحاكم المختصة في نيو مكسيكو ما لم يفرض القانون المعمول به اختصاصاً آخر.",
-        s9Title: "معلومات التواصل",
-        sum1Title: "النطاق",
-        sum1Sub: "الخدمات والمنتجات واستخدام الموقع",
-        sum2Title: "الدفع",
-        sum2Sub: "الفواتير والمدفوعات وجداول المشاريع",
-        sum3Title: "الحقوق",
-        sum3Sub: "الملكية والترخيص والمسؤوليات"
-      },
-      refund: {
-        metaTitle: "سياسة الاسترجاع | ARABYLEAD LLC",
-        metaDescription: "اطلع على سياسة الاسترجاع لشركة ARABYLEAD LLC للمنتجات الرقمية والخدمات الرقمية ومشاكل التسليم التقني والتواصل قبل الاعتراضات المالية.",
-        ogLocale: "ar_AR",
-        eyebrow: "قانوني",
-        title: "سياسة الاسترجاع",
-        lead: "آخر تحديث: 31 يوليو 2026. توضح سياسة الاسترجاع هذه كيفية تعامل شركة ARABYLEAD LLC مع طلبات الاسترجاع الخاصة بالمنتجات الرقمية والخدمات الرقمية والاستشارات وأعمال المبيعات الرقمية.",
-        contentAria: "محتوى سياسة الاسترجاع",
-        summaryAria: "ملخص سياسة الاسترجاع",
-        s1Title: "السياسة العامة",
-        s1P1: "نظراً لأن ARABYLEAD LLC تقدّم منتجات رقمية وخدمات رقمية واستشارات واستراتيجيات وأعمال مشاريع مخصصة، فإن أهلية الاسترجاع تعتمد على نوع الشراء وحالة التسليم ومرحلة المشروع وأي اتفاقية مكتوبة سارية.",
-        s1P2: "نراجع طلبات الاسترجاع بمهنية وحسن نية، غير أن المبالغ المدفوعة مقابل الأعمال المنجزة والمنتجات الرقمية المُسلّمة والخدمات المستخدمة تكون غير قابلة للاسترجاع بشكل عام ما لم يفرض القانون خلاف ذلك أو يُنص عليه كتابياً.",
-        s2Title: "المنتجات الرقمية",
-        s2P1: "المنتجات الرقمية غير قابلة للاسترجاع بشكل عام بمجرد تسليمها أو الوصول إليها أو تنزيلها أو إرسالها بالبريد الإلكتروني أو إتاحتها للعميل، ويشمل ذلك القوالب والأدلة والمستندات والمواد التدريبية والملفات الرقمية المشابهة.",
-        s2P2: "إذا واجهت مشكلة تقنية تمنعك من الوصول إلى منتج رقمي، تواصل معنا لنساعدك في استعادة الوصول أو إعادة إرسال الملفات أو معالجة المشكلة أو تقديم حل مناسب.",
-        s3Title: "الخدمات الرقمية",
-        s3P1: "تُقيّم طلبات استرجاع الخدمات على أساس كل حالة على حدة، مع مراعاة نطاق المشروع والعمل المنجز والوقت المستغرق والموارد المخصصة والمخرجات المُنتجة والمراسلات والمصروفات وشروط أي اتفاقية أو فاتورة أو عرض موقع.",
-        s3P2: "الرسوم الخاصة بالخدمات المكتملة وجلسات الاستراتيجية والمكالمات الاستشارية وعمليات التدقيق والمراحل المُسلّمة من المشروع تكون غير قابلة للاسترجاع بشكل عام.",
-        s4Title: "الأعمال التي لم تبدأ بعد",
-        s4P1: "إذا لم يبدأ العمل ولم تُخصّص موارد للمشروع بعد، فقد يكون الاسترجاع متاحاً. وقد يُستثنى من أي استرجاع معتمد رسوم معالجة الدفع أو التكاليف الإدارية أو رسوم الأطراف الثالثة أو المصروفات غير القابلة للاسترداد المتكبدة بالفعل.",
-        s5Title: "مشاكل التسليم التقني",
-        s5P1: "إذا حالت مشكلة تقنية دون تسليم منتج رقمي مشترى أو مخرج خدمة، فسنعمل معك على حل المشكلة. وعند تعذر تسليم العنصر المشترى بشكل معقول أو تقديم بديل مناسب، قد نقوم بإصدار استرجاع عند الاقتضاء.",
-        s6Title: "الاعتراضات المالية (Chargebacks)",
-        s6P1: "يرجى التواصل معنا قبل تقديم اعتراض مالي لدى البنك أو مزود الدفع، إذ يمكن حل معظم مسائل الفوترة أو التسليم أو الوصول بشكل أسرع عبر التواصل المباشر. وقد تؤدي الاعتراضات غير المحلولة إلى تأخير تقديم الخدمة أو تعليق الوصول.",
-        s7Title: "كيفية طلب الاسترجاع",
-        s7P1: "لطلب مراجعة استرجاع، تواصل معنا مع تزويدنا باسمك وبريدك الإلكتروني وتفاصيل الطلب أو الفاتورة وتاريخ الشراء وشرح واضح للمشكلة. وقد نطلب معلومات إضافية لتقييم الطلب.",
-        s7P2: "عادةً ما تُعاد المبالغ الموافق على استرجاعها إلى وسيلة الدفع الأصلية، وفقاً للمدة الزمنية وسياسات مزود الدفع.",
-        s8Title: "معلومات التواصل",
-        sum1Title: "المنتجات الرقمية",
-        sum1Sub: "غير قابلة للاسترجاع عادةً بعد التسليم",
-        sum2Title: "الخدمات",
-        sum2Sub: "تُراجع كل حالة على حدة",
-        sum3Title: "تواصل معنا أولاً",
-        sum3Sub: "تواصل معنا قبل الاعتراضات المالية"
-      }
+      // Meta
+      "meta.home.title": "ARABYLEAD | ابنِ. أطلق. انمُ. — الأكاديميات الرقمية وشراكات النمو",
+      "meta.home.desc": "تبني ARABYLEAD الأكاديميات الرقمية وتتشارك مع صنّاع المحتوى لتحويل خبراتهم إلى مشاريع تعليمية رقمية ناجحة عبر الحلول التقنية وشراكات النمو.",
+      "meta.privacy.title": "سياسة الخصوصية | ARABYLEAD LLC",
+      "meta.privacy.desc": "اطّلع على سياسة الخصوصية لشركة ARABYLEAD LLC وكيفية جمع المعلومات واستخدامها وحمايتها في الموقع والحلول التقنية وشراكات النمو.",
+      "meta.terms.title": "شروط الخدمة | ARABYLEAD LLC",
+      "meta.terms.desc": "اطّلع على شروط الخدمة لشركة ARABYLEAD LLC المتعلقة بالحلول التقنية للأكاديميات الرقمية وشراكات النمو والملكية الفكرية والمدفوعات.",
+      "meta.refund.title": "سياسة الاسترداد | ARABYLEAD LLC",
+      "meta.refund.desc": "اطّلع على سياسة الاسترداد لشركة ARABYLEAD LLC لمشاريع تنفيذ الأكاديميات الرقمية وخطط الصيانة وشراكات النمو.",
+
+      // Common Navigation & Chrome
+      "skip.content": "انتقل إلى المحتوى الرئيسي",
+      "brand.home.aria": "الصفحة الرئيسية لـ ARABYLEAD",
+      "nav.primary.aria": "التنقل الرئيسي",
+      "nav.home": "الرئيسية",
+      "nav.solutions": "الحلول",
+      "nav.technology": "الحلول التقنية",
+      "nav.partnerships": "شراكات النمو",
+      "nav.about": "من نحن",
+      "nav.contact": "تواصل معنا",
+      "nav.cta": "اعمل معنا",
+      "nav.menu.open": "فتح القائمة",
+      "nav.menu.close": "إغلاق القائمة",
+      "lang.switcher.aria": "اختيار اللغة",
+      "lang.en.aria": "التبديل إلى الإنجليزية",
+      "lang.ar.aria": "التبديل إلى العربية",
+      "backToTop": "العودة إلى الأعلى",
+
+      // Hero
+      "hero.eyebrow": "الحلول التقنية + شراكات النمو",
+      "hero.tagline.part1": "ابنِ. أطلق.",
+      "hero.tagline.part2": "انمُ.",
+      "hero.subtitle": "نساعد صنّاع المحتوى على تحويل خبراتهم إلى مشاريع تعليمية رقمية.",
+      "hero.copy": "نبني الأكاديميات الرقمية ونتشارك مع صنّاع المحتوى لتحويل خبراتهم إلى مشاريع تعليمية رقمية ناجحة.",
+      "hero.cta.primary": "ناقش أكاديميتك",
+      "hero.cta.secondary": "استكشف حلولنا",
+
+      "hero.card1.tag": "الخدمة 01",
+      "hero.card1.title": "الحلول التقنية",
+      "hero.card1.desc": "أكاديميات بهويتك ودعم تقني مستمر",
+      "hero.card2.tag": "الخدمة 02",
+      "hero.card2.title": "شراكات النمو",
+      "hero.card2.desc": "عروض ومسارات مبيعات وتسويق ونمو",
+      "hero.card3.tag": "الأسواق",
+      "hero.card3.title": "عربي وإنجليزي",
+      "hero.card3.desc": "أكاديميات رقمية باللغتين العربية والإنجليزية",
+
+      // Two-Service Selector (#solutions)
+      "solutions.eyebrow": "مساران أساسيان",
+      "solutions.title": "اختر المسار الأنسب لأكاديميتك",
+      "solutions.lead": "سواء كنت تحتاج إلى بنية تقنية موثوقة لأكاديميتك فقط، أو تبحث عن شريك تجاري فعال لتنمية المبيعات، صُمِّم كل مسار بما يلائم أهدافك.",
+
+      "path.tech.num": "01",
+      "path.tech.badge": "البنية التقنية والدعم",
+      "path.tech.title": "الحلول التقنية",
+      "path.tech.desc": "تطوير وتخصيص الأكاديمية الرقمية بالكامل، وربط بوابات الدفع، وإدارة الدورات والكتب الإلكترونية، والاستضافة والصيانة والدعم الفني.",
+      "path.tech.fit.label": "مناسبة لـ",
+      "path.tech.fit.value": "صنّاع المحتوى والمدربين والمعلمين الذين لديهم محتوى أو خطة منتج واضحة ويديرون تسويقهم بأنفسهم.",
+      "path.tech.model.label": "آلية العمل",
+      "path.tech.model.value": "رسوم تنفيذ لمرة واحدة حسب نطاق المشروع، مع خيار خطة رعاية شهرية للصيانة والدعم الفني المستمر.",
+      "path.tech.b1": "أكاديمية رقمية متكاملة بهويتك وصفحات متجاوبة",
+      "path.tech.b2": "إدارة الدورات والكتب الإلكترونية والباقات والعضويات",
+      "path.tech.b3": "ربط بوابات الدفع المناسبة وتهيئة تجربة الشراء",
+      "path.tech.b4": "تنسيق الاستضافة والتحديثات والدعم الفني المستمر",
+      "path.tech.cta1": "اطلب نطاق الحلول التقنية",
+      "path.tech.cta2": "استعرض التفاصيل",
+
+      "path.growth.num": "02",
+      "path.growth.badge": "شراكة استراتيجية",
+      "path.growth.title": "شراكات النمو",
+      "path.growth.desc": "شراكة استراتيجية تجمع بين تطوير الأكاديمية وبناء العروض ومسارات المبيعات والحملات التسويقية واستراتيجية الإعلانات والتسويق بالبريد الإلكتروني وتحسين التحويل.",
+      "path.growth.fit.label": "مناسبة لـ",
+      "path.growth.fit.value": "صنّاع المحتوى والخبراء الذين يريدون أن تتشارك ARABYLEAD معهم بفاعلية في التسويق وتنمية المبيعات.",
+      "path.growth.model.label": "آلية العمل",
+      "path.growth.model.value": "تحصل ARABYLEAD على عمولة متفق عليها وموثقة بشفافية كتابياً (مع إمكانية الجمع مع رسوم تأسيس حسب الاتفاق).",
+      "path.growth.b1": "تطوير الأكاديمية الرقمية وإدارة التشغيل التقني بالكامل",
+      "path.growth.b2": "إنشاء العروض وصياغة التموضع ومنطق التسعير",
+      "path.growth.b3": "مسارات المبيعات والحملات التسويقية والبريد الإلكتروني",
+      "path.growth.b4": "استراتيجية الإعلانات وتحسين معدلات التحويل",
+      "path.growth.cta1": "قدّم لطلب شراكة نمو",
+      "path.growth.cta2": "كيف تعمل الشراكة",
+
+      "solutions.principle.lead": "مبدؤنا الاستراتيجي:",
+      "solutions.principle.body": "نقدّم خدمة تقنية واضحة للعملاء الذين يحتاجون البنية التحتية فقط، وشراكة نمو لصنّاع المحتوى الذين يريدون دوراً فعالاً في التسويق وتنمية المبيعات.",
+
+      // Service 01: Technology Solutions (#technology-solutions)
+      "tech.eyebrow": "01 / الحلول التقنية",
+      "tech.title": "بنية تحتية متكاملة للأكاديمية الرقمية",
+      "tech.lead": "منصة موثوقة ومنظّمة باحترافية لتقديم الدورات والكتب الإلكترونية والمنتجات الرقمية مع التركيز الكامل على جمهورك.",
+
+      "tech.s1.title": "تصميم وإعداد الأكاديمية",
+      "tech.s1.desc": "موقع أكاديمية بهويتك التجارية وصفحات أساسية وتنقل واضح وتصاميم متجاوبة مع جميع الشاشات.",
+      "tech.s2.title": "إدارة الدورات والكتب الرقمية",
+      "tech.s2.desc": "هيكلة منظّمة للدورات التدريبية والكتب الإلكترونية والباقات والعضويات وفق النطاق المتفق عليه.",
+      "tech.s3.title": "تجربة الطالب ولوحة الإدارة",
+      "tech.s3.desc": "تسجيل ودخول سلس، ولوحة تحكم للطالب، وإدارة للمحتوى والطلاب وتقارير تشغيلية واضحة.",
+      "tech.s4.title": "ربط بوابات الدفع",
+      "tech.s4.desc": "تكامل مع مزوّد دفع مؤهّل ومناسب لبلدك ونموذج عملك، مع تهيئة صفحة الدفع والباقات وأكواد الخصم.",
+      "tech.s5.title": "البريد والأتمتة",
+      "tech.s5.desc": "إعداد رسائل البريد التشغيلية لعمليات الشراء ومنح الوصول، وربط أدوات التسويق المتفق عليها.",
+      "tech.s6.title": "الاستضافة والصيانة والدعم",
+      "tech.s6.desc": "تنسيق الاستضافة والتحديثات والنسخ الاحتياطي عند الاقتضاء، والمراقبة والدعم الفني المستمر.",
+
+      "tech.note1.title": "تنفيذ مبني على النطاق وحدود واضحة",
+      "tech.note1.desc": "يشمل التنفيذ التهيئة والهوية والميزات المتفق عليها والاختبار والإطلاق. وتغطي الرعاية الشهرية البنود المحددة في الاتفاق، مع تسعير أي ميزات إضافية أو تكاليف خارجية بشكل مستقل.",
+      "tech.note2.title": "ملكية كاملة وتحكّم مباشر في مشروعك",
+      "tech.note2.desc": "تُربط الأكاديمية بحساب الدفع المؤهّل الخاص بك بصفتك البائع، وتحتفظ بكامل ملكية دوراتك وكتبك وهويتك التجارية ومحتواك.",
+      "tech.cta.text": "هل أنت مستعد لبناء أكاديميتك الرقمية أو تطوير بنيتها التقنية؟",
+      "tech.cta.btn": "ناقش الحلول التقنية",
+
+      // Service 02: Growth Partnerships (#growth-partnerships)
+      "growth.eyebrow": "02 / شراكات النمو",
+      "growth.title": "تنفيذ مشترك لتنمية مشروعك التعليمي الرقمي",
+      "growth.lead": "لصنّاع المحتوى الذين يريدون أكثر من مجرد إعداد منصة — شراكة تعاونية تربط تقنية الأكاديمية باستراتيجية العروض ومسارات المبيعات والتسويق.",
+
+      "growth.split.araby.title": "ما تقدّمه ARABYLEAD",
+      "growth.split.araby.1": "تطوير منصة الأكاديمية الرقمية وإدارة التشغيل التقني بالكامل",
+      "growth.split.araby.2": "بناء العروض وصياغة التموضع والقيمة المقترحة ومنطق التسعير",
+      "growth.split.araby.3": "بناء مسارات المبيعات وصفحات الهبوط وتحسين تجربة الدفع",
+      "growth.split.araby.4": "الحملات التسويقية واستراتيجية الإعلانات والتسويق بالبريد الإلكتروني",
+      "growth.split.araby.5": "تتبع التحويلات وتحليل البيانات والتحسين المستمر للأداء",
+
+      "growth.split.creator.title": "ما يقدّمه صانع المحتوى",
+      "growth.split.creator.1": "الخبرة المتخصّصة والمحتوى التعليمي عالي القيمة",
+      "growth.split.creator.2": "العلامة التجارية الشخصية والوصول إلى الجمهور المتفاعل",
+      "growth.split.creator.3": "المراجعة والاعتماد في الوقت المناسب للعروض والحملات",
+      "growth.split.creator.4": "المشاركة الفعالة في الترويج للمحتوى وإطلاق المنتجات",
+      "growth.split.creator.5": "دقة المحتوى العلمي وجودة تجربة المتعلمين",
+
+      "growth.g1.title": "استراتيجية المنتجات",
+      "growth.g1.desc": "تحديد وتغليف الدورات والكتب الإلكترونية والاستشارات والباقات والعضويات ضمن مشروع تعليمي واضح.",
+      "growth.g2.title": "إنشاء العروض",
+      "growth.g2.desc": "صياغة التموضع والقيمة المقدّمة ومنطق التسعير والمزايا الإضافية وعروض الإطلاق المنظّمة.",
+      "growth.g3.title": "مسارات المبيعات",
+      "growth.g3.desc": "بناء صفحات الأكاديمية وصفحات الهبوط الواضحة ومسار إتمام الشراء وأدوات التتبع.",
+      "growth.g4.title": "الحملات التسويقية والإعلانات",
+      "growth.g4.desc": "تخطيط الحملات التسويقية واستراتيجية الإعلانات المموّلة بما يناسب جمهورك وعرضك.",
+      "growth.g5.title": "التسويق بالبريد الإلكتروني",
+      "growth.g5.desc": "سلاسل الإطلاق والمتابعة ورسائل دورة حياة العميل لتعزيز التفاعل والمبيعات المستمرة.",
+      "growth.g6.title": "تحسين معدلات التحويل",
+      "growth.g6.desc": "مراجعة مسارات التحويل وبيانات المبيعات والاستردادات وملاحظات المتعلمين عبر مراجعات دورية.",
+
+      "growth.note1.title": "اتفاقية عمولة شفافة وواضحة",
+      "growth.note1.desc": "يتم التفاوض على كل شراكة نمو بشكل مستقل مع توثيق كتابي للمنتجات المشمولة وتعريف الإيرادات الصافية المحصّلة والاستقطاعات ومواعيد التحويل وحقوق الملكية.",
+      "growth.note2.title": "حسابات إعلانية مباشرة وتوقعات واقعية",
+      "growth.note2.desc": "يموّل صانع المحتوى منصات الإعلانات مباشرة من حسابه الإعلاني الخاص، ويتم التحقق من بنية دفع متوافقة قبل الإطلاق. نركّز على التنفيذ المنضبط دون وعود بمبيعات مضمونة.",
+      "growth.cta.text": "هل تبحث عن شريك عملي لتحويل خبرتك إلى نمو تجاري مستدام؟",
+      "growth.cta.btn": "ناقش شراكة نمو",
+
+      // Who We Work With (#audiences)
+      "audiences.eyebrow": "من نعمل معهم",
+      "audiences.title": "مصمّمة لصنّاع المحتوى الذين يحوّلون خبرتهم إلى دخل",
+      "audiences.lead": "نختار كل تعاون وفق الملاءمة وجاهزية المنتج ووضوح الأهداف في الأسواق العربية والإنجليزية.",
+
+      "aud.1.title": "صنّاع المحتوى والمؤثرون",
+      "aud.1.desc": "لديك جمهور وتحتاج إلى منصة تحمل هويتك لبيع الدورات أو العضويات أو الكتب الإلكترونية أو الاستشارات باحترافية.",
+      "aud.1.fit": "المسار الأنسب: الحلول التقنية أو شراكة النمو",
+      "aud.2.title": "المدربون والخبراء المتخصّصون",
+      "aud.2.desc": "تريد تحويل خبرتك إلى عرض منظّم وتجربة تعليمية رقمية ومنظومة مبيعات قابلة للتوسّع.",
+      "aud.2.fit": "المسار الأنسب: شراكة النمو",
+      "aud.3.title": "المعلمون أصحاب المنتجات القائمة",
+      "aud.3.desc": "تبيع منتجات تعليمية رقمية بالفعل وتريد تحسين الدفع وتجربة الطالب والأتمتة والتقارير.",
+      "aud.3.fit": "المسار الأنسب: الحلول التقنية",
+
+      // About ARABYLEAD (#about)
+      "about.eyebrow": "عن ARABYLEAD",
+      "about.title": "نربط تقنية الأكاديمية بالنمو التجاري الحقيقي",
+      "about.p1": "ARABYLEAD شريك متخصّص في البنية التحتية والنمو للتعليم الرقمي للمدربين والمعلمين والخبراء وصنّاع المحتوى. نسهّل تحويل المعرفة إلى مشروع تعليمي رقمي منظّم — عبر المنصة والأنظمة ودعم النمو اللازم للبيع وخدمة العملاء باحترافية.",
+      "about.p2": "تأتي قيمتنا من الربط بين الطبقة التقنية (الأكاديمية والمدفوعات وأنظمة الطلاب) والطبقة التجارية (العروض ومسارات المبيعات والتسويق) ليعمل المشروع كمنظومة واحدة.",
+
+      "about.is.title": "ما هي ARABYLEAD",
+      "about.is.body": "شريك متخصّص للأكاديميات الرقمية وبنية تحقيق الدخل لصنّاع المحتوى ونمو مشاريع التعليم الرقمي.",
+      "about.isnot.title": "ما ليست عليه ARABYLEAD",
+      "about.isnot.body": "لسنا وكالة مواقع عامة، ولا نعد بمبيعات مضمونة، ولسنا مجرد وسيط لإعادة بيع بوابات الدفع.",
+
+      "about.purpose.title": "الغاية",
+      "about.purpose.desc": "جعل المشاريع التعليمية الرقمية الاحترافية أكثر سهولة ووصولاً لصنّاع المحتوى.",
+      "about.mission.title": "الرسالة",
+      "about.mission.desc": "توفير التقنية والأنظمة التجارية ودعم النمو الذي يحتاجه صنّاع المحتوى لتغليف المعرفة وبيعها وتقديمها عبر الإنترنت.",
+      "about.vision.title": "الرؤية",
+      "about.vision.desc": "أن نصبح الشريك الموثوق للبنية التحتية والنمو لمشاريع التعليم الرقمي التي يقودها صنّاع المحتوى في عدة أسواق.",
+
+      "about.v1.title": "الاحترافية",
+      "about.v1.desc": "عمل منظّم وموثوق مبني على اتفاقيات واضحة.",
+      "about.v2.title": "العملية",
+      "about.v2.desc": "تركيز على التنفيذ الفعلي بعيداً عن الشعارات الفارغة.",
+      "about.v3.title": "عقلية النمو",
+      "about.v3.desc": "وعي تجاري حقيقي دون مبالغات أو وعود وهمية.",
+      "about.v4.title": "التعاون",
+      "about.v4.desc": "نعمل جنباً إلى جنب مع صنّاع المحتوى كشركاء.",
+
+      // FAQ (#faq)
+      "faq.eyebrow": "الأسئلة الشائعة",
+      "faq.title": "أسئلة شائعة",
+      "faq.lead": "إجابات واضحة حول مسارَي الخدمة والملكية والمدفوعات ودعم اللغتين العربية والإنجليزية.",
+
+      "faq.q1": "هل أختار الحلول التقنية أم شراكة النمو؟",
+      "faq.a1": "اختر الحلول التقنية إذا كنت تدير عروضك وجمهورك وتسويقك بنفسك وتحتاج إلى بناء أكاديمية احترافية وصيانتها تقنياً. واختر شراكة النمو إذا كنت تريد أن تعمل ARABYLEAD معك على بناء العروض ومسارات المبيعات والتسويق بالبريد والحملات واستراتيجية الإعلانات وتحسين التحويل بنظام عمولة متفق عليه.",
+      "faq.q2": "كيف يتم تحديد التسعير والعمولة؟",
+      "faq.a2": "تُحدَّد تكلفة الحلول التقنية حسب نطاق مشروعك عبر رسوم تنفيذ لمرة واحدة مع خيار خطة رعاية شهرية للصيانة والدعم. أما شراكات النمو فيتم الاتفاق عليها لكل شريك بشكل مستقل مع توثيق العمولة وتعريف الإيرادات المؤهلة والمسؤوليات كتابياً.",
+      "faq.q3": "من يملك دوراتي وكتبي الإلكترونية وعلامتي التجارية؟",
+      "faq.a3": "تحتفظ أنت بالملكية الكاملة لدوراتك وكتبك وهويتك التجارية والمحتوى التعليمي. وتحتفظ ARABYLEAD بملكية أكوادها ومكوّناتها وأدواتها القابلة لإعادة الاستخدام، وتُوثَّق جميع شروط الترخيص والانتقال بوضوح في الاتفاقية.",
+      "faq.q4": "كيف يتم التعامل مع حسابات الدفع وميزانيات الإعلانات؟",
+      "faq.a4": "تُراجَع إعدادات الدفع لكل عميل ودولة ونموذج عمل قبل الإطلاق، مع إعطاء الأولوية لحساب الدفع المؤهّل الخاص بك في الحلول التقنية بصفتك البائع. وفي شراكات النمو يدفع صانع المحتوى لمنصات الإعلانات مباشرة عبر حسابه الإعلاني، بينما تُوثَّق شروط إدارة الحملات والعمولة كتابياً.",
+      "faq.q5": "هل تدعمون الأكاديميات باللغتين العربية والإنجليزية؟",
+      "faq.a5": "نعم. نبني وندعم الأكاديميات الرقمية باللغتين العربية (RTL) والإنجليزية (LTR)، ونخدم صنّاع المحتوى في الخليج وشمال أفريقيا إضافةً إلى الأسواق الناطقة بالإنجليزية وفق ملاءمة التسليم والدفع والدعم.",
+
+      // Contact (#contact)
+      "contact.eyebrow": "تواصل معنا",
+      "contact.title": "ناقش أكاديميتك",
+      "contact.lead": "شاركنا نبذة عن جمهورك ومنتجاتك وأهدافك. سنراجع مدى الملاءمة ونوصي بأفضل نقطة انطلاق بين الحلول التقنية وشراكة النمو.",
+      "contact.address.line1": "500 4th St NW",
+      "contact.address.line2": "Suite 102 #1639",
+      "contact.address.line3": "Albuquerque, NM 87102",
+      "contact.address.line4": "الولايات المتحدة الأمريكية",
+
+      "form.service.legend": "ما المسار الذي تستكشفه حالياً؟",
+      "form.service.tech": "الحلول التقنية",
+      "form.service.growth": "شراكة نمو",
+      "form.service.unsure": "ساعدوني في الاختيار",
+      "form.name.label": "الاسم الكامل",
+      "form.name.error": "يرجى إدخال الاسم الكامل.",
+      "form.email.label": "البريد الإلكتروني",
+      "form.email.hint": "سنرد عليك عبر هذا البريد الإلكتروني.",
+      "form.email.error": "يرجى إدخال بريد إلكتروني صحيح، مثل \u2066name@domain.com\u2069.",
+      "form.brand.label": "اسم العلامة التجارية أو القناة أو الموقع",
+      "form.brand.hint": "اختياري — يساعدنا على فهم جمهورك ووضعك الحالي.",
+      "form.goals.label": "الجمهور والمنتجات والأهداف",
+      "form.goals.hint": "أخبرنا بما تقدّمه أو تخطط لبيعه (دورات، كتب إلكترونية، عضويات، استشارات) وما الهدف الذي تسعى لتحقيقه.",
+      "form.goals.error": "يرجى كتابة نبذة مختصرة عن جمهورك ومنتجاتك وأهدافك.",
+      "form.submit": "إرسال الطلب",
+      "form.note": "يفتح تطبيق البريد لديك برسالة جاهزة إلى \u2066contact@arabylead.com\u2069.",
+      "form.status.ready": "أصبحت مسودة رسالتك إلى \u2066contact@arabylead.com\u2069 جاهزة. إذا لم يُفتح تطبيق البريد تلقائياً، يمكنك مراسلتنا مباشرة على",
+      "form.copy.btn": "نسخ البريد الإلكتروني",
+      "form.copy.done": "تم نسخ \u2066contact@arabylead.com\u2069",
+
+      // Footer
+      "footer.explore.aria": "روابط التذييل",
+      "footer.social.aria": "روابط التواصل الاجتماعي",
+      "footer.privacy": "سياسة الخصوصية",
+      "footer.terms": "شروط الخدمة",
+      "footer.refund": "سياسة الاسترداد",
+      "footer.copyright.suffix": "ARABYLEAD LLC. جميع الحقوق محفوظة.",
+
+      // Legal Common
+      "legal.eyebrow": "قانوني",
+      "legal.back": "العودة إلى الرئيسية",
+      "legal.updated": "آخر تحديث: 31 ديسمبر 2026.",
+      "legal.contact.heading": "معلومات التواصل",
+
+      // Privacy Policy
+      "privacy.title": "سياسة الخصوصية",
+      "privacy.lead": "توضّح سياسة الخصوصية هذه كيفية قيام شركة ARABYLEAD LLC بجمع المعلومات واستخدامها وحمايتها ومشاركتها عند زيارة موقعنا أو التواصل معنا أو التعاقد معنا ضمن الحلول التقنية أو شراكات النمو.",
+      "privacy.s1.h": "نظرة عامة",
+      "privacy.s1.p1": "تحترم شركة ARABYLEAD LLC خصوصيتك. تنطبق هذه السياسة على المعلومات التي يتم جمعها عبر موقعنا الإلكتروني والاستفسارات والاستشارات وتنفيذ الأكاديميات الرقمية وخطط الصيانة وشراكات النمو.",
+      "privacy.s1.p2": "باستخدامك لموقعنا أو تواصلك معنا بشأن خدماتنا، فإنك توافق على الممارسات الموضحة في سياسة الخصوصية هذه.",
+      "privacy.s2.h": "المعلومات التي نجمعها",
+      "privacy.s2.p1": "قد نجمع بيانات التواصل والأعمال التي تقدّمها لنا مباشرةً، بما في ذلك الاسم والبريد الإلكتروني واسم العلامة أو الموقع ونبذة عن الجمهور والمنتجات وتفاصيل رسالتك.",
+      "privacy.s2.p2": "عند تقديم الخدمات، قد نعالج كذلك السجلات التشغيلية والفواتير ومراسلات المشروع، بالإضافة إلى بيانات أساسية لتحسين أداء الموقع مثل الصفحات التي تمت زيارتها ونوع المتصفح وتفضيل اللغة.",
+      "privacy.s3.h": "ملفات تعريف الارتباط والتفضيلات",
+      "privacy.s3.p1": "قد يستخدم موقعنا التخزين الأساسي أو ملفات تعريف الارتباط لحفظ تفضيلاتك مثل لغة العرض المختارة (العربية أو الإنجليزية) وفهم الأداء العام للموقع. يمكنك التحكم بهذه الإعدادات عبر متصفحك.",
+      "privacy.s4.h": "الاستفسارات والتواصل",
+      "privacy.s4.p1": "عند إرسال استفسار أو مراسلتنا على \u2066contact@arabylead.com\u2069، نستخدم المعلومات التي تشاركها لتقييم مدى الملاءمة بين الحلول التقنية وشراكات النمو، وإعداد العروض، وتقديم الخدمات المتفق عليها، وحفظ السجلات التجارية المشروعة.",
+      "privacy.s5.h": "مزوّدو الدفع وأدوات الأطراف الثالثة",
+      "privacy.s5.p1": "تُعالَج المدفوعات عبر مزوّدي دفع خارجيين معتمدين يناسبون العميل والدولة ونموذج العمل. لا نحتفظ بأرقام بطاقات الدفع الكاملة على هذا الموقع، وتخضع خدمات الاستضافة والبريد والتحليلات والدفع لسياسات الخصوصية والأمان الخاصة بكل مزوّد.",
+      "privacy.s6.h": "حماية البيانات والاحتفاظ بها",
+      "privacy.s6.p1": "نطبّق إجراءات إدارية وتقنية وتنظيمية معقولة لحماية المعلومات. ومع أن أي وسيلة نقل أو تخزين إلكتروني ليست آمنة بنسبة مطلقة، فإننا نقيّد الوصول ونحتفظ بالبيانات فقط للمدة اللازمة لتقديم الخدمات والامتثال القانوني.",
+      "privacy.s7.h": "حقوقك",
+      "privacy.s7.p1": "وفقاً للأنظمة المطبّقة في منطقتك، يمكنك طلب الوصول إلى بياناتك الشخصية أو تصحيحها أو حذفها أو تقييد معالجتها، أو إيقاف الرسائل التسويقية عبر مراسلتنا على \u2066contact@arabylead.com\u2069.",
+      "privacy.aside.aria": "ملخص سياسة الخصوصية",
+      "privacy.aside.1.t": "النطاق",
+      "privacy.aside.1.d": "زيارات الموقع والاستفسارات والحلول التقنية وشراكات النمو.",
+      "privacy.aside.2.t": "المدفوعات",
+      "privacy.aside.2.d": "تتم عبر مزوّدي دفع معتمدين دون تخزين أرقام البطاقات لدينا.",
+      "privacy.aside.3.t": "التحكم",
+      "privacy.aside.3.d": "يمكنك طلب الاطلاع أو التعديل أو الحذف عبر \u2066contact@arabylead.com\u2069.",
+
+      // Terms of Service
+      "terms.title": "شروط الخدمة",
+      "terms.lead": "تنظّم شروط الخدمة هذه استخدامك لموقع ARABYLEAD LLC وتوضّح الإطار العام لتقديم خدمات الحلول التقنية وشراكات النمو.",
+      "terms.s1.h": "قبول الشروط",
+      "terms.s1.p1": "بدخولك إلى موقعنا أو إرسال استفسار أو التعاقد مع ARABYLEAD LLC، فإنك توافق على شروط الخدمة هذه إلى جانب أي اتفاقية خدمة أو عرض فني أو عقد شراكة مكتوب وموقّع لمشروعك.",
+      "terms.s1.p2": "في حال وجود تعارض بين عقد مكتوب وموقّع وبين هذه الشروط العامة، تُطبَّق أحكام العقد الموقّع لذلك المشروع.",
+      "terms.s2.h": "الخدمات المقدّمة",
+      "terms.s2.p1": "تقدّم ARABYLEAD LLC مسارين أساسيين لصنّاع المحتوى والمدربين والمعلمين: (1) الحلول التقنية — تطوير وتخصيص الأكاديمية الرقمية وربط الدفع وإدارة الدورات والكتب الإلكترونية والاستضافة والصيانة والدعم الفني؛ و(2) شراكات النمو — تشغيل تقنية الأكاديمية وبناء العروض ومسارات المبيعات والحملات التسويقية واستراتيجية الإعلانات والتسويق بالبريد الإلكتروني وتحسين التحويل وفق شروط شراكة متفق عليها.",
+      "terms.s2.p2": "تُحدَّد المخرجات الدقيقة والجداول الزمنية والاستثناءات ومستويات الخدمة وتدفقات الدفع كتابياً لكل عميل قبل بدء العمل.",
+      "terms.s3.h": "الرسوم والعمولات وتكاليف الأطراف الثالثة",
+      "terms.s3.p1": "يتم الاتفاق كتابياً على رسوم الحلول التقنية (التنفيذ وخطة الرعاية الشهرية الاختيارية) وعلى شروط تقاسم الإيرادات في شراكات النمو (بما يشمل تعريف الإيرادات المؤهلة والاستقطاعات ومواعيد التحويل).",
+      "terms.s3.p2": "ما لم يُنص صراحةً على خلاف ذلك في اتفاقية موقّعة، يتحمّل العميل ميزانيات الإعلانات ورسوم معالجة الدفع والضرائب والاستشارات القانونية وإنتاج الفيديو واشتراكات الأدوات الخارجية.",
+      "terms.s4.h": "الملكية الفكرية",
+      "terms.s4.p1": "يحتفظ صنّاع المحتوى بملكية دوراتهم وكتبهم وموادهم التعليمية وهويتهم التجارية والمحتوى الذي يقدّمونه، وذلك وفقاً للاتفاقية المكتوبة.",
+      "terms.s4.p2": "تحتفظ ARABYLEAD LLC بملكية أكوادها ومكوّناتها القابلة لإعادة الاستخدام وقوالبها وعملياتها وأدواتها الداخلية، وتُحدَّد أي تراخيص للأعمال المخصّصة وإجراءات الانتقال بعد انتهاء العقد صراحةً في العقد.",
+      "terms.s5.h": "مسؤوليات العميل وعدم ضمان النتائج",
+      "terms.s5.p1": "يتحمل العميل مسؤولية دقة المعلومات والاعتمادات في الوقت المناسب وجاهزية المحتوى وقانونية العروض والامتثال للقوانين وسياسات المنصات.",
+      "terms.s5.p2": "لا تضمن ARABYLEAD LLC تحقيق مبيعات أو إيرادات محددة؛ إذ يعتمد الأداء التجاري على جودة المنتج وتفاعل الجمهور والتسعير وطلب السوق واستمرارية التنفيذ.",
+      "terms.s6.h": "تحديد المسؤولية",
+      "terms.s6.p1": "إلى أقصى حد يسمح به القانون، لا تتحمل ARABYLEAD LLC المسؤولية عن أي أضرار غير مباشرة أو عرضية أو تبعية، بما في ذلك فقدان الأرباح أو الإيرادات أو توقف الأعمال، ولا تتجاوز المسؤولية الإجمالية قيمة الرسوم المدفوعة فعلياً عن الخدمة محل المطالبة.",
+      "terms.s7.h": "القانون الحاكم",
+      "terms.s7.p1": "تخضع هذه الشروط لقوانين ولاية نيو مكسيكو في الولايات المتحدة الأمريكية دون الإخلال بقواعد تنازع القوانين، ما لم ينص عقد موقّع على خلاف ذلك.",
+      "terms.aside.aria": "ملخص شروط الخدمة",
+      "terms.aside.1.t": "مساران للخدمة",
+      "terms.aside.1.d": "الحلول التقنية وشراكات النمو محددة بموجب عقود مكتوبة.",
+      "terms.aside.2.t": "ملكية واضحة",
+      "terms.aside.2.d": "صانع المحتوى يملك دوراته وهويته، وتحتفظ ARABYLEAD بأدواتها القابلة لإعادة الاستخدام.",
+      "terms.aside.3.t": "توقعات واقعية",
+      "terms.aside.3.d": "نطاق عمل ومسؤوليات واضحة دون وعود بمبيعات مضمونة.",
+
+      // Refund Policy
+      "refund.title": "سياسة الاسترداد",
+      "refund.lead": "توضّح سياسة الاسترداد هذه كيفية تعامل ARABYLEAD LLC مع الإلغاءات وطلبات مراجعة الاسترداد في مشاريع تنفيذ الحلول التقنية وخطط الصيانة وشراكات النمو.",
+      "refund.s1.h": "السياسة العامة",
+      "refund.s1.p1": "تقدّم ARABYLEAD LLC خدمات مخصّصة لتطوير البنية التحتية للأكاديميات الرقمية والدعم التقني وشراكات النمو. وتعتمد أهلية الاسترداد على نوع الخدمة ومرحلة التنفيذ والمخرجات المنجزة وأحكام الاتفاقية المكتوبة الموقّعة.",
+      "refund.s1.p2": "نراجع جميع الطلبات بحسن نية واحترافية، غير أن الرسوم المدفوعة مقابل مراحل التنفيذ المكتملة والأعمال التقنية المسلّمة وفترات الخدمة التي بدأ تنفيذها لا تكون قابلة للاسترداد عموماً ما لم يفرض القانون ذلك أو يُنص عليه كتابياً.",
+      "refund.s2.h": "مشاريع تنفيذ الحلول التقنية",
+      "refund.s2.p1": "تُقيَّم مدفوعات التهيئة والتخصيص والمراحل المسلّمة وفق نطاق العمل الموقّع. وإذا تم الإلغاء قبل بدء العمل وتخصيص الموارد، قد يتاح الاسترداد بعد خصم أي رسوم معالجة أو تكاليف غير قابلة للاسترداد لأطراف ثالثة.",
+      "refund.s3.h": "خطط الصيانة والرعاية التقنية",
+      "refund.s3.p1": "يمكن إلغاء خطط الصيانة والدعم الشهرية قبل دورة الفوترة التالية وفقاً لشروط اتفاقية الرعاية. ولا تُصدر عادةً استردادات جزئية بعد بدء فترة التغطية والدعم للدورة الجارية.",
+      "refund.s4.h": "شراكات النمو",
+      "refund.s4.p1": "تخضع حسابات العمولة واستردادات العملاء والنزاعات البنكية وتسويات الاسترداد المتأخر وإجراءات إنهاء الشراكة لأحكام عقد شراكة النمو المكتوب والموقّع قبل الإطلاق.",
+      "refund.s5.h": "مشكلات التسليم التقني",
+      "refund.s5.p1": "إذا حال خلل تقني موثّق ضمن النطاق المتفق عليه دون تسليم مخرج متعاقد عليه، نعمل بسرعة على معالجته وفقاً لاتفاقية المشروع.",
+      "refund.s6.h": "التواصل المباشر قبل النزاعات البنكية",
+      "refund.s6.p1": "يرجى التواصل معنا مباشرة عبر \u2066contact@arabylead.com\u2069 قبل تقديم طلب استرداد بنكي (Chargeback)؛ إذ يمكن حل معظم استفسارات الفوترة أو النطاق بسرعة عبر التواصل الكتابي المباشر.",
+      "refund.aside.aria": "ملخص سياسة الاسترداد",
+      "refund.aside.1.t": "النطاق المكتوب أولاً",
+      "refund.aside.1.d": "العقود ونطاقات العمل الموقّعة تحكم المراحل والإلغاءات.",
+      "refund.aside.2.t": "خطط الرعاية",
+      "refund.aside.2.d": "يمكن إلغاؤها قبل دورة الفوترة التالية حسب شروط الاتفاق.",
+      "refund.aside.3.t": "تواصل مباشر",
+      "refund.aside.3.d": "راسلنا على \u2066contact@arabylead.com\u2069 لحل أي مسألة فوترة بسرعة."
     }
   };
 
-  const getInitialLang = () => {
-    try {
-      const urlLang = new URLSearchParams(window.location.search).get("lang");
-      if (SUPPORTED_LANGS.includes(urlLang)) return urlLang;
-      const saved = localStorage.getItem(STORAGE_KEY);
-      if (SUPPORTED_LANGS.includes(saved)) return saved;
-    } catch (_) {
-      // Ignore storage/URL errors in restricted contexts
-    }
-    return "en";
-  };
-
-  const getValue = (dict, keyPath) => {
-    const parts = keyPath.split(".");
-    let cur = dict;
-    for (const part of parts) {
-      if (cur && Object.prototype.hasOwnProperty.call(cur, part)) {
-        cur = cur[part];
-      } else {
-        return undefined;
-      }
-    }
-    return cur;
-  };
-
-  const lookup = (lang, key) => {
-    const dict = TRANSLATIONS[lang] || TRANSLATIONS.en;
-    const direct = getValue(dict, key);
-    if (direct !== undefined) return direct;
-    const fallback = getValue(TRANSLATIONS.en, key);
-    return fallback !== undefined ? fallback : "";
-  };
-
-  let currentLang = getInitialLang();
-  const listeners = new Set();
-
-  const applyTranslations = (lang) => {
-    currentLang = SUPPORTED_LANGS.includes(lang) ? lang : "en";
-    const root = document.documentElement;
-    root.lang = currentLang;
-    root.dir = currentLang === "ar" ? "rtl" : "ltr";
-
-    try {
-      localStorage.setItem(STORAGE_KEY, currentLang);
-    } catch (_) {
-      // Ignore storage errors
-    }
-
-    const pageKey = document.body?.dataset?.page || "home";
-    const year = String(new Date().getFullYear());
-
-    // Update text content
-    document.querySelectorAll("[data-i18n]").forEach((el) => {
-      const key = el.getAttribute("data-i18n");
-      let text = lookup(currentLang, key);
-      if (typeof text === "string") {
-        text = text.replace(/\{year\}/g, year);
-        el.textContent = text;
-      }
-    });
-
-    // Update placeholders
-    document.querySelectorAll("[data-i18n-placeholder]").forEach((el) => {
-      const key = el.getAttribute("data-i18n-placeholder");
-      const text = lookup(currentLang, key);
-      if (typeof text === "string") el.setAttribute("placeholder", text);
-    });
-
-    // Update aria-label attributes
-    document.querySelectorAll("[data-i18n-aria-label]").forEach((el) => {
-      const key = el.getAttribute("data-i18n-aria-label");
-      const text = lookup(currentLang, key);
-      if (typeof text === "string") el.setAttribute("aria-label", text);
-    });
-
-    // Update page SEO metadata
-    const title = lookup(currentLang, `${pageKey}.metaTitle`);
-    const desc = lookup(currentLang, `${pageKey}.metaDescription`);
-    const ogLocale = lookup(currentLang, `${pageKey}.ogLocale`);
-
-    if (title) {
-      document.title = title;
-      document.querySelector('meta[property="og:title"]')?.setAttribute("content", title);
-      document.querySelector('meta[name="twitter:title"]')?.setAttribute("content", title);
-    }
-    if (desc) {
-      document.querySelector('meta[name="description"]')?.setAttribute("content", desc);
-      document.querySelector('meta[property="og:description"]')?.setAttribute("content", desc);
-      document.querySelector('meta[name="twitter:description"]')?.setAttribute("content", desc);
-    }
-    if (ogLocale) {
-      let localeMeta = document.querySelector('meta[property="og:locale"]');
-      if (!localeMeta) {
-        localeMeta = document.createElement("meta");
-        localeMeta.setAttribute("property", "og:locale");
-        document.head.appendChild(localeMeta);
-      }
-      localeMeta.setAttribute("content", ogLocale);
-    }
-
-    // Update switcher buttons
-    document.querySelectorAll("[data-lang-btn]").forEach((btn) => {
-      const btnLang = btn.getAttribute("data-lang-btn");
-      const active = btnLang === currentLang;
-      btn.classList.toggle("active", active);
-      btn.setAttribute("aria-pressed", String(active));
-    });
-
-    listeners.forEach((fn) => {
-      try {
-        fn(currentLang);
-      } catch (_) {
-        // Prevent listener failure from breaking switch
-      }
-    });
-  };
-
-  window.ARABYLEAD_I18N = {
-    getLang: () => currentLang,
-    setLang: (lang) => applyTranslations(lang),
-    t: (key) => lookup(currentLang, key),
-    onChange: (fn) => {
-      listeners.add(fn);
-      return () => listeners.delete(fn);
-    }
-  };
-
-  // Wire up switcher click handlers
-  document.querySelectorAll("[data-lang-btn]").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      const next = btn.getAttribute("data-lang-btn");
-      if (next && next !== currentLang) {
-        applyTranslations(next);
-      }
-    });
-  });
-
-  // Apply immediately at defer time before paint/reveal
-  try {
-    applyTranslations(currentLang);
-  } finally {
-    document.documentElement.removeAttribute("data-lang-loading");
-  }
+  window.ARABYLEAD_I18N = translations;
 })();

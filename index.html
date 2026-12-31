@@ -3,11 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ARABYLEAD | Turn Your Audience Into Revenue</title>
-  <meta name="description" content="ARABYLEAD helps creators, coaches, and experts monetize their audience and grow their digital product businesses through strategic offers, sales systems, and growth solutions.">
+  <title>ARABYLEAD | Build. Launch. Grow. — Digital Academies &amp; Growth Partnerships</title>
+  <meta name="description" content="ARABYLEAD builds digital academies and partners with creators to turn their expertise into successful online education businesses through Technology Solutions and Growth Partnerships.">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#2563EB">
-  <script>(function(){try{var l=new URLSearchParams(location.search).get("lang")||localStorage.getItem("arabylead_lang");if(l==="ar"){document.documentElement.lang="ar";document.documentElement.dir="rtl";document.documentElement.setAttribute("data-lang-loading","");setTimeout(function(){document.documentElement.removeAttribute("data-lang-loading")},1200)}}catch(e){}})();</script>
   <link rel="canonical" href="https://arabylead.com/">
   <link rel="alternate" hreflang="en" href="https://arabylead.com/">
   <link rel="alternate" hreflang="ar" href="https://arabylead.com/?lang=ar">
@@ -15,22 +14,83 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="ar_AR">
-  <meta property="og:title" content="ARABYLEAD | Turn Your Audience Into Revenue">
-  <meta property="og:description" content="ARABYLEAD helps creators, coaches, and experts monetize their audience and grow their digital product businesses through strategic offers, sales systems, and growth solutions.">
+  <meta property="og:title" content="ARABYLEAD | Build. Launch. Grow.">
+  <meta property="og:description" content="We build digital academies and partner with creators to turn their expertise into successful online education businesses.">
   <meta property="og:url" content="https://arabylead.com/">
   <meta property="og:site_name" content="ARABYLEAD LLC">
   <meta property="og:image" content="https://arabylead.com/assets/og-image.svg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="ARABYLEAD | Turn Your Audience Into Revenue">
-  <meta name="twitter:description" content="ARABYLEAD helps creators, coaches, and experts monetize their audience and grow their digital product businesses through strategic offers, sales systems, and growth solutions.">
+  <meta name="twitter:title" content="ARABYLEAD | Build. Launch. Grow.">
+  <meta name="twitter:description" content="Technology Solutions and Growth Partnerships for creators building online education businesses.">
   <meta name="twitter:image" content="https://arabylead.com/assets/og-image.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/style.css">
+  <script>
+    (() => {
+      try {
+        const p = new URLSearchParams(window.location.search).get("lang");
+        const lang = p === "ar" || p === "en" ? p : window.localStorage.getItem("arabylead_lang");
+        if (lang === "ar") {
+          document.documentElement.lang = "ar";
+          document.documentElement.dir = "rtl";
+          document.documentElement.setAttribute("data-lang-loading", "");
+          setTimeout(() => document.documentElement.removeAttribute("data-lang-loading"), 1200);
+        }
+      } catch (_) {}
+    })();
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "ARABYLEAD",
+    "legalName": "ARABYLEAD LLC",
+    "url": "https://arabylead.com/",
+    "logo": "https://arabylead.com/assets/favicon.svg",
+    "email": "contact@arabylead.com",
+    "sameAs": [
+      "https://www.instagram.com/arabylead"
+    ],
+    "description": "ARABYLEAD builds digital academies and partners with creators to turn their expertise into successful online education businesses.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "500 4th St NW, Suite 102 #1639",
+      "addressLocality": "Albuquerque",
+      "addressRegion": "NM",
+      "postalCode": "87102",
+      "addressCountry": "US"
+    },
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "ARABYLEAD Services",
+      "itemListElement": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Technology Solutions",
+            "description": "Complete digital academy development, customization, payment integration, course and ebook management, hosting, maintenance, and technical support."
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Growth Partnerships",
+            "description": "Strategic partnership combining academy development, offer creation, sales funnels, marketing campaigns, advertising strategy, email marketing, and conversion optimization."
+          }
+        }
+      ]
+    }
+  }
+  </script>
 </head>
 <body data-page="home">
+  <a class="skip-link visually-hidden" href="#main-content" data-i18n="skip.content">Skip to main content</a>
+
   <div class="loader" aria-hidden="true">
     <div class="loader-mark">
       <span></span><span></span><span></span>
@@ -38,51 +98,89 @@
   </div>
 
   <header class="site-header" id="top">
-    <nav class="navbar" aria-label="Primary" data-i18n-aria-label="common.primaryNavAria">
-      <a class="brand" href="#home" aria-label="ARABYLEAD LLC home" data-i18n-aria-label="common.brandAria">
-        <span class="brand-icon" aria-hidden="true"><img src="assets/logo.svg" alt="" width="40" height="40"></span>
+    <nav class="navbar" aria-label="Primary" data-i18n-aria="nav.primary.aria">
+      <a class="brand" href="#home" aria-label="ARABYLEAD home" data-i18n-aria="brand.home.aria">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 64 64" focusable="false">
+            <defs>
+              <linearGradient id="brandGradHeader" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#2563EB"/>
+                <stop offset="55%" stop-color="#7C3AED"/>
+                <stop offset="100%" stop-color="#06B6D4"/>
+              </linearGradient>
+            </defs>
+            <rect width="64" height="64" rx="18" fill="url(#brandGradHeader)"/>
+            <g fill="#FFFFFF">
+              <polygon points="34.7,27.3 34.7,48.9 28.7,48.9 28.7,44.4 21.4,44.4 22.2,43.3 25.2,39 28.7,39 28.7,32.3 29.9,31.3 31.7,29.8 32,29.5"/>
+              <polygon points="29.9,19.6 29.9,29.7 28.7,30.6 28.1,31.1 25.4,35 22.6,39 19.5,43.3 18.7,44.4 15.5,48.9 8.7,48.9 11.9,44.4 12.7,43.3 15.8,39 28.7,20.7 29.2,20"/>
+              <polygon points="55.3,43.3 54.6,44.4 51.7,48.9 36.9,48.9 36.9,22 34.7,23.3 32.7,24.6 32,25.1 32,18.2 34.7,16.5 36.9,15.2 42.9,11.4 42.9,43.3"/>
+              <polygon points="38.5,20.7 32,26 32,20.3"/>
+            </g>
+          </svg>
+        </span>
         <span dir="ltr">ARABYLEAD</span>
       </a>
-      <div class="nav-menu">
-        <a href="#home" data-i18n="common.navHome">Home</a>
-        <a href="#services" data-i18n="common.navServices">Services</a>
-        <a href="#outcomes" data-i18n="common.navOutcomes">Outcomes</a>
-        <a href="#about" data-i18n="common.navAbout">About</a>
-        <a href="#contact" data-i18n="common.navContact">Contact</a>
+
+      <div class="nav-menu" id="site-nav-menu">
+        <a href="#home" data-i18n="nav.home">Home</a>
+        <a href="#technology-solutions" data-i18n="nav.technology">Technology</a>
+        <a href="#growth-partnerships" data-i18n="nav.partnerships">Partnerships</a>
+        <a href="#about" data-i18n="nav.about">About</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
       </div>
+
       <div class="nav-actions">
-        <div class="lang-switcher" role="group" aria-label="Language selection" data-i18n-aria-label="common.langGroupAria">
-          <button type="button" class="lang-btn active" data-lang-btn="en" aria-pressed="true" aria-label="EN — English" data-i18n-aria-label="common.switchToEn" lang="en">EN</button>
-          <span class="lang-sep" aria-hidden="true">|</span>
-          <button type="button" class="lang-btn" data-lang-btn="ar" aria-pressed="false" aria-label="AR — العربية" data-i18n-aria-label="common.switchToAr" lang="ar">AR</button>
+        <div class="lang-switcher" role="group" aria-label="Language selector" data-i18n-aria="lang.switcher.aria">
+          <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true" aria-label="Switch to English" data-i18n-aria="lang.en.aria">EN</button>
+          <button type="button" class="lang-btn" data-lang="ar" aria-pressed="false" aria-label="Switch to Arabic" data-i18n-aria="lang.ar.aria">AR</button>
         </div>
-        <a class="nav-cta btn-ripple" href="#contact" data-i18n="common.navCta">Work With Us</a>
-        <button class="nav-toggle" type="button" aria-label="Open menu" data-i18n-aria-label="common.openMenu" aria-expanded="false">
+        <a class="nav-cta btn-ripple" href="#contact" data-i18n="nav.cta">Work With Us</a>
+        <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav-menu">
           <span></span><span></span><span></span>
         </button>
       </div>
     </nav>
   </header>
 
-  <main>
+  <main id="main-content">
+    <!-- Hero -->
     <section class="hero section-shell" id="home">
       <div class="hero-bg" aria-hidden="true"></div>
       <div class="hero-content reveal">
-        <p class="eyebrow" data-i18n="home.heroEyebrow">TURN YOUR AUDIENCE INTO CUSTOMERS</p>
-        <h1 data-i18n="home.heroTitle">Helping Creators Turn Their Audience Into Revenue</h1>
-        <p class="hero-copy" data-i18n="home.heroCopy">We help creators, coaches, and experts monetize their audience by turning their knowledge into digital products people want to buy — and building the systems that help those products sell.</p>
+        <p class="eyebrow" data-i18n="hero.eyebrow">Technology Solutions + Growth Partnerships</p>
+        <h1>
+          <span data-i18n="hero.tagline.part1">Build. Launch.</span>
+          <span class="hero-accent" data-i18n="hero.tagline.part2">Grow.</span>
+        </h1>
+        <p class="hero-subtitle" data-i18n="hero.subtitle">Helping digital creators turn expertise into online education businesses.</p>
+        <p class="hero-copy" data-i18n="hero.copy">We build digital academies and partner with creators to turn their expertise into successful online education businesses.</p>
+
         <div class="hero-actions">
-          <a class="button button-primary btn-ripple" href="#contact" data-i18n="home.heroCtaPrimary">Start a Conversation</a>
-          <a class="button button-secondary btn-ripple" href="#services" data-i18n="home.heroCtaSecondary">Our Services</a>
+          <a class="button button-primary btn-ripple" href="#contact" data-i18n="hero.cta.primary">Discuss Your Academy</a>
+          <a class="button button-secondary btn-ripple" href="#solutions" data-i18n="hero.cta.secondary">Explore Our Solutions</a>
         </div>
-        <div class="hero-metrics" aria-label="Core creator outcomes" data-i18n-aria-label="home.heroMetricsAria">
-          <div><strong data-i18n="home.heroMetric1Title">Profitable Offers</strong><span data-i18n="home.heroMetric1Sub">Packaged around what your audience wants to buy</span></div>
-          <div><strong data-i18n="home.heroMetric2Title">Customer Conversion</strong><span data-i18n="home.heroMetric2Sub">Turning attention and trust into paying customers</span></div>
-          <div><strong data-i18n="home.heroMetric3Title">Consistent Sales</strong><span data-i18n="home.heroMetric3Sub">Systems built to grow your digital product business</span></div>
+
+        <div class="hero-metrics" aria-label="Core business capabilities">
+          <div>
+            <span class="metric-tag" data-i18n="hero.card1.tag">Service 01</span>
+            <strong data-i18n="hero.card1.title">Technology Solutions</strong>
+            <span data-i18n="hero.card1.desc">Complete branded academies &amp; ongoing care</span>
+          </div>
+          <div>
+            <span class="metric-tag" data-i18n="hero.card2.tag">Service 02</span>
+            <strong data-i18n="hero.card2.title">Growth Partnerships</strong>
+            <span data-i18n="hero.card2.desc">Offers, funnels, marketing &amp; optimization</span>
+          </div>
+          <div>
+            <span class="metric-tag" data-i18n="hero.card3.tag">Markets</span>
+            <strong data-i18n="hero.card3.title">Arabic &amp; English</strong>
+            <span data-i18n="hero.card3.desc">RTL &amp; LTR creator education platforms</span>
+          </div>
         </div>
       </div>
-      <div class="hero-visual reveal" aria-label="Creator monetization and digital product growth illustration" data-i18n-aria-label="home.heroVisualAria">
-        <svg viewBox="0 0 620 520" class="floating-illustration" role="img" aria-hidden="true">
+
+      <div class="hero-visual reveal" aria-hidden="true">
+        <svg viewBox="0 0 620 520" class="floating-illustration" focusable="false">
           <defs>
             <linearGradient id="panelGrad" x1="0" x2="1" y1="0" y2="1">
               <stop offset="0%" stop-color="#FFFFFF"/>
@@ -100,190 +198,503 @@
           <circle cx="480" cy="80" r="58" fill="#DBEAFE"/>
           <circle cx="92" cy="394" r="72" fill="#E0F2FE"/>
           <path d="M99 174C142 67 277 42 382 92c113 54 180 184 128 291-44 91-168 116-278 90C105 443 48 301 99 174Z" fill="#EEF2FF"/>
+
+          <!-- Main Digital Academy Preview Panel -->
           <g filter="url(#softShadow)">
             <rect x="130" y="82" width="360" height="310" rx="28" fill="url(#panelGrad)" stroke="#E2E8F0"/>
-            <rect x="160" y="122" width="132" height="18" rx="9" fill="#CBD5E1"/>
-            <rect x="160" y="160" width="286" height="14" rx="7" fill="#E2E8F0"/>
-            <rect x="160" y="184" width="210" height="14" rx="7" fill="#E2E8F0"/>
-            <path d="M176 260H444" stroke="url(#lineGrad)" stroke-width="8" stroke-linecap="round"/>
-            <circle cx="188" cy="260" r="22" fill="#2563EB"/>
-            <circle cx="310" cy="260" r="22" fill="#7C3AED"/>
-            <circle cx="432" cy="260" r="22" fill="#06B6D4"/>
-            <path d="M182 260l6 6 12-15M304 260l6 6 12-15M426 260l6 6 12-15" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-            <rect x="174" y="312" width="104" height="42" rx="14" fill="#EFF6FF"/>
-            <rect x="302" y="312" width="144" height="42" rx="14" fill="#F5F3FF"/>
+            <!-- Browser window dots & top bar -->
+            <circle cx="164" cy="116" r="5" fill="#CBD5E1"/>
+            <circle cx="182" cy="116" r="5" fill="#CBD5E1"/>
+            <circle cx="200" cy="116" r="5" fill="#CBD5E1"/>
+            <rect x="224" y="108" width="120" height="16" rx="8" fill="#E2E8F0"/>
+
+            <!-- Course / Academy skeleton rows -->
+            <rect x="160" y="148" width="148" height="16" rx="8" fill="#0F172A" opacity=".82"/>
+            <rect x="160" y="176" width="286" height="12" rx="6" fill="#CBD5E1"/>
+            <rect x="160" y="198" width="212" height="12" rx="6" fill="#E2E8F0"/>
+
+            <!-- Build -> Launch -> Grow pipeline -->
+            <path d="M176 266H444" stroke="url(#lineGrad)" stroke-width="8" stroke-linecap="round"/>
+            <circle cx="188" cy="266" r="22" fill="#2563EB"/>
+            <circle cx="310" cy="266" r="22" fill="#7C3AED"/>
+            <circle cx="432" cy="266" r="22" fill="#06B6D4"/>
+            <path d="M182 266l6 6 12-15M304 266l6 6 12-15M426 266l6 6 12-15" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+            <!-- Module & Checkout tiles -->
+            <rect x="160" y="314" width="118" height="48" rx="14" fill="#EFF6FF" stroke="#DBEAFE"/>
+            <rect x="176" y="330" width="66" height="8" rx="4" fill="#2563EB" opacity=".8"/>
+            <rect x="176" y="344" width="44" height="6" rx="3" fill="#93C5FD"/>
+
+            <rect x="292" y="314" width="168" height="48" rx="14" fill="#F5F3FF" stroke="#EDE9FE"/>
+            <path d="M312 346l14-10 12 6 20-16 18 8 22-14" fill="none" stroke="#7C3AED" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="398" cy="320" r="4.5" fill="#7C3AED"/>
           </g>
+
+          <!-- Orbiting card 1: Academy Ready -->
           <g class="orbit-card orbit-one">
-            <rect x="58" y="112" width="150" height="92" rx="22" fill="#fff" stroke="#E2E8F0"/>
-            <circle cx="92" cy="148" r="17" fill="#DBEAFE"/>
-            <path d="M86 149l5 5 11-14" stroke="#2563EB" stroke-width="4" fill="none" stroke-linecap="round"/>
-            <rect x="122" y="136" width="58" height="10" rx="5" fill="#94A3B8"/>
-            <rect x="122" y="156" width="40" height="10" rx="5" fill="#CBD5E1"/>
+            <rect x="54" y="108" width="154" height="92" rx="22" fill="#fff" stroke="#E2E8F0"/>
+            <circle cx="90" cy="154" r="18" fill="#DBEAFE"/>
+            <path d="M83 155l5 5 11-14" stroke="#2563EB" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            <rect x="120" y="140" width="64" height="10" rx="5" fill="#334155" opacity=".75"/>
+            <rect x="120" y="160" width="44" height="10" rx="5" fill="#CBD5E1"/>
           </g>
+
+          <!-- Orbiting card 2: Growth Partnership -->
           <g class="orbit-card orbit-two">
-            <rect x="420" y="350" width="150" height="92" rx="22" fill="#fff" stroke="#E2E8F0"/>
-            <rect x="448" y="380" width="94" height="14" rx="7" fill="#7C3AED"/>
-            <rect x="448" y="406" width="64" height="10" rx="5" fill="#CBD5E1"/>
+            <rect x="418" y="348" width="154" height="92" rx="22" fill="#fff" stroke="#E2E8F0"/>
+            <rect x="444" y="378" width="96" height="12" rx="6" fill="#7C3AED"/>
+            <rect x="444" y="402" width="66" height="10" rx="5" fill="#CBD5E1"/>
+            <rect x="520" y="398" width="22" height="18" rx="6" fill="#ECFEFF"/>
           </g>
         </svg>
       </div>
     </section>
 
-    <section class="section section-shell" id="services">
+    <!-- Two Clear Services Side-by-Side (#solutions) -->
+    <section class="section section-shell" id="solutions">
       <div class="section-heading reveal">
-        <p class="eyebrow" data-i18n="home.servicesEyebrow">Services</p>
-        <h2 data-i18n="home.servicesTitle">Solutions that turn attention into digital product sales</h2>
-        <p data-i18n="home.servicesSubtitle">From packaging your expertise into an irresistible offer to creating a smooth buying experience, every solution is designed to help you monetize your audience.</p>
+        <p class="eyebrow" data-i18n="solutions.eyebrow">Two Core Services</p>
+        <h2 data-i18n="solutions.title">Choose the right path for your academy</h2>
+        <p data-i18n="solutions.lead">Whether you only need dependable academy technology or want an active commercial partner to grow sales, each service is built around your goals.</p>
       </div>
-      <div class="card-grid services-grid">
-        <article class="service-card reveal">
-          <span class="icon-wrap" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l8 4v6c0 4.4-2.7 7-8 8-5.3-1-8-3.6-8-8V7l8-4zM9 12l2 2 4-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-          <h3 data-i18n="home.service1Title">Irresistible Offers</h3>
-          <p data-i18n="home.service1Desc">Package your knowledge into high-value digital offers with sharp positioning, strategic pricing, compelling bonuses, and perceived value that makes your audience want to buy.</p>
+
+      <div class="paths-grid">
+        <!-- Service 01: Technology Solutions (frosted white glass card) -->
+        <article class="path-card path-card-light reveal">
+          <div class="path-header">
+            <span class="path-num" data-i18n="path.tech.num">01</span>
+            <span class="path-badge" data-i18n="path.tech.badge">Infrastructure &amp; Care</span>
+          </div>
+          <h3 data-i18n="path.tech.title">Technology Solutions</h3>
+          <p class="path-desc" data-i18n="path.tech.desc">Complete digital academy development, customization, payment integration, course and ebook management, hosting, maintenance, and technical support.</p>
+
+          <dl class="path-meta-grid">
+            <div class="path-meta-box">
+              <dt data-i18n="path.tech.fit.label">Best for</dt>
+              <dd data-i18n="path.tech.fit.value">Creators, coaches, and educators who have content or a clear product plan and manage their own marketing.</dd>
+            </div>
+            <div class="path-meta-box">
+              <dt data-i18n="path.tech.model.label">How it works</dt>
+              <dd data-i18n="path.tech.model.value">Scope-based one-time implementation fee plus an optional recurring maintenance and technical support care plan.</dd>
+            </div>
+          </dl>
+
+          <ul class="path-list">
+            <li><span class="check-pill" aria-hidden="true">✓</span><span data-i18n="path.tech.b1">Complete branded digital academy &amp; responsive pages</span></li>
+            <li><span class="check-pill" aria-hidden="true">✓</span><span data-i18n="path.tech.b2">Courses, ebooks, bundles, and membership structures</span></li>
+            <li><span class="check-pill" aria-hidden="true">✓</span><span data-i18n="path.tech.b3">Verified payment integration &amp; checkout setup</span></li>
+            <li><span class="check-pill" aria-hidden="true">✓</span><span data-i18n="path.tech.b4">Hosting coordination, updates, and technical support</span></li>
+          </ul>
+
+          <div class="path-actions">
+            <a class="button button-dark button-sm btn-ripple" href="#contact" data-select-service="technology" data-i18n="path.tech.cta1">Request Technology Scope</a>
+            <a class="button button-secondary button-sm btn-ripple" href="#technology-solutions" data-i18n="path.tech.cta2">Explore Details</a>
+          </div>
         </article>
-        <article class="service-card reveal">
-          <span class="icon-wrap" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h16M6 10h12M8 15h8M10 20h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>
-          <h3 data-i18n="home.service2Title">Sales Funnels</h3>
-          <p data-i18n="home.service2Desc">Turn interested followers and visitors into paying customers through strategic customer journeys designed to convert attention into consistent sales.</p>
-        </article>
-        <article class="service-card reveal">
-          <span class="icon-wrap" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 7h18v10H3zM3 10h18M7 15h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-          <h3 data-i18n="home.service3Title">Payment Solutions</h3>
-          <p data-i18n="home.service3Desc">Make buying your digital products simple, smooth, and secure with reliable checkout and payment experiences that remove friction between interest and purchase.</p>
-        </article>
-        <article class="service-card reveal">
-          <span class="icon-wrap" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 18V6M4 18h16M8 15l3-4 3 2 5-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-          <h3 data-i18n="home.service4Title">Conversion Optimization</h3>
-          <p data-i18n="home.service4Desc">Improve your buying experience and sales performance so more interested visitors take action, complete their purchase, and become paying customers.</p>
-        </article>
-        <article class="service-card reveal">
-          <span class="icon-wrap" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 6h16v12H4zM4 7l8 6 8-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-          <h3 data-i18n="home.service5Title">Marketing</h3>
-          <p data-i18n="home.service5Desc">Reach the right audience, attract qualified buyers, and create ongoing opportunities to sell and grow your digital products.</p>
+
+        <!-- Service 02: Growth Partnerships (signature dark navy -> indigo panel) -->
+        <article class="path-card path-card-dark reveal">
+          <div class="path-header">
+            <span class="path-num" data-i18n="path.growth.num">02</span>
+            <span class="path-badge" data-i18n="path.growth.badge">Strategic Partnership</span>
+          </div>
+          <h3 data-i18n="path.growth.title">Growth Partnerships</h3>
+          <p class="path-desc" data-i18n="path.growth.desc">A strategic partnership combining academy development, offer creation, sales funnels, marketing campaigns, advertising strategy, email marketing, and conversion optimization.</p>
+
+          <dl class="path-meta-grid">
+            <div class="path-meta-box">
+              <dt data-i18n="path.growth.fit.label">Best for</dt>
+              <dd data-i18n="path.growth.fit.value">Established creators and subject-matter experts who want ARABYLEAD to actively help commercialize and scale sales.</dd>
+            </div>
+            <div class="path-meta-box">
+              <dt data-i18n="path.growth.model.label">How it works</dt>
+              <dd data-i18n="path.growth.model.value">ARABYLEAD earns an agreed commission defined transparently in writing (optionally combined with a setup fee).</dd>
+            </div>
+          </dl>
+
+          <ul class="path-list">
+            <li><span class="check-pill" aria-hidden="true">✓</span><span data-i18n="path.growth.b1">Academy technology &amp; ongoing technical operations</span></li>
+            <li><span class="check-pill" aria-hidden="true">✓</span><span data-i18n="path.growth.b2">Offer creation, positioning, and pricing logic</span></li>
+            <li><span class="check-pill" aria-hidden="true">✓</span><span data-i18n="path.growth.b3">Sales funnels, marketing campaigns &amp; email marketing</span></li>
+            <li><span class="check-pill" aria-hidden="true">✓</span><span data-i18n="path.growth.b4">Advertising strategy &amp; conversion optimization</span></li>
+          </ul>
+
+          <div class="path-actions">
+            <a class="button button-primary button-sm btn-ripple" href="#contact" data-select-service="partnership" data-i18n="path.growth.cta1">Apply for a Partnership</a>
+            <a class="button button-glass-dark button-sm btn-ripple" href="#growth-partnerships" data-i18n="path.growth.cta2">How Partnerships Work</a>
+          </div>
         </article>
       </div>
+
+      <p class="principle-strip reveal">
+        <strong data-i18n="solutions.principle.lead">Our strategic principle:</strong>
+        <span data-i18n="solutions.principle.body">We offer a clear technology service to clients who only need infrastructure, and a growth partnership to creators who want active commercialization and growth support.</span>
+      </p>
     </section>
 
-    <section class="section section-shell" id="who-we-work-with">
-      <div class="section-heading reveal">
-        <p class="eyebrow" data-i18n="home.whoEyebrow">WHO WE WORK WITH</p>
-        <h2 data-i18n="home.whoTitle">Built for Creators &amp; Digital Product Businesses</h2>
-        <p data-i18n="home.whoSubtitle">We partner with content creators, coaches, consultants, educators, and experts who want to monetize their knowledge, expertise, and audience through digital products.</p>
-      </div>
-      <div class="feature-grid">
-        <article class="feature-card reveal"><span aria-hidden="true">✓</span><h3 data-i18n="home.who1Title">Online Courses</h3><p data-i18n="home.who1Desc">Turn your expertise into structured learning products that deliver real value to your audience and generate consistent sales.</p></article>
-        <article class="feature-card reveal"><span aria-hidden="true">✓</span><h3 data-i18n="home.who2Title">Coaching Programs</h3><p data-i18n="home.who2Desc">Package high-value coaching into compelling offers with a clear, confident path from interest to enrollment.</p></article>
-        <article class="feature-card reveal"><span aria-hidden="true">✓</span><h3 data-i18n="home.who3Title">Digital Templates</h3><p data-i18n="home.who3Desc">Monetize practical templates, toolkits, and resources that give your audience immediate value and a reason to buy.</p></article>
-        <article class="feature-card reveal"><span aria-hidden="true">✓</span><h3 data-i18n="home.who4Title">Memberships</h3><p data-i18n="home.who4Desc">Create recurring revenue opportunities around digital communities, content libraries, and ongoing member value.</p></article>
-        <article class="feature-card reveal"><span aria-hidden="true">✓</span><h3 data-i18n="home.who5Title">E-books &amp; Guides</h3><p data-i18n="home.who5Desc">Transform your insights into accessible digital guides and playbooks that turn followers into paying customers.</p></article>
-        <article class="feature-card reveal"><span aria-hidden="true">✓</span><h3 data-i18n="home.who6Title">Digital Services</h3><p data-i18n="home.who6Desc">Package your specialized expertise into clear, scalable digital offers built to attract and convert ideal clients.</p></article>
-      </div>
-    </section>
-
-    <section class="section process-section" id="outcomes">
+    <!-- 01 / Technology Solutions Deep Dive -->
+    <section class="section soft-band" id="technology-solutions">
       <div class="section-shell">
         <div class="section-heading reveal">
-          <p class="eyebrow" data-i18n="home.outcomesEyebrow">Outcomes</p>
-          <h2 data-i18n="home.outcomesTitle">From Audience to Revenue</h2>
-          <p data-i18n="home.outcomesSubtitle">Your audience already represents an opportunity. We help you turn that attention into a digital product business with the right offer, a clear buying experience, and a system designed to generate sales.</p>
+          <p class="eyebrow" data-i18n="tech.eyebrow">01 / Technology Solutions</p>
+          <h2 data-i18n="tech.title">Complete digital academy infrastructure</h2>
+          <p data-i18n="tech.lead">A reliable, professionally structured platform so you can deliver courses, ebooks, and digital products while staying focused on your audience.</p>
         </div>
-        <div class="timeline">
-          <article class="timeline-card reveal"><span aria-hidden="true">01</span><h3 data-i18n="home.outcome1Title">Existing Attention</h3><p data-i18n="home.outcome1Desc">You've already built trust with your followers. We help you unlock the commercial value inside the audience you have today.</p></article>
-          <article class="timeline-card reveal"><span aria-hidden="true">02</span><h3 data-i18n="home.outcome2Title">A Profitable Offer</h3><p data-i18n="home.outcome2Desc">Your knowledge is packaged into a clear, valuable digital product offer designed around what your audience genuinely wants to buy.</p></article>
-          <article class="timeline-card reveal"><span aria-hidden="true">03</span><h3 data-i18n="home.outcome3Title">Customers Who Buy</h3><p data-i18n="home.outcome3Desc">Interested followers move naturally from content to checkout through a smooth, persuasive buying experience.</p></article>
-          <article class="timeline-card reveal"><span aria-hidden="true">04</span><h3 data-i18n="home.outcome4Title">Consistent Growth</h3><p data-i18n="home.outcome4Desc">A reliable sales system that helps you sell your digital products consistently and grow your business over time.</p></article>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <span class="icon-wrap" aria-hidden="true">
+              <svg viewBox="0 0 24 24" focusable="false"><path d="M4 5h16a1 1 0 011 1v12a1 1 0 01-1 1H4a1 1 0 01-1-1V6a1 1 0 011-1zm0 4h16M8 14h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <h3 data-i18n="tech.s1.title">Academy Design &amp; Setup</h3>
+            <p data-i18n="tech.s1.desc">Branded website, core pages, clear navigation, and responsive layouts built around your identity.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="icon-wrap" aria-hidden="true">
+              <svg viewBox="0 0 24 24" focusable="false"><path d="M4 6.5A2.5 2.5 0 016.5 4H12v16H6.5A2.5 2.5 0 004 22V6.5zm16 0A2.5 2.5 0 0017.5 4H12v16h5.5a2.5 2.5 0 012.5 2V6.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <h3 data-i18n="tech.s2.title">Course &amp; Ebook Management</h3>
+            <p data-i18n="tech.s2.desc">Organized structures for online courses, ebooks, bundles, and memberships tailored to your scope.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="icon-wrap" aria-hidden="true">
+              <svg viewBox="0 0 24 24" focusable="false"><path d="M12 12a4 4 0 100-8 4 4 0 000 8zm-7 8a7 7 0 0114 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <h3 data-i18n="tech.s3.title">Student Experience &amp; Admin</h3>
+            <p data-i18n="tech.s3.desc">Smooth registration, login, student dashboard, content management, student tools, and reporting.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="icon-wrap" aria-hidden="true">
+              <svg viewBox="0 0 24 24" focusable="false"><path d="M3 7h18v10H3zM3 10h18M7 15h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <h3 data-i18n="tech.s4.title">Payment Integration</h3>
+            <p data-i18n="tech.s4.desc">Integration with an eligible payment provider verified for your country, currency, and business model, plus checkout, bundles, and discount codes.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="icon-wrap" aria-hidden="true">
+              <svg viewBox="0 0 24 24" focusable="false"><path d="M4 6h16v12H4zM4 7l8 6 8-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <h3 data-i18n="tech.s5.title">Email &amp; Automation</h3>
+            <p data-i18n="tech.s5.desc">Transactional emails for purchases and access, connected with your agreed marketing tools.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="icon-wrap" aria-hidden="true">
+              <svg viewBox="0 0 24 24" focusable="false"><path d="M12 3l8 4v6c0 4.4-2.7 7-8 8-5.3-1-8-3.6-8-8V7l8-4zM9 12l2 2 4-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <h3 data-i18n="tech.s6.title">Hosting, Maintenance &amp; Support</h3>
+            <p data-i18n="tech.s6.desc">Hosting coordination, routine updates and backups where applicable, monitoring, and technical support.</p>
+          </article>
+        </div>
+
+        <div class="notes-row reveal">
+          <div class="note-card">
+            <h3 data-i18n="tech.note1.title">Scope-based delivery &amp; clear boundaries</h3>
+            <p data-i18n="tech.note1.desc">Implementation covers discovery, setup, branding, agreed features, testing, and launch. Ongoing care covers defined maintenance and support, with new custom features or third-party costs quoted separately.</p>
+          </div>
+          <div class="note-card">
+            <h3 data-i18n="tech.note2.title">Full ownership &amp; seller control</h3>
+            <p data-i18n="tech.note2.desc">Your academy connects to your own eligible payment account where you are the seller, and you retain full ownership of your courses, ebooks, brand assets, and content.</p>
+          </div>
+        </div>
+
+        <div class="section-cta-bar reveal">
+          <p data-i18n="tech.cta.text">Ready to build or upgrade your digital academy platform?</p>
+          <a class="button button-primary btn-ripple" href="#contact" data-select-service="technology" data-i18n="tech.cta.btn">Discuss Technology Solutions</a>
         </div>
       </div>
     </section>
 
-    <section class="section section-shell about-split" id="about">
-      <div class="about-panel reveal">
-        <p class="eyebrow" data-i18n="home.aboutEyebrow">About ARABYLEAD</p>
-        <h2 data-i18n="home.aboutTitle">We Believe Every Audience Has Potential.</h2>
-        <p data-i18n="home.aboutP1">Creators spend years building trust, sharing knowledge, and growing their communities. We believe that audience can become more than views, followers, and engagement.</p>
-        <p data-i18n="home.aboutP2">ARABYLEAD helps creators turn their knowledge, influence, and audience into digital product businesses — creating new revenue opportunities from what they already know and the community they have built.</p>
-      </div>
-      <div class="stats-panel reveal">
-        <div><strong data-i18n="home.aboutStat1Title">Creator Monetization</strong><span data-i18n="home.aboutStat1Sub">Turning audience trust and attention into paying customers</span></div>
-        <div><strong data-i18n="home.aboutStat2Title">Digital Products Only</strong><span data-i18n="home.aboutStat2Sub">Exclusively focused on courses, coaching, guides, and digital offers</span></div>
-        <div><strong data-i18n="home.aboutStat3Title">Built for Consistent Sales</strong><span data-i18n="home.aboutStat3Sub">Offers and buying experiences designed for long-term growth</span></div>
-      </div>
-    </section>
-
-    <section class="section section-shell" id="why-us">
+    <!-- 02 / Growth Partnerships Deep Dive -->
+    <section class="section section-shell" id="growth-partnerships">
       <div class="section-heading reveal">
-        <p class="eyebrow" data-i18n="home.whyEyebrow">Why ARABYLEAD</p>
-        <h2 data-i18n="home.whyTitle">Focused on the outcomes that grow your digital product business</h2>
+        <p class="eyebrow" data-i18n="growth.eyebrow">02 / Growth Partnerships</p>
+        <h2 data-i18n="growth.title">Shared execution to grow your education business</h2>
+        <p data-i18n="growth.lead">For creators who want more than software setup — a collaborative partnership connecting academy technology with offer strategy, funnels, and marketing execution.</p>
       </div>
+
+      <div class="split-panels reveal">
+        <article class="split-panel stats-panel">
+          <h3 data-i18n="growth.split.araby.title">What ARABYLEAD Contributes</h3>
+          <ul class="split-list">
+            <li><span class="check-pill" aria-hidden="true">✓</span><span data-i18n="growth.split.araby.1">Academy platform setup and ongoing technical operations</span></li>
+            <li><span class="check-pill" aria-hidden="true">✓</span><span data-i18n="growth.split.araby.2">Offer creation, positioning, value proposition, and pricing logic</span></li>
+            <li><span class="check-pill" aria-hidden="true">✓</span><span data-i18n="growth.split.araby.3">Sales funnels, landing pages, and checkout flow optimization</span></li>
+            <li><span class="check-pill" aria-hidden="true">✓</span><span data-i18n="growth.split.araby.4">Marketing campaigns, advertising strategy, and email marketing</span></li>
+            <li><span class="check-pill" aria-hidden="true">✓</span><span data-i18n="growth.split.araby.5">Conversion tracking, analytics review, and ongoing optimization</span></li>
+          </ul>
+        </article>
+
+        <article class="split-panel about-panel">
+          <h3 data-i18n="growth.split.creator.title">What the Creator Contributes</h3>
+          <ul class="split-list">
+            <li><span class="check-pill" aria-hidden="true">✓</span><span data-i18n="growth.split.creator.1">Subject-matter expertise and high-value educational content</span></li>
+            <li><span class="check-pill" aria-hidden="true">✓</span><span data-i18n="growth.split.creator.2">Personal brand authority and engaged audience access</span></li>
+            <li><span class="check-pill" aria-hidden="true">✓</span><span data-i18n="growth.split.creator.3">Timely feedback and approvals on offers and campaigns</span></li>
+            <li><span class="check-pill" aria-hidden="true">✓</span><span data-i18n="growth.split.creator.4">Active participation in content promotion and launches</span></li>
+            <li><span class="check-pill" aria-hidden="true">✓</span><span data-i18n="growth.split.creator.5">Subject-matter accuracy and quality learner delivery</span></li>
+          </ul>
+        </article>
+      </div>
+
       <div class="feature-grid">
-        <article class="feature-card reveal"><span aria-hidden="true">✓</span><h3 data-i18n="home.why1Title">Monetization-Focused Thinking</h3><p data-i18n="home.why1Desc">Every decision centers on helping you turn audience trust and expertise into real digital product revenue opportunities.</p></article>
-        <article class="feature-card reveal"><span aria-hidden="true">✓</span><h3 data-i18n="home.why2Title">Digital Product Specialization</h3><p data-i18n="home.why2Desc">We work exclusively with creators, coaches, and experts selling digital products — never physical inventory.</p></article>
-        <article class="feature-card reveal"><span aria-hidden="true">✓</span><h3 data-i18n="home.why3Title">Attention Into Sales</h3><p data-i18n="home.why3Desc">We bridge the gap between views, followers, and engagement and a clear path to becoming a paying customer.</p></article>
-        <article class="feature-card reveal"><span aria-hidden="true">✓</span><h3 data-i18n="home.why4Title">Strategic Offers</h3><p data-i18n="home.why4Desc">Positioning, pricing, and packaging designed to make your digital products compelling and easy to say yes to.</p></article>
-        <article class="feature-card reveal"><span aria-hidden="true">✓</span><h3 data-i18n="home.why5Title">Conversion-Focused Experiences</h3><p data-i18n="home.why5Desc">Clear customer journeys and friction-free checkout experiences built to help more visitors become buyers.</p></article>
-        <article class="feature-card reveal"><span aria-hidden="true">✓</span><h3 data-i18n="home.why6Title">Systems Designed for Growth</h3><p data-i18n="home.why6Desc">Foundations built so you can sell your digital products consistently and scale your creator business with confidence.</p></article>
+        <article class="feature-card reveal">
+          <span class="check-icon" aria-hidden="true">✓</span>
+          <h3 data-i18n="growth.g1.title">Product Strategy</h3>
+          <p data-i18n="growth.g1.desc">Identify and package courses, ebooks, coaching, bundles, or memberships into a clear education business.</p>
+        </article>
+        <article class="feature-card reveal">
+          <span class="check-icon" aria-hidden="true">✓</span>
+          <h3 data-i18n="growth.g2.title">Offer Creation</h3>
+          <p data-i18n="growth.g2.desc">Define positioning, value proposition, pricing logic, bonuses, and structured launch offers.</p>
+        </article>
+        <article class="feature-card reveal">
+          <span class="check-icon" aria-hidden="true">✓</span>
+          <h3 data-i18n="growth.g3.title">Sales Funnels</h3>
+          <p data-i18n="growth.g3.desc">Build academy pages, high-clarity landing pages, checkout flows, and conversion tracking.</p>
+        </article>
+        <article class="feature-card reveal">
+          <span class="check-icon" aria-hidden="true">✓</span>
+          <h3 data-i18n="growth.g4.title">Marketing Campaigns &amp; Ads</h3>
+          <p data-i18n="growth.g4.desc">Plan marketing campaigns and advertising strategy aligned with your audience and product positioning.</p>
+        </article>
+        <article class="feature-card reveal">
+          <span class="check-icon" aria-hidden="true">✓</span>
+          <h3 data-i18n="growth.g5.title">Email Marketing</h3>
+          <p data-i18n="growth.g5.desc">Launch sequences, nurture emails, and customer lifecycle flows that drive repeat learning and sales.</p>
+        </article>
+        <article class="feature-card reveal">
+          <span class="check-icon" aria-hidden="true">✓</span>
+          <h3 data-i18n="growth.g6.title">Conversion Optimization</h3>
+          <p data-i18n="growth.g6.desc">Review conversion paths, sales data, refunds, and learner feedback with regular partnership reviews.</p>
+        </article>
+      </div>
+
+      <div class="notes-row reveal">
+        <div class="note-card">
+          <h3 data-i18n="growth.note1.title">Transparent commission agreement</h3>
+          <p data-i18n="growth.note1.desc">Every Growth Partnership is negotiated individually with written definitions of covered products, eligible net collected revenue, deductions, payout schedules, and ownership rights.</p>
+        </div>
+        <div class="note-card">
+          <h3 data-i18n="growth.note2.title">Direct ad accounts &amp; realistic expectations</h3>
+          <p data-i18n="growth.note2.desc">Creators fund advertising platforms directly from their own ad accounts, and compliant payment flows are verified before launch. We focus on disciplined execution — never guaranteed-sales claims.</p>
+        </div>
+      </div>
+
+      <div class="section-cta-bar reveal">
+        <p data-i18n="growth.cta.text">Looking for a committed partner to commercialize and grow your expertise?</p>
+        <a class="button button-primary btn-ripple" href="#contact" data-select-service="partnership" data-i18n="growth.cta.btn">Discuss a Growth Partnership</a>
       </div>
     </section>
 
-    <section class="section section-shell faq-section" id="faq">
+    <!-- Who We Work With -->
+    <section class="section soft-band" id="audiences">
+      <div class="section-shell">
+        <div class="section-heading reveal">
+          <p class="eyebrow" data-i18n="audiences.eyebrow">Who We Work With</p>
+          <h2 data-i18n="audiences.title">Built for creators turning expertise into revenue</h2>
+          <p data-i18n="audiences.lead">We choose every engagement for fit, product readiness, and clear alignment across Arabic-speaking and English-speaking markets.</p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card reveal">
+            <span class="check-icon" aria-hidden="true">✓</span>
+            <h3 data-i18n="aud.1.title">Established Creators &amp; Influencers</h3>
+            <p data-i18n="aud.1.desc">You have an audience and need a branded place to sell courses, memberships, ebooks, or coaching professionally.</p>
+            <p class="audience-fit" data-i18n="aud.1.fit">Best fit: Technology Solutions or Growth Partnership</p>
+          </article>
+          <article class="feature-card reveal">
+            <span class="check-icon" aria-hidden="true">✓</span>
+            <h3 data-i18n="aud.2.title">Coaches &amp; Subject-Matter Experts</h3>
+            <p data-i18n="aud.2.desc">You want to package your expertise into a structured offer, online learning experience, and scalable sales system.</p>
+            <p class="audience-fit" data-i18n="aud.2.fit">Best fit: Growth Partnership</p>
+          </article>
+          <article class="feature-card reveal">
+            <span class="check-icon" aria-hidden="true">✓</span>
+            <h3 data-i18n="aud.3.title">Educators With Existing Products</h3>
+            <p data-i18n="aud.3.desc">You already sell digital education products and want better checkout, student experience, automation, and reporting.</p>
+            <p class="audience-fit" data-i18n="aud.3.fit">Best fit: Technology Solutions</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About ARABYLEAD (live asymmetric 1.18fr .82fr split) -->
+    <section class="section section-shell" id="about">
+      <div class="about-split">
+        <div class="about-panel reveal">
+          <p class="eyebrow" data-i18n="about.eyebrow">About ARABYLEAD</p>
+          <h2 data-i18n="about.title">Connecting academy technology with real business growth</h2>
+          <p data-i18n="about.p1">ARABYLEAD is a digital education infrastructure and growth partner for coaches, educators, experts, and content creators. We make it easier to turn knowledge into a structured online education business — with the platform, systems, and growth support needed to sell and serve customers professionally.</p>
+          <p data-i18n="about.p2">Our value comes from connecting the technical layer (academy, payments, student systems) with the commercial layer (offers, funnels, and marketing) so everything works together as one business.</p>
+
+          <div class="is-isnot-row">
+            <div class="is-box">
+              <h3 data-i18n="about.is.title">What ARABYLEAD Is</h3>
+              <p data-i18n="about.is.body">A specialist partner for digital academies, creator monetization infrastructure, and education-business growth.</p>
+            </div>
+            <div class="isnot-box">
+              <h3 data-i18n="about.isnot.title">What ARABYLEAD Is Not</h3>
+              <p data-i18n="about.isnot.body">A generic website agency, a promise of guaranteed sales, or simply a payment gateway reseller.</p>
+            </div>
+          </div>
+        </div>
+
+        <aside class="stats-panel reveal" aria-label="Purpose, mission, and vision">
+          <div class="stats-tile">
+            <strong data-i18n="about.purpose.title">Purpose</strong>
+            <span data-i18n="about.purpose.desc">Make professional digital education businesses more accessible to creators.</span>
+          </div>
+          <div class="stats-tile">
+            <strong data-i18n="about.mission.title">Mission</strong>
+            <span data-i18n="about.mission.desc">Provide the technology, commercial systems, and growth support creators need to package, sell, and deliver knowledge online.</span>
+          </div>
+          <div class="stats-tile">
+            <strong data-i18n="about.vision.title">Vision</strong>
+            <span data-i18n="about.vision.desc">Become a trusted infrastructure and growth partner for creator-led education businesses across multiple markets.</span>
+          </div>
+        </aside>
+      </div>
+
+      <div class="values-grid reveal">
+        <article class="value-card">
+          <h3 data-i18n="about.v1.title">Professional</h3>
+          <p data-i18n="about.v1.desc">Organized, reliable, and built on written clarity.</p>
+        </article>
+        <article class="value-card">
+          <h3 data-i18n="about.v2.title">Practical</h3>
+          <p data-i18n="about.v2.desc">Focused on real implementation over buzzwords.</p>
+        </article>
+        <article class="value-card">
+          <h3 data-i18n="about.v3.title">Growth-Minded</h3>
+          <p data-i18n="about.v3.desc">Commercially aware without exaggerated claims.</p>
+        </article>
+        <article class="value-card">
+          <h3 data-i18n="about.v4.title">Collaborative</h3>
+          <p data-i18n="about.v4.desc">Working alongside creators, never above them.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- FAQ Accordion (native <details> styled identically to live .faq-list) -->
+    <section class="section section-shell" id="faq" aria-labelledby="faq-heading">
       <div class="section-heading reveal">
-        <p class="eyebrow" data-i18n="home.faqEyebrow">FAQ</p>
-        <h2 data-i18n="home.faqTitle">Common questions</h2>
+        <p class="eyebrow" data-i18n="faq.eyebrow">FAQ</p>
+        <h2 id="faq-heading" data-i18n="faq.title">Common questions</h2>
+        <p data-i18n="faq.lead">Clear answers on how our two services, ownership, payments, and bilingual support work.</p>
       </div>
+
       <div class="faq-list reveal">
-        <div class="faq-item">
-          <button type="button" aria-expanded="false"><span data-i18n="home.faq1Q">Who is ARABYLEAD best suited for?</span><span class="faq-icon" aria-hidden="true">+</span></button>
-          <div class="faq-answer"><p data-i18n="home.faq1A">We partner with content creators, coaches, educators, and experts who have built an audience or specialized knowledge and want to monetize it by selling digital products.</p></div>
-        </div>
-        <div class="faq-item">
-          <button type="button" aria-expanded="false"><span data-i18n="home.faq2Q">What if I don't have a digital product offer yet?</span><span class="faq-icon" aria-hidden="true">+</span></button>
-          <div class="faq-answer"><p data-i18n="home.faq2A">We help you turn what you already know into a clear, valuable digital product offer — including positioning, pricing, packaging, and bonuses — so your audience has a strong reason to buy.</p></div>
-        </div>
-        <div class="faq-item">
-          <button type="button" aria-expanded="false"><span data-i18n="home.faq3Q">Can you help if I already sell digital products?</span><span class="faq-icon" aria-hidden="true">+</span></button>
-          <div class="faq-answer"><p data-i18n="home.faq3A">Yes. If you already have a digital product but want more consistent sales, we help strengthen your offer, customer journey, buying experience, and marketing to unlock more conversion opportunities.</p></div>
-        </div>
-        <div class="faq-item">
-          <button type="button" aria-expanded="false"><span data-i18n="home.faq4Q">How do we get started?</span><span class="faq-icon" aria-hidden="true">+</span></button>
-          <div class="faq-answer"><p data-i18n="home.faq4A">Send us a message through the contact form below with a bit about your audience, expertise, and goals. We'll start a conversation to explore how you can turn your audience into digital product revenue.</p></div>
-        </div>
+        <details class="faq-item">
+          <summary data-i18n="faq.q1">Should I choose Technology Solutions or a Growth Partnership?</summary>
+          <div class="faq-answer">
+            <p data-i18n="faq.a1">Choose Technology Solutions if you already manage your own offers, audience, and marketing and need a dependable branded academy built and maintained for you. Choose a Growth Partnership if you want ARABYLEAD to work alongside you on offer creation, sales funnels, email marketing, campaigns, advertising strategy, and conversion optimization under an agreed commission model.</p>
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary data-i18n="faq.q2">How are pricing and commissions structured?</summary>
+          <div class="faq-answer">
+            <p data-i18n="faq.a2">Technology Solutions are scoped individually with a one-time implementation fee and an optional monthly maintenance and support plan. Growth Partnerships are negotiated per partner with an agreed commission structure documented clearly in writing, including eligible revenue definitions and responsibilities.</p>
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary data-i18n="faq.q3">Who owns my courses, ebooks, and brand?</summary>
+          <div class="faq-answer">
+            <p data-i18n="faq.a3">You retain full ownership of your original courses, ebooks, brand assets, and educational content. ARABYLEAD retains ownership of its pre-existing reusable code, platform components, internal processes, and tools. Specific licensing and transition terms are always stated clearly in your agreement.</p>
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary data-i18n="faq.q4">How are payment accounts and advertising budgets handled?</summary>
+          <div class="faq-answer">
+            <p data-i18n="faq.a4">Payment setups are verified per client, country, and business model before launch — prioritizing your own eligible payment account for Technology Solutions when you are the seller. For Growth Partnerships, creators pay advertising platforms directly from their own ad accounts while campaign management and revenue-share terms are defined in writing.</p>
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary data-i18n="faq.q5">Do you support both Arabic and English academies?</summary>
+          <div class="faq-answer">
+            <p data-i18n="faq.a5">Yes. We build and support both Arabic (RTL) and English (LTR) digital academies, serving Arabic-speaking creators in the GCC and North Africa as well as English-speaking markets where delivery, payment, and support requirements align.</p>
+          </div>
+        </details>
       </div>
     </section>
 
-    <section class="section contact-section" id="contact">
+    <!-- Contact Section -->
+    <section class="section soft-band" id="contact">
       <div class="section-shell contact-grid">
         <div class="contact-copy reveal">
-          <p class="eyebrow" data-i18n="home.contactEyebrow">Contact</p>
-          <h2 data-i18n="home.contactTitle">Ready to Turn Your Audience Into Revenue?</h2>
-          <p data-i18n="home.contactCopy">Let's explore how you can turn your audience, knowledge, and expertise into a digital product that creates new revenue opportunities.</p>
-          <address>
-            <strong dir="ltr">ARABYLEAD LLC</strong><br>
-            <span dir="ltr">500 4th St NW</span><br>
-            <span dir="ltr">Suite 102 #1639</span><br>
-            <span dir="ltr">Albuquerque, NM 87102</span><br>
-            <span data-i18n="common.countryUs">United States</span><br>
-            <a class="ltr-inline" dir="ltr" href="mailto:contact@arabylead.com">contact@arabylead.com</a>
+          <p class="eyebrow" data-i18n="contact.eyebrow">Contact</p>
+          <h2 id="contact-heading" data-i18n="contact.title">Discuss Your Academy</h2>
+          <p data-i18n="contact.lead">Share your audience, products, and goals. We will review fit and recommend whether Technology Solutions or a Growth Partnership is the best starting point.</p>
+
+          <address class="contact-address">
+            <strong class="ltr-inline">ARABYLEAD LLC</strong><br>
+            <span class="ltr-inline" data-i18n="contact.address.line1">500 4th St NW</span><br>
+            <span class="ltr-inline" data-i18n="contact.address.line2">Suite 102 #1639</span><br>
+            <span class="ltr-inline" data-i18n="contact.address.line3">Albuquerque, NM 87102</span><br>
+            <span data-i18n="contact.address.line4">United States</span><br>
+            <a class="contact-email-link ltr-inline" href="mailto:contact@arabylead.com">contact@arabylead.com</a>
           </address>
         </div>
-        <form class="contact-form reveal" action="mailto:contact@arabylead.com" method="post" enctype="text/plain">
-          <label for="name" data-i18n="home.formNameLabel">Name</label>
-          <input id="name" name="name" type="text" autocomplete="name" placeholder="Your full name" data-i18n-placeholder="home.formNamePlaceholder" data-error="name-error" required>
-          <span class="field-error" id="name-error"></span>
 
-          <label for="email" data-i18n="home.formEmailLabel">Email</label>
-          <input id="email" name="email" type="email" autocomplete="email" autocorrect="off" autocapitalize="none" spellcheck="false" placeholder="you@example.com" data-i18n-placeholder="home.formEmailPlaceholder" data-error="email-error" required>
-          <span class="field-error" id="email-error"></span>
+        <form class="contact-form reveal" id="contact-form" aria-labelledby="contact-heading" action="mailto:contact@arabylead.com" method="post" enctype="text/plain">
+          <fieldset class="service-fieldset">
+            <legend data-i18n="form.service.legend">Which service are you exploring?</legend>
+            <div class="radio-pills">
+              <div class="radio-pill">
+                <input type="radio" id="service-tech" name="service" value="technology" checked>
+                <label for="service-tech" data-i18n="form.service.tech">Technology Solutions</label>
+              </div>
+              <div class="radio-pill">
+                <input type="radio" id="service-growth" name="service" value="partnership">
+                <label for="service-growth" data-i18n="form.service.growth">Growth Partnership</label>
+              </div>
+              <div class="radio-pill">
+                <input type="radio" id="service-unsure" name="service" value="unsure">
+                <label for="service-unsure" data-i18n="form.service.unsure">Help Me Decide</label>
+              </div>
+            </div>
+          </fieldset>
 
-          <label for="business" data-i18n="home.formBusinessLabel">Business</label>
-          <input id="business" name="business" type="text" autocomplete="organization" placeholder="Your brand, channel, or niche" data-i18n-placeholder="home.formBusinessPlaceholder" data-error="business-error" required>
-          <span class="field-error" id="business-error"></span>
+          <div class="field">
+            <label for="inquiry-name"><span data-i18n="form.name.label">Full Name</span> <span aria-hidden="true">*</span></label>
+            <input id="inquiry-name" name="name" type="text" autocomplete="name" enterkeyhint="next" required data-error="name-error">
+            <div id="name-error" class="field-error" data-i18n="form.name.error">Please enter your full name.</div>
+          </div>
 
-          <label for="message" data-i18n="home.formMessageLabel">Message</label>
-          <textarea id="message" name="message" rows="5" placeholder="Tell us about your audience, digital product idea, or goals..." data-i18n-placeholder="home.formMessagePlaceholder" data-error="message-error" required></textarea>
-          <span class="field-error" id="message-error"></span>
+          <div class="field">
+            <label for="inquiry-email"><span data-i18n="form.email.label">Email Address</span> <span aria-hidden="true">*</span></label>
+            <span id="email-hint" class="field-hint" data-i18n="form.email.hint">We will reply to this email address.</span>
+            <input id="inquiry-email" name="email" type="email" inputmode="email" autocomplete="email" autocorrect="off" autocapitalize="none" spellcheck="false" enterkeyhint="next" aria-describedby="email-hint" required data-error="email-error">
+            <div id="email-error" class="field-error" data-i18n="form.email.error">Enter a valid email address (for example, name@domain.com).</div>
+          </div>
 
-          <button class="button button-primary btn-ripple" type="submit" data-i18n="home.formSubmit">Let's Talk</button>
-          <p class="form-status" role="status" aria-live="polite"></p>
+          <div class="field">
+            <label for="inquiry-brand" data-i18n="form.brand.label">Creator Brand, Channel, or Website</label>
+            <span id="brand-hint" class="field-hint" data-i18n="form.brand.hint">Optional — helps us understand your audience and current setup.</span>
+            <input id="inquiry-brand" name="brand" type="text" autocomplete="organization" enterkeyhint="next" aria-describedby="brand-hint">
+          </div>
+
+          <div class="field">
+            <label for="inquiry-goals"><span data-i18n="form.goals.label">Audience, Products &amp; Goals</span> <span aria-hidden="true">*</span></label>
+            <span id="goals-hint" class="field-hint" data-i18n="form.goals.hint">Tell us what you teach or plan to sell (courses, ebooks, memberships, coaching) and what you want to achieve.</span>
+            <textarea id="inquiry-goals" name="goals" rows="5" aria-describedby="goals-hint" required data-error="goals-error"></textarea>
+            <div id="goals-error" class="field-error" data-i18n="form.goals.error">Please share a brief note about your audience, products, and goals.</div>
+          </div>
+
+          <div id="form-status" class="form-status" role="status" hidden>
+            <p>
+              <span data-i18n="form.status.ready">Your email draft to contact@arabylead.com is ready. If your email app did not open automatically, email us directly at</span>
+              <a class="ltr-inline" href="mailto:contact@arabylead.com">contact@arabylead.com</a>.
+            </p>
+            <button type="button" id="copy-email-btn" class="button button-secondary button-sm" data-i18n="form.copy.btn">Copy email address</button>
+          </div>
+
+          <button class="button button-primary btn-ripple" type="submit" data-i18n="form.submit">Send Inquiry</button>
+          <p class="form-note" data-i18n="form.note">Opens your email client pre-filled to contact@arabylead.com.</p>
         </form>
       </div>
     </section>
@@ -291,27 +702,57 @@
 
   <footer class="footer">
     <div class="section-shell footer-inner">
-      <a class="brand" href="#home" aria-label="ARABYLEAD LLC home" data-i18n-aria-label="common.brandAria">
-        <span class="brand-icon" aria-hidden="true"><img src="assets/logo.svg" alt="" width="40" height="40"></span>
+      <a class="brand" href="#home" aria-label="ARABYLEAD home" data-i18n-aria="brand.home.aria">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 64 64" focusable="false">
+            <defs>
+              <linearGradient id="brandGradFooter" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#2563EB"/>
+                <stop offset="55%" stop-color="#7C3AED"/>
+                <stop offset="100%" stop-color="#06B6D4"/>
+              </linearGradient>
+            </defs>
+            <rect width="64" height="64" rx="18" fill="url(#brandGradFooter)"/>
+            <g fill="#FFFFFF">
+              <polygon points="34.7,27.3 34.7,48.9 28.7,48.9 28.7,44.4 21.4,44.4 22.2,43.3 25.2,39 28.7,39 28.7,32.3 29.9,31.3 31.7,29.8 32,29.5"/>
+              <polygon points="29.9,19.6 29.9,29.7 28.7,30.6 28.1,31.1 25.4,35 22.6,39 19.5,43.3 18.7,44.4 15.5,48.9 8.7,48.9 11.9,44.4 12.7,43.3 15.8,39 28.7,20.7 29.2,20"/>
+              <polygon points="55.3,43.3 54.6,44.4 51.7,48.9 36.9,48.9 36.9,22 34.7,23.3 32.7,24.6 32,25.1 32,18.2 34.7,16.5 36.9,15.2 42.9,11.4 42.9,43.3"/>
+              <polygon points="38.5,20.7 32,26 32,20.3"/>
+            </g>
+          </svg>
+        </span>
         <span dir="ltr">ARABYLEAD</span>
       </a>
-      <div class="footer-links" aria-label="Footer navigation" data-i18n-aria-label="common.footerNavAria">
-        <a href="#services" data-i18n="common.navServices">Services</a>
-        <a href="#outcomes" data-i18n="common.navOutcomes">Outcomes</a>
-        <a href="#about" data-i18n="common.navAbout">About</a>
-        <a href="#contact" data-i18n="common.navContact">Contact</a>
-        <a href="privacy.html" data-i18n="common.footerPrivacy">Privacy Policy</a>
-        <a href="terms.html" data-i18n="common.footerTerms">Terms of Service</a>
-        <a href="refund.html" data-i18n="common.footerRefund">Refund Policy</a>
-      </div>
-      <div class="social-links" aria-label="Social links" data-i18n-aria-label="common.socialAria">
-        <a href="https://www.instagram.com/arabylead" aria-label="Instagram" data-i18n-aria-label="common.instagramAria" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4c0 3.2-2.6 5.8-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8C2 4.6 4.6 2 7.8 2Zm0 2C5.7 4 4 5.7 4 7.8v8.4C4 18.3 5.7 20 7.8 20h8.4c2.1 0 3.8-1.7 3.8-3.8V7.8C20 5.7 18.3 4 16.2 4H7.8Zm4.2 3.1a4.9 4.9 0 1 1 0 9.8 4.9 4.9 0 0 1 0-9.8Zm0 2a2.9 2.9 0 1 0 0 5.8 2.9 2.9 0 0 0 0-5.8Zm5.2-2.4a1.1 1.1 0 1 1-2.2 0 1.1 1.1 0 0 1 2.2 0Z" fill="currentColor"/></svg></a>
-      </div>
-      <p class="copyright" data-i18n="common.copyright">© <span id="year"></span> ARABYLEAD LLC. All rights reserved.</p>
+
+      <nav class="footer-links" aria-label="Footer navigation" data-i18n-aria="footer.explore.aria">
+        <a href="#solutions" data-i18n="nav.solutions">Solutions</a>
+        <a href="#technology-solutions" data-i18n="nav.technology">Technology</a>
+        <a href="#growth-partnerships" data-i18n="nav.partnerships">Partnerships</a>
+        <a href="#about" data-i18n="nav.about">About</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+        <a href="privacy.html" data-i18n="footer.privacy">Privacy Policy</a>
+        <a href="terms.html" data-i18n="footer.terms">Terms of Service</a>
+        <a href="refund.html" data-i18n="footer.refund">Refund Policy</a>
+      </nav>
+
+      <ul class="social-links" role="list" aria-label="Social links" data-i18n-aria="footer.social.aria">
+        <li>
+          <a href="https://www.instagram.com/arabylead" aria-label="Instagram" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/>
+              <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/>
+              <circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/>
+            </svg>
+          </a>
+        </li>
+      </ul>
+
+      <p class="copyright">&copy; <span id="year">2026</span> <span data-i18n="footer.copyright.suffix">ARABYLEAD LLC. All rights reserved.</span></p>
     </div>
   </footer>
 
-  <button class="back-to-top" type="button" aria-label="Back to top" data-i18n-aria-label="common.backToTop">↑</button>
+  <button id="back-to-top" class="back-to-top" type="button" aria-label="Back to top" data-i18n-aria="backToTop">↑</button>
+
   <script src="js/i18n.js" defer></script>
   <script src="js/script.js" defer></script>
 </body>

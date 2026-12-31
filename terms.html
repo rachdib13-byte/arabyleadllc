@@ -4,10 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Terms of Service | ARABYLEAD LLC</title>
-  <meta name="description" content="Read the ARABYLEAD LLC Terms of Service for digital services, digital products, payments, intellectual property, user responsibilities, liability, and governing law.">
+  <meta name="description" content="Read the ARABYLEAD LLC Terms of Service covering digital academy Technology Solutions, Growth Partnerships, intellectual property, payments, and client responsibilities.">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#2563EB">
-  <script>(function(){try{var l=new URLSearchParams(location.search).get("lang")||localStorage.getItem("arabylead_lang");if(l==="ar"){document.documentElement.lang="ar";document.documentElement.dir="rtl";document.documentElement.setAttribute("data-lang-loading","");setTimeout(function(){document.documentElement.removeAttribute("data-lang-loading")},1200)}}catch(e){}})();</script>
   <link rel="canonical" href="https://arabylead.com/terms.html">
   <link rel="alternate" hreflang="en" href="https://arabylead.com/terms.html">
   <link rel="alternate" hreflang="ar" href="https://arabylead.com/terms.html?lang=ar">
@@ -16,13 +15,13 @@
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="ar_AR">
   <meta property="og:title" content="Terms of Service | ARABYLEAD LLC">
-  <meta property="og:description" content="Terms governing ARABYLEAD LLC services, digital products, payments, responsibilities, intellectual property, and limitations.">
+  <meta property="og:description" content="Terms governing ARABYLEAD LLC Technology Solutions, Growth Partnerships, ownership, payments, and responsibilities.">
   <meta property="og:url" content="https://arabylead.com/terms.html">
   <meta property="og:site_name" content="ARABYLEAD LLC">
   <meta property="og:image" content="https://arabylead.com/assets/og-image.svg">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Terms of Service | ARABYLEAD LLC">
-  <meta name="twitter:description" content="Terms for using ARABYLEAD LLC digital services and digital products.">
+  <meta name="twitter:description" content="Terms for using ARABYLEAD LLC digital academy services and growth partnerships.">
   <meta name="twitter:image" content="https://arabylead.com/assets/og-image.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -30,114 +29,185 @@
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/legal.css">
+  <script>
+    (() => {
+      try {
+        const p = new URLSearchParams(window.location.search).get("lang");
+        const lang = p === "ar" || p === "en" ? p : window.localStorage.getItem("arabylead_lang");
+        if (lang === "ar") {
+          document.documentElement.lang = "ar";
+          document.documentElement.dir = "rtl";
+          document.documentElement.setAttribute("data-lang-loading", "");
+          setTimeout(() => document.documentElement.removeAttribute("data-lang-loading"), 1200);
+        }
+      } catch (_) {}
+    })();
+  </script>
 </head>
 <body data-page="terms">
+  <a class="skip-link visually-hidden" href="#main-content" data-i18n="skip.content">Skip to main content</a>
+
   <div class="loader" aria-hidden="true"><div class="loader-mark"><span></span><span></span><span></span></div></div>
+
   <header class="site-header" id="top">
-    <nav class="navbar" aria-label="Primary" data-i18n-aria-label="common.primaryNavAria">
-      <a class="brand" href="index.html#home" aria-label="ARABYLEAD LLC home" data-i18n-aria-label="common.brandAria">
-        <span class="brand-icon" aria-hidden="true"><img src="assets/logo.svg" alt="" width="40" height="40"></span>
+    <nav class="navbar" aria-label="Primary" data-i18n-aria="nav.primary.aria">
+      <a class="brand" href="index.html" aria-label="ARABYLEAD home" data-i18n-aria="brand.home.aria">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 64 64" focusable="false">
+            <defs>
+              <linearGradient id="brandGradHeader" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#2563EB"/>
+                <stop offset="55%" stop-color="#7C3AED"/>
+                <stop offset="100%" stop-color="#06B6D4"/>
+              </linearGradient>
+            </defs>
+            <rect width="64" height="64" rx="18" fill="url(#brandGradHeader)"/>
+            <g fill="#FFFFFF">
+              <polygon points="34.7,27.3 34.7,48.9 28.7,48.9 28.7,44.4 21.4,44.4 22.2,43.3 25.2,39 28.7,39 28.7,32.3 29.9,31.3 31.7,29.8 32,29.5"/>
+              <polygon points="29.9,19.6 29.9,29.7 28.7,30.6 28.1,31.1 25.4,35 22.6,39 19.5,43.3 18.7,44.4 15.5,48.9 8.7,48.9 11.9,44.4 12.7,43.3 15.8,39 28.7,20.7 29.2,20"/>
+              <polygon points="55.3,43.3 54.6,44.4 51.7,48.9 36.9,48.9 36.9,22 34.7,23.3 32.7,24.6 32,25.1 32,18.2 34.7,16.5 36.9,15.2 42.9,11.4 42.9,43.3"/>
+              <polygon points="38.5,20.7 32,26 32,20.3"/>
+            </g>
+          </svg>
+        </span>
         <span dir="ltr">ARABYLEAD</span>
       </a>
-      <div class="nav-menu">
-        <a href="index.html#home" data-i18n="common.navHome">Home</a>
-        <a href="index.html#services" data-i18n="common.navServices">Services</a>
-        <a href="index.html#outcomes" data-i18n="common.navOutcomes">Outcomes</a>
-        <a href="index.html#about" data-i18n="common.navAbout">About</a>
-        <a href="index.html#contact" data-i18n="common.navContact">Contact</a>
+
+      <div class="nav-menu" id="site-nav-menu">
+        <a href="index.html#home" data-i18n="nav.home">Home</a>
+        <a href="index.html#technology-solutions" data-i18n="nav.technology">Technology</a>
+        <a href="index.html#growth-partnerships" data-i18n="nav.partnerships">Partnerships</a>
+        <a href="index.html#about" data-i18n="nav.about">About</a>
+        <a href="index.html#contact" data-i18n="nav.contact">Contact</a>
       </div>
+
       <div class="nav-actions">
-        <div class="lang-switcher" role="group" aria-label="Language selection" data-i18n-aria-label="common.langGroupAria">
-          <button type="button" class="lang-btn active" data-lang-btn="en" aria-pressed="true" aria-label="EN — English" data-i18n-aria-label="common.switchToEn" lang="en">EN</button>
-          <span class="lang-sep" aria-hidden="true">|</span>
-          <button type="button" class="lang-btn" data-lang-btn="ar" aria-pressed="false" aria-label="AR — العربية" data-i18n-aria-label="common.switchToAr" lang="ar">AR</button>
+        <div class="lang-switcher" role="group" aria-label="Language selector" data-i18n-aria="lang.switcher.aria">
+          <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true" aria-label="Switch to English" data-i18n-aria="lang.en.aria">EN</button>
+          <button type="button" class="lang-btn" data-lang="ar" aria-pressed="false" aria-label="Switch to Arabic" data-i18n-aria="lang.ar.aria">AR</button>
         </div>
-        <a class="nav-cta btn-ripple" href="index.html#contact" data-i18n="common.navCta">Work With Us</a>
-        <button class="nav-toggle" type="button" aria-label="Open menu" data-i18n-aria-label="common.openMenu" aria-expanded="false"><span></span><span></span><span></span></button>
+        <a class="nav-cta btn-ripple" href="index.html#contact" data-i18n="nav.cta">Work With Us</a>
+        <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav-menu">
+          <span></span><span></span><span></span>
+        </button>
       </div>
     </nav>
   </header>
 
-  <main>
+  <main id="main-content">
     <section class="hero section-shell legal-hero" id="terms">
       <div class="hero-bg" aria-hidden="true"></div>
       <div class="hero-content reveal">
-        <p class="eyebrow" data-i18n="terms.eyebrow">Legal</p>
+        <a class="legal-back" href="index.html" data-i18n="legal.back">Back to ARABYLEAD Home</a>
+        <p class="eyebrow" data-i18n="legal.eyebrow">Legal</p>
         <h1 data-i18n="terms.title">Terms of Service</h1>
-        <p class="hero-copy" data-i18n="terms.lead">Last updated: July 31, 2026. These Terms of Service govern your use of ARABYLEAD LLC websites, digital products, consulting services, funnel development, payment integrations, automation work, and related digital marketing services.</p>
+        <p class="hero-copy"><strong data-i18n="legal.updated">Last updated: December 31, 2026.</strong> <span data-i18n="terms.lead">These Terms of Service govern your use of the ARABYLEAD LLC website and outline the general framework for our Technology Solutions and Growth Partnerships engagements.</span></p>
       </div>
     </section>
 
-    <section class="section section-shell about-split" aria-label="Terms of Service content" data-i18n-aria-label="terms.contentAria">
+    <section class="legal-section section-shell about-split" aria-label="Terms of Service content">
       <article class="about-panel reveal legal-copy">
         <section>
-          <h2 data-i18n="terms.s1Title">Acceptance of Terms</h2>
-          <p data-i18n="terms.s1P1">By accessing our website, purchasing a digital product, requesting a consultation, or engaging ARABYLEAD LLC for services, you agree to these Terms of Service and any written agreement, proposal, statement of work, invoice, or order form that applies to your purchase.</p>
-          <p data-i18n="terms.s1P2">If you do not agree with these terms, you should not use our website, purchase our products, or engage our services.</p>
+          <h2 data-i18n="terms.s1.h">Acceptance of Terms</h2>
+          <p data-i18n="terms.s1.p1">By accessing our website, submitting an inquiry, or engaging ARABYLEAD LLC for services, you agree to these Terms of Service alongside any written service agreement, proposal, statement of work, or partnership contract signed for your engagement.</p>
+          <p data-i18n="terms.s1.p2">Where a separate written contract conflicts with these general website terms, the specific signed agreement controls for that engagement.</p>
         </section>
         <section>
-          <h2 data-i18n="terms.s2Title">Services Offered</h2>
-          <p data-i18n="terms.s2P1">ARABYLEAD LLC helps digital creators sell and scale digital products through sales funnel development, payment gateway integration, conversion optimization, marketing automation, email marketing, and digital growth consulting.</p>
-          <p data-i18n="terms.s2P2">Project scope, deliverables, timelines, revision limits, and responsibilities may be defined in a separate written agreement or proposal. If a separate written agreement conflicts with these Terms, the specific written agreement controls for that project.</p>
+          <h2 data-i18n="terms.s2.h">Services Offered</h2>
+          <p data-i18n="terms.s2.p1">ARABYLEAD LLC operates two core service lines for creators, coaches, and educators: (1) Technology Solutions — digital academy setup, customization, payment integration, course and ebook management, hosting coordination, maintenance, and technical support; and (2) Growth Partnerships — collaborative academy operations, offer creation, sales funnels, marketing campaigns, advertising strategy, email marketing, and conversion optimization under agreed partnership terms.</p>
+          <p data-i18n="terms.s2.p2">Exact deliverables, timelines, exclusions, service levels, and payment flows are defined in writing for each client before project work begins.</p>
         </section>
         <section>
-          <h2 data-i18n="terms.s3Title">Payments</h2>
-          <p data-i18n="terms.s3P1">You agree to pay all fees listed in the applicable checkout, invoice, proposal, or service agreement. Unless otherwise stated, payments are due according to the payment schedule provided at purchase or project approval.</p>
-          <p data-i18n="terms.s3P2">Late payments may delay project work, delivery, access, support, or launch timelines. You are responsible for providing accurate billing information and for any taxes, bank fees, or payment processing fees that apply to your transaction.</p>
+          <h2 data-i18n="terms.s3.h">Fees, Commissions &amp; Third-Party Costs</h2>
+          <p data-i18n="terms.s3.p1">Technology Solutions fees (such as implementation and optional maintenance care plans) and Growth Partnership revenue-share terms (including eligible revenue definitions, deductions, and payout schedules) are agreed in writing per client.</p>
+          <p data-i18n="terms.s3.p2">Unless expressly included in a signed agreement, advertising spend, payment-processing fees, taxes, legal advice, video production, and third-party software subscriptions remain the responsibility of the client.</p>
         </section>
         <section>
-          <h2 data-i18n="terms.s4Title">Intellectual Property</h2>
-          <p data-i18n="terms.s4P1">Unless otherwise agreed in writing, ARABYLEAD LLC retains ownership of pre-existing materials, frameworks, templates, methods, internal processes, know-how, and reusable components used to provide services.</p>
-          <p data-i18n="terms.s4P2">After full payment is received, you receive the rights stated in the applicable agreement or, if no separate agreement exists, a limited right to use final delivered materials for your own business purposes. You may not resell, redistribute, sublicense, or claim ownership of ARABYLEAD LLC proprietary materials unless expressly permitted in writing.</p>
+          <h2 data-i18n="terms.s4.h">Ownership &amp; Intellectual Property</h2>
+          <p data-i18n="terms.s4.p1">Creators retain ownership of their original courses, ebooks, educational materials, personal brand assets, and supplied content, subject to the applicable written agreement.</p>
+          <p data-i18n="terms.s4.p2">ARABYLEAD LLC retains ownership of its pre-existing reusable code, platform components, templates, internal processes, and tools. Any custom work licenses and post-termination transition access are stated explicitly in the client contract.</p>
         </section>
         <section>
-          <h2 data-i18n="terms.s5Title">User Responsibilities</h2>
-          <p data-i18n="terms.s5P1">You are responsible for providing accurate information, timely feedback, required account access, brand assets, legal approvals, product information, and any content needed for project delivery.</p>
-          <p data-i18n="terms.s5P2">You agree not to use our services or deliverables for unlawful, misleading, abusive, infringing, or deceptive activities. You are responsible for ensuring your offers, marketing claims, customer communications, and business practices comply with applicable laws and platform rules.</p>
+          <h2 data-i18n="terms.s5.h">Client Responsibilities &amp; No Guaranteed Outcomes</h2>
+          <p data-i18n="terms.s5.p1">Clients are responsible for accurate information, timely approvals, content readiness, lawful offers, and compliance with applicable laws and platform rules.</p>
+          <p data-i18n="terms.s5.p2">ARABYLEAD LLC does not guarantee specific revenue or sales outcomes. Commercial performance depends on product quality, audience engagement, pricing, market demand, and ongoing execution.</p>
         </section>
         <section>
-          <h2 data-i18n="terms.s6Title">Limitation of Liability</h2>
-          <p data-i18n="terms.s6P1">To the fullest extent permitted by law, ARABYLEAD LLC will not be liable for indirect, incidental, special, consequential, exemplary, or punitive damages, including lost profits, lost revenue, lost data, business interruption, or reputational harm.</p>
-          <p data-i18n="terms.s6P2">Our total liability for any claim related to the website, products, or services will not exceed the amount you paid to ARABYLEAD LLC for the specific product or service giving rise to the claim.</p>
+          <h2 data-i18n="terms.s6.h">Limitation of Liability</h2>
+          <p data-i18n="terms.s6.p1">To the fullest extent permitted by law, ARABYLEAD LLC is not liable for indirect, incidental, special, consequential, or punitive damages, including lost revenue, lost profits, or business interruption. Total aggregate liability related to this website or services will not exceed the fees paid to ARABYLEAD LLC for the specific service giving rise to the claim.</p>
         </section>
         <section>
-          <h2 data-i18n="terms.s7Title">Account Termination and Service Refusal</h2>
-          <p data-i18n="terms.s7P1">We may suspend or terminate access to services, digital products, communications, or project work if you violate these Terms, fail to make required payments, misuse our materials, provide false information, or engage in conduct that creates legal, operational, or reputational risk.</p>
-          <p data-i18n="terms.s7P2">We may refuse service where we reasonably determine that a requested project is unlawful, misleading, unethical, outside our capabilities, or inconsistent with our business standards.</p>
+          <h2 data-i18n="terms.s7.h">Governing Law</h2>
+          <p data-i18n="terms.s7.p1">These Terms are governed by the laws of the State of New Mexico, United States, without regard to conflict of law principles, unless a signed client contract specifies otherwise.</p>
         </section>
         <section>
-          <h2 data-i18n="terms.s8Title">Governing Law</h2>
-          <p data-i18n="terms.s8P1">These Terms are governed by the laws of the State of New Mexico, United States, without regard to conflict of law principles. Any disputes will be handled in the appropriate courts located in New Mexico unless another venue is required by applicable law.</p>
-        </section>
-        <section>
-          <h2 data-i18n="terms.s9Title">Contact Information</h2>
-          <p><strong dir="ltr">ARABYLEAD LLC</strong><br><span dir="ltr">500 4th St NW</span><br><span dir="ltr">Suite 102 #1639</span><br><span dir="ltr">Albuquerque, NM 87102</span><br><span data-i18n="common.countryUs">United States</span><br><a class="ltr-inline" dir="ltr" href="mailto:contact@arabylead.com">contact@arabylead.com</a></p>
+          <h2 data-i18n="legal.contact.heading">Contact Information</h2>
+          <p>
+            <strong class="ltr-inline">ARABYLEAD LLC</strong><br>
+            <span class="ltr-inline" data-i18n="contact.address.line1">500 4th St NW</span><br>
+            <span class="ltr-inline" data-i18n="contact.address.line2">Suite 102 #1639</span><br>
+            <span class="ltr-inline" data-i18n="contact.address.line3">Albuquerque, NM 87102</span><br>
+            <span data-i18n="contact.address.line4">United States</span><br>
+            <a class="contact-email-link ltr-inline" href="mailto:contact@arabylead.com">contact@arabylead.com</a>
+          </p>
         </section>
       </article>
-      <aside class="about-panel reveal legal-summary" aria-label="Terms summary" data-i18n-aria-label="terms.summaryAria">
-        <div><strong data-i18n="terms.sum1Title">Scope</strong><span data-i18n="terms.sum1Sub">Services, products, and website use</span></div>
-        <div><strong data-i18n="terms.sum2Title">Payment</strong><span data-i18n="terms.sum2Sub">Invoices, checkouts, and project schedules</span></div>
-        <div><strong data-i18n="terms.sum3Title">Rights</strong><span data-i18n="terms.sum3Sub">Ownership, licensing, and responsibilities</span></div>
+      <aside class="about-panel reveal legal-summary" aria-label="Terms of Service summary" data-i18n-aria="terms.aside.aria">
+        <div><strong data-i18n="terms.aside.1.t">Two Service Lines</strong><span data-i18n="terms.aside.1.d">Technology Solutions and Growth Partnerships defined in written agreements.</span></div>
+        <div><strong data-i18n="terms.aside.2.t">Clear Ownership</strong><span data-i18n="terms.aside.2.d">Creators own their courses and brand; ARABYLEAD retains reusable platform tools.</span></div>
+        <div><strong data-i18n="terms.aside.3.t">Realistic Expectations</strong><span data-i18n="terms.aside.3.d">Transparent scopes and responsibilities with no guaranteed-sales claims.</span></div>
       </aside>
     </section>
   </main>
 
   <footer class="footer">
     <div class="section-shell footer-inner">
-      <a class="brand" href="index.html#home" aria-label="ARABYLEAD LLC home" data-i18n-aria-label="common.brandAria">
-        <span class="brand-icon" aria-hidden="true"><img src="assets/logo.svg" alt="" width="40" height="40"></span>
+      <a class="brand" href="index.html" aria-label="ARABYLEAD home" data-i18n-aria="brand.home.aria">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 64 64" focusable="false">
+            <defs>
+              <linearGradient id="brandGradFooter" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#2563EB"/>
+                <stop offset="55%" stop-color="#7C3AED"/>
+                <stop offset="100%" stop-color="#06B6D4"/>
+              </linearGradient>
+            </defs>
+            <rect width="64" height="64" rx="18" fill="url(#brandGradFooter)"/>
+            <g fill="#FFFFFF">
+              <polygon points="34.7,27.3 34.7,48.9 28.7,48.9 28.7,44.4 21.4,44.4 22.2,43.3 25.2,39 28.7,39 28.7,32.3 29.9,31.3 31.7,29.8 32,29.5"/>
+              <polygon points="29.9,19.6 29.9,29.7 28.7,30.6 28.1,31.1 25.4,35 22.6,39 19.5,43.3 18.7,44.4 15.5,48.9 8.7,48.9 11.9,44.4 12.7,43.3 15.8,39 28.7,20.7 29.2,20"/>
+              <polygon points="55.3,43.3 54.6,44.4 51.7,48.9 36.9,48.9 36.9,22 34.7,23.3 32.7,24.6 32,25.1 32,18.2 34.7,16.5 36.9,15.2 42.9,11.4 42.9,43.3"/>
+              <polygon points="38.5,20.7 32,26 32,20.3"/>
+            </g>
+          </svg>
+        </span>
         <span dir="ltr">ARABYLEAD</span>
       </a>
-      <div class="footer-links" aria-label="Footer navigation" data-i18n-aria-label="common.footerNavAria">
-        <a href="index.html#services" data-i18n="common.navServices">Services</a><a href="index.html#outcomes" data-i18n="common.navOutcomes">Outcomes</a><a href="index.html#about" data-i18n="common.navAbout">About</a><a href="index.html#contact" data-i18n="common.navContact">Contact</a><a href="privacy.html" data-i18n="common.footerPrivacy">Privacy Policy</a><a href="terms.html" data-i18n="common.footerTerms">Terms of Service</a><a href="refund.html" data-i18n="common.footerRefund">Refund Policy</a>
-      </div>
-      <div class="social-links" aria-label="Social links" data-i18n-aria-label="common.socialAria">
-        <a href="https://www.instagram.com/arabylead" aria-label="Instagram" data-i18n-aria-label="common.instagramAria" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4c0 3.2-2.6 5.8-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8C2 4.6 4.6 2 7.8 2Zm0 2C5.7 4 4 5.7 4 7.8v8.4C4 18.3 5.7 20 7.8 20h8.4c2.1 0 3.8-1.7 3.8-3.8V7.8C20 5.7 18.3 4 16.2 4H7.8Zm4.2 3.1a4.9 4.9 0 1 1 0 9.8 4.9 4.9 0 0 1 0-9.8Zm0 2a2.9 2.9 0 1 0 0 5.8 2.9 2.9 0 0 0 0-5.8Zm5.2-2.4a1.1 1.1 0 1 1-2.2 0 1.1 1.1 0 0 1 2.2 0Z" fill="currentColor"/></svg></a>
-      </div>
-      <p class="copyright" data-i18n="common.copyright">&copy; <span id="year"></span> ARABYLEAD LLC. All rights reserved.</p>
+      <nav class="footer-links" aria-label="Footer navigation" data-i18n-aria="footer.explore.aria">
+        <a href="index.html#solutions" data-i18n="nav.solutions">Solutions</a>
+        <a href="index.html#technology-solutions" data-i18n="nav.technology">Technology</a>
+        <a href="index.html#growth-partnerships" data-i18n="nav.partnerships">Partnerships</a>
+        <a href="index.html#about" data-i18n="nav.about">About</a>
+        <a href="index.html#contact" data-i18n="nav.contact">Contact</a>
+        <a href="privacy.html" data-i18n="footer.privacy">Privacy Policy</a>
+        <a href="terms.html" aria-current="page" data-i18n="footer.terms">Terms of Service</a>
+        <a href="refund.html" data-i18n="footer.refund">Refund Policy</a>
+      </nav>
+      <ul class="social-links" role="list" aria-label="Social links" data-i18n-aria="footer.social.aria">
+        <li>
+          <a href="https://www.instagram.com/arabylead" aria-label="Instagram" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/>
+              <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/>
+              <circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/>
+            </svg>
+          </a>
+        </li>
+      </ul>
+      <p class="copyright">&copy; <span id="year">2026</span> <span data-i18n="footer.copyright.suffix">ARABYLEAD LLC. All rights reserved.</span></p>
     </div>
   </footer>
-  <button class="back-to-top" type="button" aria-label="Back to top" data-i18n-aria-label="common.backToTop">↑</button>
+  <button id="back-to-top" class="back-to-top" type="button" aria-label="Back to top" data-i18n-aria="backToTop">↑</button>
   <script src="js/i18n.js" defer></script>
   <script src="js/script.js" defer></script>
 </body>
